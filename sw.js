@@ -1,5 +1,5 @@
 // Sportaround: l'app resta disponibile anche senza rete; pagina e eventi si prendono freschi quando c'è connessione.
-const VERSIONE = "sportaround-v1";
+const VERSIONE = "sportaround-v2";
 const FILE = ["./", "index.html", "eventi.json", "manifest.webmanifest", "icona.svg", "icona-180.png", "icona-192.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(VERSIONE).then((c) => c.addAll(FILE))); self.skipWaiting(); });
 self.addEventListener("activate", (e) => {

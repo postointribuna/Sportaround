@@ -85,7 +85,7 @@ button{cursor:pointer}
 .corpo{flex:1;overflow-y:auto;padding:0 16px 20px;overscroll-behavior:contain}
 @media(min-width:900px){.foglio,.foglio.su,.foglio.giu{left:12px;top:118px;bottom:12px;width:390px;height:auto;border-radius:18px}.maniglia::before{display:none}}
 .giorno{position:sticky;top:0;background:var(--bg);padding:12px 0 6px;font-size:13px;font-weight:600;color:var(--mute);border-bottom:1px solid var(--line);z-index:1}
-.ev{display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 12px;width:100%;border:0;background:none;text-align:left;padding:12px 0;border-bottom:1px solid var(--line)}
+.ev{display:grid;grid-template-columns:70px minmax(0,1fr);gap:4px 12px;width:100%;border:0;background:none;text-align:left;padding:12px 0;border-bottom:1px solid var(--line)}
 .ev .ora{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;font-size:26px;line-height:1;grid-row:span 3;white-space:nowrap}
 .ev .ora small{display:block;font:500 11px/1.2 Barlow;color:var(--mute);margin-top:3px}
 .ev h3{font-size:20px}
@@ -136,7 +136,12 @@ const SPORT={
   pallavolo:{nome:"Pallavolo",c:"#7B5CE0"},
   basket:{nome:"Basket",c:"#F07B1F"},
   invernali:{nome:"Sport invernali",c:"#2B8FE0"},
+  hockey:{nome:"Hockey su ghiaccio",c:"#3D5A80"},
   rugby:{nome:"Rugby",c:"#C2414F"},
+  pallamano:{nome:"Pallamano",c:"#C98A00"},
+  pallanuoto:{nome:"Pallanuoto",c:"#0FA3B1"},
+  ciclismo:{nome:"Ciclismo",c:"#E0559B"},
+  atletica:{nome:"Atletica",c:"#8C6A3F"},
   motori:{nome:"Motori",c:"#D7263D"},
   altro:{nome:"Altro",c:"#6B7280"}
 };
@@ -190,7 +195,7 @@ function filtra(){
 }
 
 function chips(){
-  const presenti=[...new Set(evs.map(e=>e.sport))];
+  const ci=new Set(evs.map(e=>e.sport)),presenti=[...Object.keys(SPORT).filter(k=>ci.has(k)),...[...ci].filter(k=>!SPORT[k])];
   const tutti=!st.sport.length;
   let h=`<button class="chip" data-s="" aria-pressed="${tutti}">Tutti gli sport</button>`;
   h+=presenti.map(s=>`<button class="chip" data-s="${esc(s)}" style="--c:${col(s)}" aria-pressed="${st.sport.includes(s)}"><i></i>${esc(nomeSport(s))}</button>`).join("");
@@ -218,7 +223,7 @@ function disegna(){
 }
 
 function riga(e){
-  return `<button class="ev" data-id="${e.id}"><span class="ora">${e.daConf?"~":""}${ora(e.d)}<small>${e.km!=null?fmtKm(e.km):""}</small></span>
+  return `<button class="ev" data-id="${e.id}"><span class="ora">${ora(e.d)}<small>${e.daConf?"da confermare":""}${e.daConf&&e.km!=null?" · ":""}${e.km!=null?fmtKm(e.km):""}</small></span>
   <span class="tag" style="--c:${col(e.sport)}"><i></i>${esc(e.comp)}</span>
   <h3>${esc(e.titolo)}</h3>
   <span class="meta">${esc(e.im.nome)} · ${esc(e.im.citta)}</span></button>`;
@@ -237,7 +242,7 @@ function elenco(lista,im){
     let g="";
     lista.forEach(e=>{const gg=giornoLungo(e.d);if(gg!==g){g=gg;h+=`<div class="giorno">${esc(gg.charAt(0).toUpperCase()+gg.slice(1))}</div>`}h+=riga(e)});
   }
-  h+=`<p class="nota">Dati aggiornati al ${esc(new Date(dati.aggiornato+"T12:00").toLocaleDateString("it-IT",{day:"numeric",month:"long"}))}. Gli orari con ~ sono da confermare: controlla sempre il sito ufficiale prima di partire.</p>`;
+  h+=`<p class="nota">Dati aggiornati al ${esc(new Date(dati.aggiornato+"T12:00").toLocaleDateString("it-IT",{day:"numeric",month:"long"}))}. Gli orari «da confermare» e gli impianti da confermare vanno verificati: controlla sempre il sito ufficiale prima di partire.</p>`;
   $("#corpo").innerHTML=h;$("#corpo").scrollTop=0;
 }
 
