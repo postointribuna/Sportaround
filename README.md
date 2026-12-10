@@ -1,7 +1,7 @@
 # Sportaround · lo sport dal vivo vicino a te
 
 Web app a mappa: apri, e vedi le partite e le gare dei prossimi giorni intorno a te (o nella città che cerchi):
-cosa si gioca, dove e quando, con il link ai biglietti e il canale TV per chi non può andare.
+cosa si gioca, dove e quando (Italia e fascia di circa 150 km oltre confine: Francia, Svizzera, Austria, Slovenia, Monaco, Liechtenstein), con il link ai biglietti e il canale TV per chi non può andare.
 
 Progetto separato da [Posto in Tribuna](https://www.instagram.com/postointribuna/), che viene citata in ogni scheda
 evento come guida allo sport in TV.
@@ -26,7 +26,8 @@ In `eventi.json`, dentro `"eventi"`, una riga così:
  "imp": "sansiro", "tv": ["DAZN"], "biglietti": "https://www.inter.it"}
 ```
 
-- `imp` è la chiave di un impianto in `"impianti"` (nome, città, latitudine, longitudine). Se l'impianto è nuovo, aggiungilo lì.
+- `imp` è la chiave di un impianto in `"impianti"` (nome, città, latitudine, longitudine e, se non è in Italia, `paese`: FR, CH, AT, SI, MC, LI, SM). Se l'impianto è nuovo, aggiungilo lì.
+- `genere` (facoltativo): `"F"` per una gara femminile se non si capisce già da «femminile»/«Women» nel nome.
 - `"daConfermare": true` quando l'orario non è ufficiale: nell'app compare con «~» e un avviso.
 - Senza `biglietti` l'app mostra «Cerca i biglietti» (ricerca Google).
 - `sport` può essere: `calcio`, `pallavolo`, `basket`, `invernali`, `rugby`, `motori`, `altro`.

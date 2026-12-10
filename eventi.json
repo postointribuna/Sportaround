@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-10",
- "nota": "Prima raccolta manuale. Orari italiani. Fonti: Lega Serie A (via TMW 06/12/2026), Serie B (TMW, Sport Flash), Lega Volley (Corriere dello Sport, Eurosport), FIS e uffici turistici di Val Gardena e Alta Badia, OA Sport. Aggiunti: LBA e A2 basket (LBA, LNP), A1 femminile basket (LBF), A1 volley femminile (LVF), Serie A Women (FIGC), Serie C (Lega Pro, Diretta, Antenna Sud), ICE Hockey League (HCB, HC Pustertal), URC e Serie A Elite (FIR), Serie A Gold pallamano (FIGH), pallanuoto A1 (FIN).",
+ "nota": "Prima raccolta manuale. Orari italiani. Fonti: Lega Serie A (via TMW 06/12/2026), Serie B (TMW, Sport Flash), Lega Volley (Corriere dello Sport, Eurosport), FIS e uffici turistici di Val Gardena e Alta Badia, OA Sport. Aggiunti: LBA e A2 basket (LBA, LNP), A1 femminile basket (LBF), A1 volley femminile (LVF), Serie A Women (FIGC), Serie C (Lega Pro, Diretta, Antenna Sud), ICE Hockey League (HCB, HC Pustertal), URC e Serie A Elite (FIR), Serie A Gold pallamano (FIGH), pallanuoto A1 (FIN). Paesi confinanti: LFP (Ligue 1), Swiss Football League (via nau.ch), bundesliga.at, SIHF/SRF (hockey), FIS (sci alpino), LNR (Top 14).",
  "impianti": {
   "friuli": {
    "nome": "Bluenergy Stadium",
@@ -799,6 +799,174 @@
    "citta": "Barletta",
    "lat": 41.312,
    "lng": 16.269
+  },
+  "fr_allianz": {
+   "nome": "Allianz Riviera",
+   "citta": "Nizza",
+   "lat": 43.7051,
+   "lng": 7.1926,
+   "paese": "FR"
+  },
+  "fr_groupama": {
+   "nome": "Groupama Stadium",
+   "citta": "Décines-Charpieu (Lione)",
+   "lat": 45.7653,
+   "lng": 4.9822,
+   "paese": "FR"
+  },
+  "fr_gerland": {
+   "nome": "Matmut Stadium Gerland",
+   "citta": "Lione",
+   "lat": 45.7238,
+   "lng": 4.832,
+   "paese": "FR"
+  },
+  "fr_valdisere": {
+   "nome": "Pista Face de Bellevarde",
+   "citta": "Val d'Isère",
+   "lat": 45.447,
+   "lng": 6.977,
+   "paese": "FR"
+  },
+  "ch_kybunpark": {
+   "nome": "kybunpark",
+   "citta": "San Gallo",
+   "lat": 47.4089,
+   "lng": 9.3064,
+   "paese": "CH"
+  },
+  "ch_letzigrund": {
+   "nome": "Stadion Letzigrund",
+   "citta": "Zurigo",
+   "lat": 47.3826,
+   "lng": 8.504,
+   "paese": "CH"
+  },
+  "ch_wankdorf": {
+   "nome": "Stadion Wankdorf",
+   "citta": "Berna",
+   "lat": 46.9631,
+   "lng": 7.4646,
+   "paese": "CH"
+  },
+  "ch_luzern": {
+   "nome": "Swissporarena",
+   "citta": "Lucerna",
+   "lat": 47.0325,
+   "lng": 8.306,
+   "paese": "CH"
+  },
+  "ch_cornaredo": {
+   "nome": "Stadio di Cornaredo",
+   "citta": "Lugano",
+   "lat": 46.0235,
+   "lng": 8.961,
+   "paese": "CH"
+  },
+  "ch_tourbillon": {
+   "nome": "Stade de Tourbillon",
+   "citta": "Sion",
+   "lat": 46.2331,
+   "lng": 7.3765,
+   "paese": "CH"
+  },
+  "ch_tuiliere": {
+   "nome": "Stade de la Tuilière",
+   "citta": "Losanna",
+   "lat": 46.5503,
+   "lng": 6.641,
+   "paese": "CH"
+  },
+  "ch_thun": {
+   "nome": "Stockhorn Arena",
+   "citta": "Thun",
+   "lat": 46.7417,
+   "lng": 7.634,
+   "paese": "CH"
+  },
+  "ch_geneve": {
+   "nome": "Stade de Genève",
+   "citta": "Ginevra",
+   "lat": 46.1772,
+   "lng": 6.1276,
+   "paese": "CH"
+  },
+  "ch_gottardo": {
+   "nome": "Gottardo Arena",
+   "citta": "Ambrì",
+   "lat": 46.51,
+   "lng": 8.687,
+   "paese": "CH"
+  },
+  "ch_postfinance": {
+   "nome": "PostFinance Arena",
+   "citta": "Berna",
+   "lat": 46.9585,
+   "lng": 7.4703,
+   "paese": "CH"
+  },
+  "ch_davos": {
+   "nome": "Eisstadion Davos",
+   "citta": "Davos",
+   "lat": 46.806,
+   "lng": 9.837,
+   "paese": "CH"
+  },
+  "ch_vernets": {
+   "nome": "Patinoire des Vernets",
+   "citta": "Ginevra",
+   "lat": 46.195,
+   "lng": 6.135,
+   "paese": "CH"
+  },
+  "ch_kloten": {
+   "nome": "Stimo Arena",
+   "citta": "Kloten (Zurigo)",
+   "lat": 47.4517,
+   "lng": 8.5837,
+   "paese": "CH"
+  },
+  "ch_zug": {
+   "nome": "Bossard Arena",
+   "citta": "Zugo",
+   "lat": 47.183,
+   "lng": 8.515,
+   "paese": "CH"
+  },
+  "ch_stmoritz": {
+   "nome": "Pista Corviglia",
+   "citta": "St. Moritz",
+   "lat": 46.5,
+   "lng": 9.818,
+   "paese": "CH"
+  },
+  "li_rheinpark": {
+   "nome": "Rheinpark Stadion",
+   "citta": "Vaduz",
+   "lat": 47.14,
+   "lng": 9.511,
+   "paese": "LI"
+  },
+  "at_tivoli": {
+   "nome": "Tivoli Stadion Tirol",
+   "citta": "Innsbruck",
+   "lat": 47.256,
+   "lng": 11.4105,
+   "paese": "AT"
+  },
+  "at_rbarena": {
+   "nome": "Red Bull Arena",
+   "citta": "Wals-Siezenheim (Salisburgo)",
+   "lat": 47.8163,
+   "lng": 12.9984,
+   "paese": "AT"
+  },
+  "at_graz": {
+   "nome": "Merkur Arena",
+   "citta": "Graz",
+   "lat": 47.0464,
+   "lng": 15.4547,
+   "paese": "AT"
   }
  },
  "eventi": [
@@ -2450,6 +2618,254 @@
    "imp": "pn_brescia",
    "tv": [],
    "daConfermare": true
+  },
+  {
+   "sport": "calcio",
+   "comp": "Ligue 1 · 14ª giornata",
+   "titolo": "OGC Nice - RC Lens",
+   "inizio": "2026-12-11T20:45",
+   "imp": "fr_allianz",
+   "tv": [],
+   "daConfermare": true,
+   "biglietti": "https://www.ogcnice.com"
+  },
+  {
+   "sport": "calcio",
+   "comp": "Ligue 1 · 14ª giornata",
+   "titolo": "Olympique Lyonnais - Olympique de Marseille",
+   "inizio": "2026-12-13T20:45",
+   "imp": "fr_groupama",
+   "tv": [],
+   "biglietti": "https://www.ol.fr"
+  },
+  {
+   "sport": "calcio",
+   "comp": "Super League svizzera · 17ª giornata",
+   "titolo": "FC St. Gallen - FC Vaduz",
+   "inizio": "2026-12-12T18:00",
+   "imp": "ch_kybunpark",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Super League svizzera · 17ª giornata",
+   "titolo": "FC Zürich - Grasshopper Club Zürich",
+   "inizio": "2026-12-12T18:00",
+   "imp": "ch_letzigrund",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Super League svizzera · 17ª giornata",
+   "titolo": "BSC Young Boys - Lausanne-Sport",
+   "inizio": "2026-12-12T20:30",
+   "imp": "ch_wankdorf",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Super League svizzera · 17ª giornata",
+   "titolo": "FC Luzern - Servette FC",
+   "inizio": "2026-12-13T14:00",
+   "imp": "ch_luzern",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Super League svizzera · 17ª giornata",
+   "titolo": "FC Lugano - FC Thun",
+   "inizio": "2026-12-13T16:30",
+   "imp": "ch_cornaredo",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Super League svizzera · 17ª giornata",
+   "titolo": "FC Sion - FC Basel",
+   "inizio": "2026-12-13T16:30",
+   "imp": "ch_tourbillon",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Super League svizzera · 18ª giornata",
+   "titolo": "Grasshopper Club Zürich - FC Luzern",
+   "inizio": "2026-12-19T18:00",
+   "imp": "ch_letzigrund",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Super League svizzera · 18ª giornata",
+   "titolo": "Lausanne-Sport - FC St. Gallen",
+   "inizio": "2026-12-19T18:00",
+   "imp": "ch_tuiliere",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Super League svizzera · 18ª giornata",
+   "titolo": "FC Thun - FC Sion",
+   "inizio": "2026-12-20T14:00",
+   "imp": "ch_thun",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Super League svizzera · 18ª giornata",
+   "titolo": "FC Vaduz - FC Lugano",
+   "inizio": "2026-12-20T16:30",
+   "imp": "li_rheinpark",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Super League svizzera · 18ª giornata",
+   "titolo": "Servette FC - BSC Young Boys",
+   "inizio": "2026-12-20T16:30",
+   "imp": "ch_geneve",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Bundesliga austriaca · 16ª giornata",
+   "titolo": "WSG Tirol - SCR Altach",
+   "inizio": "2026-12-12T17:00",
+   "imp": "at_tivoli",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Bundesliga austriaca · 16ª giornata",
+   "titolo": "FC Red Bull Salzburg - RZ Pellets WAC",
+   "inizio": "2026-12-13T14:30",
+   "imp": "at_rbarena",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Bundesliga austriaca · 16ª giornata",
+   "titolo": "Grazer AK - SK Sturm Graz",
+   "inizio": "2026-12-13T14:30",
+   "imp": "at_graz",
+   "tv": [],
+   "dettaglio": "Derby di Graz"
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "HC Ambrì-Piotta - HC Ajoie",
+   "inizio": "2026-12-16T19:45",
+   "imp": "ch_gottardo",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "SC Bern - HC Lugano",
+   "inizio": "2026-12-16T19:45",
+   "imp": "ch_postfinance",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "HC Davos - SCL Tigers",
+   "inizio": "2026-12-16T19:45",
+   "imp": "ch_davos",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "Genève-Servette HC - ZSC Lions",
+   "inizio": "2026-12-16T19:45",
+   "imp": "ch_vernets",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "EHC Kloten - SC Rapperswil-Jona Lakers",
+   "inizio": "2026-12-16T19:45",
+   "imp": "ch_kloten",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "EV Zug - EHC Biel-Bienne",
+   "inizio": "2026-12-16T19:45",
+   "imp": "ch_zug",
+   "tv": []
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci alpino",
+   "titolo": "Slalom gigante maschile",
+   "inizio": "2026-12-12T09:30",
+   "imp": "fr_valdisere",
+   "tv": [
+    "Rai Sport",
+    "discovery+"
+   ],
+   "daConfermare": true
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci alpino",
+   "titolo": "Slalom maschile",
+   "inizio": "2026-12-13T09:30",
+   "imp": "fr_valdisere",
+   "tv": [
+    "Rai Sport",
+    "discovery+"
+   ],
+   "daConfermare": true
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci alpino",
+   "titolo": "Super-G femminile",
+   "inizio": "2026-12-18T11:00",
+   "imp": "ch_stmoritz",
+   "tv": [
+    "Rai Sport",
+    "discovery+"
+   ],
+   "daConfermare": true
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci alpino",
+   "titolo": "Super-G femminile",
+   "inizio": "2026-12-19T11:00",
+   "imp": "ch_stmoritz",
+   "tv": [
+    "Rai Sport",
+    "discovery+"
+   ],
+   "daConfermare": true
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci alpino",
+   "titolo": "Slalom gigante femminile",
+   "inizio": "2026-12-20T09:30",
+   "imp": "ch_stmoritz",
+   "tv": [
+    "Rai Sport",
+    "discovery+"
+   ],
+   "daConfermare": true
+  },
+  {
+   "sport": "rugby",
+   "comp": "Top 14 · 12ª giornata",
+   "titolo": "LOU Rugby - RC Toulon",
+   "inizio": "2026-12-19T14:30",
+   "imp": "fr_gerland",
+   "tv": []
   }
  ]
 }

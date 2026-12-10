@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sportaround</title>
-<meta name="claude:search" content="Sportaround è una web app a mappa per scoprire gli eventi sportivi dal vivo vicino a te: partite e gare dei prossimi giorni, con orari, impianto, link ai biglietti e canale TV. Si filtra per sport, data e distanza, o si cerca una città. Mappa a tutto schermo con segnaposto colorati per sport e un pannello elenco in basso.">
-<meta name="description" content="Gli eventi sportivi dal vivo vicino a te: cosa si gioca, dove e quando.">
+<meta name="claude:search" content="Sportaround è una web app a mappa per scoprire gli eventi sportivi dal vivo vicino a te, in Italia e oltre confine: partite e gare dei prossimi giorni, con orari, impianto, link ai biglietti e canale TV. Si filtra per sport, data, distanza, paese, competizione e categoria, o si cerca una città. Mappa a tutto schermo con segnaposto colorati per sport e un pannello elenco in basso.">
+<meta name="description" content="Gli eventi sportivi dal vivo in Italia e nei paesi confinanti: cosa si gioca, dove e quando.">
 <meta name="theme-color" content="#FF4B2B">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -77,6 +77,10 @@ button{cursor:pointer}
 <style>
 .foglio{position:fixed;z-index:1000;left:0;right:0;bottom:0;background:var(--bg);border-radius:20px 20px 0 0;box-shadow:0 -6px 24px rgba(10,14,20,.16);display:flex;flex-direction:column;height:44vh;transition:height .25s ease;padding-bottom:env(safe-area-inset-bottom)}
 .foglio.su{height:84vh}.foglio.giu{height:118px}
+.testabar{display:flex;align-items:flex-start}.testabar .maniglia{flex:1}.chiudi{margin:6px 8px 0 0;background:var(--soft)}
+.foglio.via{transform:translateY(110%);pointer-events:none}.foglio{transition:height .25s ease,transform .25s ease}
+@media(min-width:900px){.foglio.via{transform:translateX(-110%)}}
+.mostra{position:fixed;z-index:1000;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 18px);border:0;border-radius:24px;height:48px;padding:0 20px;background:var(--ink);color:var(--bg);font-weight:600;box-shadow:var(--sh)}
 .maniglia{border:0;background:none;padding:8px 16px 4px;display:flex;flex-direction:column;align-items:stretch;gap:8px;text-align:left}
 .maniglia::before{content:"";align-self:center;width:40px;height:5px;border-radius:3px;background:var(--line)}
 .testa{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
@@ -98,7 +102,8 @@ button{cursor:pointer}
 .link{border:0;background:none;color:var(--acc);font-weight:600;padding:0}
 </style>
 <section class="foglio" id="foglio" aria-label="Eventi">
-  <button class="maniglia" id="maniglia" aria-label="Allarga o riduci l'elenco"><span class="testa"><h2 id="titolo">Eventi</h2><small id="sotto"></small></span></button>
+  <div class="testabar"><button class="maniglia" id="maniglia" aria-label="Allarga o riduci l'elenco"><span class="testa"><h2 id="titolo">Eventi</h2><small id="sotto"></small></span></button>
+  <button class="ico chiudi" id="nascondi" aria-label="Nascondi l'elenco" title="Nascondi l'elenco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button></div>
   <div class="corpo" id="corpo"><p class="vuoto">Carico gli eventi…</p></div>
 </section>
 
@@ -126,6 +131,32 @@ button{cursor:pointer}
 .pin.sel svg{transform:scale(1.2);transform-origin:50% 100%}
 .io{width:18px;height:18px;border-radius:50%;background:#2F7BF6;border:3px solid #fff;box-shadow:0 0 0 6px rgba(47,123,246,.25)}
 </style>
+<style>
+.chip.filtri b{background:var(--acc);color:#fff;border-radius:9px;min-width:18px;height:18px;font-size:12px;line-height:18px;text-align:center;padding:0 5px}
+.velo{position:fixed;inset:0;z-index:1200;background:rgba(10,14,20,.45);display:flex;align-items:flex-end;justify-content:center}
+.velo[hidden]{display:none}
+.pannello{background:var(--bg);width:100%;max-width:560px;max-height:88vh;border-radius:20px 20px 0 0;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom)}
+@media(min-width:700px){.velo{align-items:center}.pannello{border-radius:18px}}
+.ptesta{display:flex;justify-content:space-between;align-items:center;padding:16px 16px 8px}
+.ptesta h2{font-size:28px}
+.pcorpo{overflow-y:auto;padding:0 16px 8px;overscroll-behavior:contain}
+.pcorpo h3{font-size:19px;margin:18px 0 8px}
+.scelte{display:flex;flex-wrap:wrap;gap:6px}
+.sc{border:1px solid var(--line);background:var(--bg);border-radius:18px;min-height:38px;padding:0 13px;font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.sc[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sc i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.gruppo{margin:10px 0 2px;font-size:13px;font-weight:600;color:var(--mute);display:flex;align-items:center;gap:6px}
+.gruppo i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.interr{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;font-weight:500}
+.interr input{width:22px;height:22px;accent-color:var(--acc)}
+.ppiede{display:grid;grid-template-columns:1fr 2fr;gap:8px;padding:12px 16px;border-top:1px solid var(--line)}
+</style>
+<div class="velo" id="velo" hidden><section class="pannello" role="dialog" aria-modal="true" aria-labelledby="ptit">
+  <div class="ptesta"><h2 id="ptit">Filtri</h2><button class="ico" id="pchiudi" aria-label="Chiudi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="pcorpo" id="pcorpo"></div>
+  <div class="ppiede"><button class="btn" id="pazzera">Azzera</button><button class="btn pri" id="papplica">Mostra eventi</button></div>
+</section></div>
+<button class="mostra" id="mostra" hidden>Mostra elenco</button>
 <div id="mappa" aria-label="Mappa degli eventi"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -148,17 +179,22 @@ const SPORT={
 const DATE=[["tutti","Tutte le date"],["oggi","Oggi"],["domani","Domani"],["weekend","Weekend"],["7g","Prossimi 7 giorni"]];
 const DIST=[[0,"Qualsiasi distanza"],[10,"Entro 10 km"],[25,"Entro 25 km"],[50,"Entro 50 km"],[100,"Entro 100 km"],[200,"Entro 200 km"]];
 const PIT="https://www.instagram.com/postointribuna/";
+const PAESI={IT:"Italia",FR:"Francia",CH:"Svizzera",AT:"Austria",SI:"Slovenia",MC:"Monaco",LI:"Liechtenstein",SM:"San Marino"};
+const FASCE=[["","Tutto il giorno"],["m","Mattina (fino alle 13)"],["p","Pomeriggio (13–18)"],["s","Sera (dalle 18)"]];
+const GENERI=[["","Tutte"],["M","Maschile"],["F","Femminile"]];
+const EUROPA=[[33,-13],[62,36]];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const leggi=k=>{try{return JSON.parse(localStorage.getItem("sa_"+k))}catch(e){return null}};
 const salva=(k,v)=>{try{localStorage.setItem("sa_"+k,JSON.stringify(v))}catch(e){}};
 
 let dati={eventi:[],impianti:{}},evs=[];
-const st=Object.assign({sport:[],data:"tutti",dist:0},leggi("filtri")||{});
+const st=Object.assign({sport:[],data:"tutti",dist:0,paesi:[],comps:[],genere:"",fascia:"",conf:false},leggi("filtri")||{});
+let bozza=null;
 let rif=null,testo="",selImp=null,selEv=null,vista="elenco";
 
-const mappa=L.map("mappa",{zoomControl:false,attributionControl:true}).setView([42.3,12.6],6);
-L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(mappa);
+const mappa=L.map("mappa",{zoomControl:false,attributionControl:true,minZoom:4,maxBounds:EUROPA,maxBoundsViscosity:1}).setView([44.2,11.2],6);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,minZoom:4,bounds:EUROPA,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(mappa);
 const strato=L.layerGroup().addTo(mappa);
 let ioMk=null;
 
@@ -190,19 +226,44 @@ function filtra(){
     if(da&&(e.d<da||e.d>=a))return false;
     if(rif&&st.dist&&e.km>st.dist)return false;
     if(t&&!e.cerca.includes(t))return false;
+    if(st.paesi.length&&!st.paesi.includes(e.paese))return false;
+    if(st.comps.length&&!st.comps.includes(e.base))return false;
+    if(st.genere&&e.genere!==st.genere)return false;
+    if(st.conf&&e.daConf)return false;
+    if(st.fascia){const h=e.d.getHours();if(st.fascia==="m"&&h>=13||st.fascia==="p"&&(h<13||h>=18)||st.fascia==="s"&&h<18)return false}
     return true;
   }).sort((x,y)=>x.d-y.d||(x.km??0)-(y.km??0));
 }
 
 function chips(){
   const ci=new Set(evs.map(e=>e.sport)),presenti=[...Object.keys(SPORT).filter(k=>ci.has(k)),...[...ci].filter(k=>!SPORT[k])];
-  const tutti=!st.sport.length;
-  let h=`<button class="chip" data-s="" aria-pressed="${tutti}">Tutti gli sport</button>`;
+  const tutti=!st.sport.length,na=nAvanzati();
+  let h=`<button class="chip filtri" id="apriFiltri" aria-pressed="${na>0}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtri${na?`<b>${na}</b>`:""}</button><button class="chip" data-s="" aria-pressed="${tutti}">Tutti gli sport</button>`;
   h+=presenti.map(s=>`<button class="chip" data-s="${esc(s)}" style="--c:${col(s)}" aria-pressed="${st.sport.includes(s)}"><i></i>${esc(nomeSport(s))}</button>`).join("");
   h+=`<span class="sep"></span><label class="chip"><select id="selData" aria-label="Data">${DATE.map(([v,n])=>`<option value="${v}"${v===st.data?" selected":""}>${n}</option>`).join("")}</select></label>`;
   h+=`<label class="chip"${rif?"":" title=\"Usa «vicino a me» o cerca una città\""}><select id="selDist" aria-label="Distanza">${DIST.map(([v,n])=>`<option value="${v}"${v==st.dist?" selected":""}>${n}</option>`).join("")}</select></label>`;
   $("#chips").innerHTML=h;
 }
+
+function nAvanzati(f=st){return (f.paesi.length?1:0)+(f.comps.length?1:0)+(f.genere?1:0)+(f.fascia?1:0)+(f.conf?1:0)}
+const tog=(a,v)=>a.includes(v)?a.filter(x=>x!==v):[...a,v];
+function pannello(){
+  const b=bozza,pa=[...new Set(evs.map(e=>e.paese))].sort((x,y)=>(x==="IT"?-1:y==="IT"?1:(PAESI[x]||x).localeCompare(PAESI[y]||y)));
+  const perSport={};evs.forEach(e=>{(perSport[e.sport]=perSport[e.sport]||new Set()).add(e.base)});
+  const ord=Object.keys(SPORT).filter(k=>perSport[k]);
+  let h=`<h3>Paese</h3><div class="scelte"><button class="sc" data-f="paese" data-v="" aria-pressed="${!b.paesi.length}">Tutti</button>${pa.map(p=>`<button class="sc" data-f="paese" data-v="${esc(p)}" aria-pressed="${b.paesi.includes(p)}">${esc(PAESI[p]||p)}</button>`).join("")}</div>`;
+  h+=`<h3>Maschile o femminile</h3><div class="scelte">${GENERI.map(([v,n])=>`<button class="sc" data-f="genere" data-v="${v}" aria-pressed="${b.genere===v}">${n}</button>`).join("")}</div>`;
+  h+=`<h3>Orario</h3><div class="scelte">${FASCE.map(([v,n])=>`<button class="sc" data-f="fascia" data-v="${v}" aria-pressed="${b.fascia===v}">${n}</button>`).join("")}</div>`;
+  h+=`<label class="interr">Solo orari confermati<input type="checkbox" id="fconf"${b.conf?" checked":""}></label>`;
+  h+=`<h3>Competizioni</h3><div class="scelte"><button class="sc" data-f="comp" data-v="" aria-pressed="${!b.comps.length}">Tutte</button></div>`;
+  h+=ord.map(s=>`<div class="gruppo" style="--c:${col(s)}"><i></i>${esc(nomeSport(s))}</div><div class="scelte">${[...perSport[s]].sort().map(c=>`<button class="sc" data-f="comp" data-v="${esc(c)}" aria-pressed="${b.comps.includes(c)}">${esc(c)}</button>`).join("")}</div>`).join("");
+  $("#pcorpo").innerHTML=h;
+  const prova=Object.assign({},st);Object.assign(st,b);const n=filtra().length;Object.assign(st,prova);
+  $("#papplica").textContent=`Mostra ${n} ${n===1?"evento":"eventi"}`;
+}
+function apriFiltri(){bozza=JSON.parse(JSON.stringify({paesi:st.paesi,comps:st.comps,genere:st.genere,fascia:st.fascia,conf:st.conf}));pannello();$("#velo").hidden=false;$("#pchiudi").focus()}
+function chiudiFiltri(){$("#velo").hidden=true;bozza=null}
+function nascondi(v){$("#foglio").classList.toggle("via",v);$("#mostra").hidden=!v;salva("nascosto",v?1:0)}
 
 function pinIcon(c,n,sel){
   return L.divIcon({className:"",iconSize:[34,42],iconAnchor:[17,42],html:`<div class="pin${sel?" sel":""}"><svg viewBox="0 0 34 42"><path d="M17 1C8.2 1 1 8 1 16.6 1 28 17 41 17 41s16-13 16-24.4C33 8 25.8 1 17 1z" fill="${c}" stroke="#fff" stroke-width="2"/><circle cx="17" cy="16" r="6" fill="#fff"/></svg>${n>1?`<em>${n}</em>`:""}</div>`});
@@ -226,7 +287,7 @@ function riga(e){
   return `<button class="ev" data-id="${e.id}"><span class="ora">${ora(e.d)}<small>${e.daConf?"da confermare":""}${e.daConf&&e.km!=null?" · ":""}${e.km!=null?fmtKm(e.km):""}</small></span>
   <span class="tag" style="--c:${col(e.sport)}"><i></i>${esc(e.comp)}</span>
   <h3>${esc(e.titolo)}</h3>
-  <span class="meta">${esc(e.im.nome)} · ${esc(e.im.citta)}</span></button>`;
+  <span class="meta">${esc(e.im.nome)} · ${esc(e.im.citta)}${e.paese!=="IT"?" ("+esc(PAESI[e.paese]||e.paese)+")":""}</span></button>`;
 }
 
 function elenco(lista,im){
@@ -251,7 +312,7 @@ function scheda(e){
   const conf=e.daConf?`<span class="avviso">Orario da confermare</span>`:"";
   const big=e.biglietti?`<a class="btn pri" href="${esc(e.biglietti)}" target="_blank" rel="noopener">Biglietti sul sito ufficiale</a>`
     :`<a class="btn pri" href="https://www.google.com/search?q=${encodeURIComponent(e.titolo+" biglietti "+e.im.citta)}" target="_blank" rel="noopener">Cerca i biglietti</a>`;
-  const tv=e.tv&&e.tv.length?`In TV su ${esc(e.tv.join(", "))}.`:"Canale TV ancora da confermare.";
+  const tv=e.tv&&e.tv.length?`In TV su ${esc(e.tv.join(", "))}.`:(e.paese!=="IT"?"In Italia non risulta un canale TV che la trasmette.":"Canale TV ancora da confermare.");
   $("#titolo").textContent=nomeSport(e.sport);
   $("#sotto").textContent=e.km!=null?fmtKm(e.km)+" da "+rif.nome:e.im.citta;
   $("#corpo").innerHTML=`<div class="scheda"><button class="link indietro" id="indietro">← Torna all'elenco</button>
@@ -259,7 +320,7 @@ function scheda(e){
   <h2>${esc(e.titolo)}</h2>
   <div class="quando"><span class="grande">${ora(e.d)}</span><span>${esc(giornoLungo(e.d))}</span></div>${conf}
   ${e.dettaglio?`<p class="meta">${esc(e.dettaglio)}</p>`:""}
-  <div class="dove"><b>${esc(e.im.nome)}</b><span class="meta">${esc(e.im.citta)}${e.km!=null?" · "+fmtKm(e.km):""}</span></div>
+  <div class="dove"><b>${esc(e.im.nome)}</b><span class="meta">${esc(e.im.citta)}${e.paese!=="IT"?", "+esc(PAESI[e.paese]||e.paese):""}${e.km!=null?" · "+fmtKm(e.km):""}</span></div>
   <div class="azioni">${big}
     <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${e.im.lat},${e.im.lng}" target="_blank" rel="noopener">Portami lì</a>
     <button class="btn" id="condividi">Condividi</button></div>
@@ -269,7 +330,7 @@ function scheda(e){
 }
 
 function apriImpianto(k){
-  selImp=k;vista="impianto";selEv=null;
+  nascondi(false);selImp=k;vista="impianto";selEv=null;
   const lista=filtra().filter(e=>e.imp===k);
   if(lista.length===1){vista="scheda";selEv=lista[0]}
   const im=dati.impianti[k];mappa.panTo([im.lat,im.lng]);
@@ -302,7 +363,7 @@ async function cerca(q){
   if(evs.some(e=>e.cerca.includes(t))){testo=t;$("#qx").hidden=false;vista="elenco";selImp=null;disegna();
     const b=filtra().map(e=>[e.im.lat,e.im.lng]);if(b.length)mappa.fitBounds(b,{padding:[60,60],maxZoom:11});return}
   try{
-    const r=await fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=it&accept-language=it&q="+encodeURIComponent(q));
+    const r=await fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=it,fr,ch,at,si,mc,li,sm,va&accept-language=it&q="+encodeURIComponent(q));
     const j=await r.json();
     if(!j.length)return toast("Non trovo «"+q+"». Prova con il nome di una città.");
     $("#vicino").classList.remove("on");$("#qx").hidden=false;testo="";
@@ -311,23 +372,38 @@ async function cerca(q){
 }
 
 document.addEventListener("click",ev=>{
+  if(ev.target.closest("#apriFiltri"))return apriFiltri();
+  const f=ev.target.closest(".sc[data-f]");
+  if(f&&bozza){const v=f.dataset.v;
+    if(f.dataset.f==="paese")bozza.paesi=v?tog(bozza.paesi,v):[];
+    if(f.dataset.f==="comp")bozza.comps=v?tog(bozza.comps,v):[];
+    if(f.dataset.f==="genere")bozza.genere=v;
+    if(f.dataset.f==="fascia")bozza.fascia=v;
+    return pannello()}
+  if(ev.target.closest("#pchiudi")||ev.target.id==="velo")return chiudiFiltri();
+  if(ev.target.closest("#pazzera")){bozza={paesi:[],comps:[],genere:"",fascia:"",conf:false};return pannello()}
+  if(ev.target.closest("#papplica")){Object.assign(st,bozza);salva("filtri",st);chiudiFiltri();vista="elenco";chips();disegna();nascondi(false);return}
+  if(ev.target.closest("#nascondi"))return nascondi(true);
+  if(ev.target.closest("#mostra"))return nascondi(false);
   const c=ev.target.closest(".chip[data-s]");
   if(c){const s=c.dataset.s;if(!s)st.sport=[];else st.sport=st.sport.includes(s)?st.sport.filter(x=>x!==s):[...st.sport,s];salva("filtri",st);vista="elenco";chips();disegna();return}
   const r=ev.target.closest(".ev");
   if(r){const e=evs.find(x=>x.id==r.dataset.id);selImp=e.imp;scheda(e);disegna();mappa.setView([e.im.lat,e.im.lng],Math.max(mappa.getZoom(),11));return}
   if(ev.target.closest("#indietro")){vista=selImp&&filtra().filter(e=>e.imp===selImp).length>1?"impianto":"elenco";if(vista==="elenco")selImp=null;selEv=null;disegna();return}
   if(ev.target.closest("#tutti")){vista="elenco";selImp=null;disegna();return}
-  if(ev.target.closest("#azzera")){st.sport=[];st.data="tutti";st.dist=0;testo="";$("#q").value="";$("#qx").hidden=true;salva("filtri",st);chips();disegna();return}
+  if(ev.target.closest("#azzera")){st.sport=[];st.data="tutti";st.dist=0;st.paesi=[];st.comps=[];st.genere="";st.fascia="";st.conf=false;testo="";$("#q").value="";$("#qx").hidden=true;salva("filtri",st);chips();disegna();return}
   if(ev.target.closest("#condividi")){const e=selEv,txt=`${e.titolo} · ${giornoLungo(e.d)} ore ${ora(e.d)} · ${e.im.nome}, ${e.im.citta}`,url=location.href.split("#")[0];
     if(navigator.share)navigator.share({title:"Sportaround",text:txt,url}).catch(()=>{});
     else navigator.clipboard?.writeText(txt+" "+url).then(()=>toast("Copiato: incollalo dove vuoi")).catch(()=>toast(txt));return}
 });
+document.addEventListener("keydown",ev=>{if(ev.key==="Escape"&&!$("#velo").hidden)chiudiFiltri()});
 document.addEventListener("change",ev=>{
+  if(ev.target.id==="fconf"&&bozza){bozza.conf=ev.target.checked;pannello();return}
   if(ev.target.id==="selData"){st.data=ev.target.value;salva("filtri",st);vista="elenco";disegna()}
   if(ev.target.id==="selDist"){st.dist=+ev.target.value;salva("filtri",st);if(st.dist&&!rif)toast("Tocca il mirino in alto o cerca una città per usare la distanza.");vista="elenco";disegna()}
 });
 $("#fCerca").addEventListener("submit",ev=>{ev.preventDefault();$("#q").blur();cerca($("#q").value)});
-$("#qx").addEventListener("click",()=>{$("#q").value="";$("#qx").hidden=true;testo="";rif=null;evs.forEach(e=>e.km=null);if(ioMk)ioMk.remove();$("#vicino").classList.remove("on");vista="elenco";chips();disegna();mappa.setView([42.3,12.6],6)});
+$("#qx").addEventListener("click",()=>{$("#q").value="";$("#qx").hidden=true;testo="";rif=null;evs.forEach(e=>e.km=null);if(ioMk)ioMk.remove();$("#vicino").classList.remove("on");vista="elenco";chips();disegna();mappa.setView([44.2,11.2],6)});
 $("#vicino").addEventListener("click",vicino);
 $("#maniglia").addEventListener("click",()=>{const f=$("#foglio");if(f.classList.contains("su")){f.classList.remove("su");f.classList.add("giu")}else if(f.classList.contains("giu"))f.classList.remove("giu");else f.classList.add("su")});
 mappa.on("click",()=>{$("#foglio").classList.remove("su")});
@@ -341,8 +417,10 @@ if(ios&&!app&&!leggi("inst")){const d=document.createElement("div");d.className=
 fetch("eventi.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{
   dati=j;
   evs=j.eventi.map((e,i)=>{const im=j.impianti[e.imp];return im&&{...e,id:i,im,d:quando(e.inizio),daConf:!!e.daConfermare,km:null,
-    cerca:[e.titolo,e.comp,im.nome,im.citta,nomeSport(e.sport)].join(" ").toLowerCase()}}).filter(Boolean);
-  chips();disegna();
+    paese:im.paese||"IT",base:e.comp.split(" · ")[0],genere:e.genere||(/femminil|women/i.test(e.comp+" "+e.titolo)?"F":"M"),
+    cerca:[e.titolo,e.comp,im.nome,im.citta,PAESI[im.paese||"IT"],nomeSport(e.sport)].join(" ").toLowerCase()}}).filter(Boolean);
+  const note=new Set(evs.map(e=>e.base));st.comps=st.comps.filter(c=>note.has(c));
+  chips();disegna();if(leggi("nascosto"))nascondi(true);
 }).catch(()=>{$("#corpo").innerHTML='<div class="vuoto"><b>Non riesco a caricare gli eventi.</b>Controlla la connessione e riapri l\'app.</div>'});
 
 if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
