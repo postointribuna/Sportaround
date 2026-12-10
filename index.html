@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sportaround</title>
+<meta name="claude:search" content="Sportaround è una web app a mappa per scoprire gli eventi sportivi dal vivo vicino a te: partite e gare dei prossimi giorni, con orari, impianto, link ai biglietti e canale TV. Si filtra per sport, data e distanza, o si cerca una città. Mappa a tutto schermo con segnaposto colorati per sport e un pannello elenco in basso.">
+<meta name="description" content="Gli eventi sportivi dal vivo vicino a te: cosa si gioca, dove e quando.">
+<meta name="theme-color" content="#FF4B2B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sportaround">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icona-180.png">
+<link rel="icon" href="icona.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+/* VOICE: vivace e pratico, come un tabellone delle partite in piazza.
+   IDEA: il biglietto di una partita appuntato sulla mappa.
+   PICTURE: la mappa a tutto schermo con segnaposto colorati per sport.
+   COLOUR+TYPE: bianco, inchiostro #13161B, vermiglio #FF4B2B del segnaposto; Barlow Condensed per orari e titoli, Barlow per il testo.
+   LAYOUT: mappa piena, barra di ricerca in alto, filtri a scorrimento, pannello elenco/scheda in basso (a sinistra da 900px). */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15181d);--soft:light-dark(#f2f3f5,#20242b);--ink:light-dark(#13161B,#eef0f3);--mute:light-dark(#5b6270,#a3aab6);--line:light-dark(#e3e5e9,#2c313a);--acc:#FF4B2B;--acc-ink:#ffffff;--sh:0 6px 24px rgba(10,14,20,.18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Barlow,system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.05;margin:0}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#mappa{position:fixed;inset:0;background:var(--soft)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.9) saturate(.6)}}
+:root[data-theme=dark] .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.9) saturate(.6)}
+.top{position:fixed;z-index:1000;left:0;right:0;top:0;padding:calc(env(safe-area-inset-top) + 10px) max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left));pointer-events:none}
+.top>*{pointer-events:auto}
+.barra{display:flex;gap:8px;align-items:center;background:var(--bg);border-radius:16px;box-shadow:var(--sh);padding:6px 6px 6px 10px;max-width:560px}
+.logo{display:flex;align-items:center;gap:6px;flex:none;font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;font-size:22px;letter-spacing:.2px}
+.logo b{color:var(--acc)}
+.logo svg{width:28px;height:28px}
+.cerca{flex:1;display:flex;align-items:center;background:var(--soft);border-radius:11px;padding:0 4px 0 10px;height:40px}
+.cerca input{flex:1;border:0;background:none;font-size:16px;outline:0;height:100%}
+.ico{border:0;background:none;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;flex:none}
+.ico svg{width:20px;height:20px}
+.ico.on{background:var(--acc);color:var(--acc-ink)}
+@media(max-width:420px){.logo span{display:none}}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:10px 2px 6px;scrollbar-width:none;max-width:760px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:0;height:36px;padding:0 13px;border-radius:18px;background:var(--bg);box-shadow:0 2px 8px rgba(10,14,20,.14);font-weight:600;font-size:14px;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--c,var(--mute))}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chip select{border:0;background:none;font-weight:600;font-size:14px;appearance:none;-webkit-appearance:none;padding-right:2px}
+.sep{flex:none;width:1px;background:rgba(0,0,0,.15);margin:6px 2px}
+</style>
+<div class="top">
+  <form class="barra" id="fCerca" role="search">
+    <div class="logo" aria-label="Sportaround">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#FF4B2B" stroke-width="5" stroke-dasharray="120 50" stroke-linecap="round" transform="rotate(-60 32 32)"/><path d="M32 14c-7 0-12.5 5.4-12.5 12.2C19.5 35 32 48 32 48s12.5-13 12.5-21.8C44.5 19.4 39 14 32 14z" fill="currentColor"/><circle cx="32" cy="26.5" r="4.8" fill="#FF4B2B"/></svg>
+      <span>sport<b>around</b></span>
+    </div>
+    <label class="cerca"><input id="q" type="search" placeholder="Città, squadra o impianto" autocomplete="off" enterkeyhint="search" aria-label="Cerca"><button class="ico" type="button" id="qx" hidden aria-label="Cancella ricerca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></label>
+    <button class="ico" type="button" id="vicino" aria-label="Vicino a me" title="Vicino a me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button>
+  </form>
+  <div class="chips" id="chips" aria-label="Filtri"></div>
+</div>
+
+<style>
+.foglio{position:fixed;z-index:1000;left:0;right:0;bottom:0;background:var(--bg);border-radius:20px 20px 0 0;box-shadow:0 -6px 24px rgba(10,14,20,.16);display:flex;flex-direction:column;height:44vh;transition:height .25s ease;padding-bottom:env(safe-area-inset-bottom)}
+.foglio.su{height:84vh}.foglio.giu{height:118px}
+.maniglia{border:0;background:none;padding:8px 16px 4px;display:flex;flex-direction:column;align-items:stretch;gap:8px;text-align:left}
+.maniglia::before{content:"";align-self:center;width:40px;height:5px;border-radius:3px;background:var(--line)}
+.testa{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.testa h2{font-size:26px}
+.testa small{color:var(--mute);font-size:14px}
+.corpo{flex:1;overflow-y:auto;padding:0 16px 20px;overscroll-behavior:contain}
+@media(min-width:900px){.foglio,.foglio.su,.foglio.giu{left:12px;top:118px;bottom:12px;width:390px;height:auto;border-radius:18px}.maniglia::before{display:none}}
+.giorno{position:sticky;top:0;background:var(--bg);padding:12px 0 6px;font-size:13px;font-weight:600;color:var(--mute);border-bottom:1px solid var(--line);z-index:1}
+.ev{display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 12px;width:100%;border:0;background:none;text-align:left;padding:12px 0;border-bottom:1px solid var(--line)}
+.ev .ora{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;font-size:26px;line-height:1;grid-row:span 3;white-space:nowrap}
+.ev .ora small{display:block;font:500 11px/1.2 Barlow;color:var(--mute);margin-top:3px}
+.ev h3{font-size:20px}
+.meta{font-size:14px;color:var(--mute)}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600}
+.tag i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.vuoto{padding:28px 4px;color:var(--mute)}
+.vuoto b{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
+.nota{font-size:13px;color:var(--mute);padding-top:14px}
+.link{border:0;background:none;color:var(--acc);font-weight:600;padding:0}
+</style>
+<section class="foglio" id="foglio" aria-label="Eventi">
+  <button class="maniglia" id="maniglia" aria-label="Allarga o riduci l'elenco"><span class="testa"><h2 id="titolo">Eventi</h2><small id="sotto"></small></span></button>
+  <div class="corpo" id="corpo"><p class="vuoto">Carico gli eventi…</p></div>
+</section>
+
+<style>
+.scheda .indietro{display:block;margin:2px 0 12px;min-height:32px}
+.scheda h2{font-size:34px;text-wrap:balance;margin:6px 0 4px}
+.quando{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin:10px 0 2px}
+.quando .grande{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;font-size:44px;line-height:1}
+.quando span{color:var(--mute)}
+.avviso{display:inline-block;background:light-dark(#fff1e6,#3a2418);color:light-dark(#a23b12,#ffb08f);font-size:13px;font-weight:600;padding:3px 8px;border-radius:6px;margin-top:6px}
+.dove{margin:14px 0;padding:12px 14px;border-radius:12px;background:var(--soft)}
+.dove b{display:block}
+.azioni{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.btn{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;border:0;background:var(--soft);font-weight:600;text-decoration:none;color:inherit;text-align:center;padding:6px 10px}
+.btn.pri{background:var(--acc);color:var(--acc-ink);grid-column:1/-1;font-size:17px}
+.tv{margin-top:6px;padding:14px;border-radius:12px;border:2px dashed var(--line)}
+.tv b{font-family:"Barlow Condensed",Barlow,sans-serif;font-size:20px}
+.tv a{color:var(--acc);font-weight:600}
+.toast{position:fixed;z-index:1100;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top) + 112px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;box-shadow:var(--sh);max-width:90vw}
+.inst{position:fixed;z-index:1050;left:12px;right:12px;bottom:calc(44vh + 10px);background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 44px 12px 14px;font-size:14px;box-shadow:var(--sh);max-width:520px}
+.inst button{position:absolute;right:4px;top:4px;border:0;background:none;color:inherit;width:40px;height:40px;font-size:20px}
+.pin{width:34px;height:42px;position:relative}
+.pin svg{width:34px;height:42px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
+.pin em{position:absolute;right:-6px;top:-4px;min-width:20px;height:20px;border-radius:10px;background:#13161B;color:#fff;font:700 12px/20px Barlow;font-style:normal;text-align:center;padding:0 5px;border:2px solid #fff}
+.pin.sel svg{transform:scale(1.2);transform-origin:50% 100%}
+.io{width:18px;height:18px;border-radius:50%;background:#2F7BF6;border:3px solid #fff;box-shadow:0 0 0 6px rgba(47,123,246,.25)}
+</style>
+<div id="mappa" aria-label="Mappa degli eventi"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const SPORT={
+  calcio:{nome:"Calcio",c:"#1F9D55"},
+  pallavolo:{nome:"Pallavolo",c:"#7B5CE0"},
+  basket:{nome:"Basket",c:"#F07B1F"},
+  invernali:{nome:"Sport invernali",c:"#2B8FE0"},
+  rugby:{nome:"Rugby",c:"#C2414F"},
+  motori:{nome:"Motori",c:"#D7263D"},
+  altro:{nome:"Altro",c:"#6B7280"}
+};
+const DATE=[["tutti","Tutte le date"],["oggi","Oggi"],["domani","Domani"],["weekend","Weekend"],["7g","Prossimi 7 giorni"]];
+const DIST=[[0,"Qualsiasi distanza"],[10,"Entro 10 km"],[25,"Entro 25 km"],[50,"Entro 50 km"],[100,"Entro 100 km"],[200,"Entro 200 km"]];
+const PIT="https://www.instagram.com/postointribuna/";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const leggi=k=>{try{return JSON.parse(localStorage.getItem("sa_"+k))}catch(e){return null}};
+const salva=(k,v)=>{try{localStorage.setItem("sa_"+k,JSON.stringify(v))}catch(e){}};
+
+let dati={eventi:[],impianti:{}},evs=[];
+const st=Object.assign({sport:[],data:"tutti",dist:0},leggi("filtri")||{});
+let rif=null,testo="",selImp=null,selEv=null,vista="elenco";
+
+const mappa=L.map("mappa",{zoomControl:false,attributionControl:true}).setView([42.3,12.6],6);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(mappa);
+const strato=L.layerGroup().addTo(mappa);
+let ioMk=null;
+
+const quando=s=>{const[d,t]=s.split("T"),[y,m,g]=d.split("-").map(Number),[h,mi]=(t||"00:00").split(":").map(Number);return new Date(y,m-1,g,h,mi)};
+const km=(a,b)=>{const R=6371,r=x=>x*Math.PI/180,dl=r(b.lat-a.lat),dg=r(b.lng-a.lng);const x=Math.sin(dl/2)**2+Math.cos(r(a.lat))*Math.cos(r(b.lat))*Math.sin(dg/2)**2;return 2*R*Math.asin(Math.sqrt(x))};
+const fmtKm=d=>d<10?d.toFixed(1).replace(".",",")+" km":Math.round(d)+" km";
+const giornoLungo=d=>d.toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long"});
+const ora=d=>d.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"});
+const inizioGiorno=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
+const col=s=>(SPORT[s]||SPORT.altro).c;
+const nomeSport=s=>(SPORT[s]||SPORT.altro).nome;
+
+function finestra(){
+  const ora0=new Date(),oggi=inizioGiorno(ora0),g=864e5;
+  switch(st.data){
+    case"oggi":return[oggi,new Date(+oggi+g)];
+    case"domani":return[new Date(+oggi+g),new Date(+oggi+2*g)];
+    case"weekend":{const w=oggi.getDay();let ven=new Date(+oggi+((5-w+7)%7)*g);if(w===6)ven=new Date(+oggi-g);if(w===0)ven=new Date(+oggi-2*g);return[new Date(+ven+18*36e5),new Date(+ven+3*g)]}
+    case"7g":return[oggi,new Date(+oggi+8*g)];
+    default:return[null,null];
+  }
+}
+
+function filtra(){
+  const now=Date.now(),[da,a]=finestra(),t=testo.toLowerCase();
+  return evs.filter(e=>{
+    if(+e.d+3*36e5<now)return false;
+    if(st.sport.length&&!st.sport.includes(e.sport))return false;
+    if(da&&(e.d<da||e.d>=a))return false;
+    if(rif&&st.dist&&e.km>st.dist)return false;
+    if(t&&!e.cerca.includes(t))return false;
+    return true;
+  }).sort((x,y)=>x.d-y.d||(x.km??0)-(y.km??0));
+}
+
+function chips(){
+  const presenti=[...new Set(evs.map(e=>e.sport))];
+  const tutti=!st.sport.length;
+  let h=`<button class="chip" data-s="" aria-pressed="${tutti}">Tutti gli sport</button>`;
+  h+=presenti.map(s=>`<button class="chip" data-s="${esc(s)}" style="--c:${col(s)}" aria-pressed="${st.sport.includes(s)}"><i></i>${esc(nomeSport(s))}</button>`).join("");
+  h+=`<span class="sep"></span><label class="chip"><select id="selData" aria-label="Data">${DATE.map(([v,n])=>`<option value="${v}"${v===st.data?" selected":""}>${n}</option>`).join("")}</select></label>`;
+  h+=`<label class="chip"${rif?"":" title=\"Usa «vicino a me» o cerca una città\""}><select id="selDist" aria-label="Distanza">${DIST.map(([v,n])=>`<option value="${v}"${v==st.dist?" selected":""}>${n}</option>`).join("")}</select></label>`;
+  $("#chips").innerHTML=h;
+}
+
+function pinIcon(c,n,sel){
+  return L.divIcon({className:"",iconSize:[34,42],iconAnchor:[17,42],html:`<div class="pin${sel?" sel":""}"><svg viewBox="0 0 34 42"><path d="M17 1C8.2 1 1 8 1 16.6 1 28 17 41 17 41s16-13 16-24.4C33 8 25.8 1 17 1z" fill="${c}" stroke="#fff" stroke-width="2"/><circle cx="17" cy="16" r="6" fill="#fff"/></svg>${n>1?`<em>${n}</em>`:""}</div>`});
+}
+
+function disegna(){
+  const lista=filtra();
+  strato.clearLayers();
+  const per={};
+  lista.forEach(e=>(per[e.imp]=per[e.imp]||[]).push(e));
+  Object.entries(per).forEach(([k,arr])=>{
+    const im=dati.impianti[k];if(!im)return;
+    L.marker([im.lat,im.lng],{icon:pinIcon(col(arr[0].sport),arr.length,k===selImp),title:im.nome,keyboard:true}).on("click",()=>apriImpianto(k)).addTo(strato);
+  });
+  if(vista==="scheda"&&selEv)return scheda(selEv);
+  if(vista==="impianto"&&selImp&&per[selImp])return elenco(per[selImp],dati.impianti[selImp]);
+  vista="elenco";selImp=null;elenco(lista);
+}
+
+function riga(e){
+  return `<button class="ev" data-id="${e.id}"><span class="ora">${e.daConf?"~":""}${ora(e.d)}<small>${e.km!=null?fmtKm(e.km):""}</small></span>
+  <span class="tag" style="--c:${col(e.sport)}"><i></i>${esc(e.comp)}</span>
+  <h3>${esc(e.titolo)}</h3>
+  <span class="meta">${esc(e.im.nome)} · ${esc(e.im.citta)}</span></button>`;
+}
+
+function elenco(lista,im){
+  const [da]=finestra();
+  const etDate=DATE.find(x=>x[0]===st.data)[1].toLowerCase();
+  $("#titolo").textContent=im?im.nome:(rif?"Vicino a "+rif.nome:"Eventi dal vivo");
+  $("#sotto").textContent=`${lista.length} ${lista.length===1?"evento":"eventi"}${im?" · "+im.citta:" · "+etDate}`;
+  let h="";
+  if(im)h+=`<p><button class="link" id="tutti">← Tutti gli eventi</button></p>`;
+  if(!lista.length){
+    h+=`<div class="vuoto"><b>Nessun evento con questi filtri.</b>${rif&&st.dist?"Prova ad allargare la distanza o a cambiare le date.":"Prova a cambiare sport o date."}<p><button class="link" id="azzera">Togli tutti i filtri</button></p></div>`;
+  }else{
+    let g="";
+    lista.forEach(e=>{const gg=giornoLungo(e.d);if(gg!==g){g=gg;h+=`<div class="giorno">${esc(gg.charAt(0).toUpperCase()+gg.slice(1))}</div>`}h+=riga(e)});
+  }
+  h+=`<p class="nota">Dati aggiornati al ${esc(new Date(dati.aggiornato+"T12:00").toLocaleDateString("it-IT",{day:"numeric",month:"long"}))}. Gli orari con ~ sono da confermare: controlla sempre il sito ufficiale prima di partire.</p>`;
+  $("#corpo").innerHTML=h;$("#corpo").scrollTop=0;
+}
+
+function scheda(e){
+  vista="scheda";selEv=e;
+  const conf=e.daConf?`<span class="avviso">Orario da confermare</span>`:"";
+  const big=e.biglietti?`<a class="btn pri" href="${esc(e.biglietti)}" target="_blank" rel="noopener">Biglietti sul sito ufficiale</a>`
+    :`<a class="btn pri" href="https://www.google.com/search?q=${encodeURIComponent(e.titolo+" biglietti "+e.im.citta)}" target="_blank" rel="noopener">Cerca i biglietti</a>`;
+  const tv=e.tv&&e.tv.length?`In TV su ${esc(e.tv.join(", "))}.`:"Canale TV ancora da confermare.";
+  $("#titolo").textContent=nomeSport(e.sport);
+  $("#sotto").textContent=e.km!=null?fmtKm(e.km)+" da "+rif.nome:e.im.citta;
+  $("#corpo").innerHTML=`<div class="scheda"><button class="link indietro" id="indietro">← Torna all'elenco</button>
+  <span class="tag" style="--c:${col(e.sport)}"><i></i>${esc(e.comp)}</span>
+  <h2>${esc(e.titolo)}</h2>
+  <div class="quando"><span class="grande">${ora(e.d)}</span><span>${esc(giornoLungo(e.d))}</span></div>${conf}
+  ${e.dettaglio?`<p class="meta">${esc(e.dettaglio)}</p>`:""}
+  <div class="dove"><b>${esc(e.im.nome)}</b><span class="meta">${esc(e.im.citta)}${e.km!=null?" · "+fmtKm(e.km):""}</span></div>
+  <div class="azioni">${big}
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${e.im.lat},${e.im.lng}" target="_blank" rel="noopener">Portami lì</a>
+    <button class="btn" id="condividi">Condividi</button></div>
+  <div class="tv"><b>Non puoi andare?</b><br>${tv}<br><a href="${PIT}" target="_blank" rel="noopener">Tutto lo sport in TV, ogni giorno: Posto in Tribuna →</a></div></div>`;
+  $("#corpo").scrollTop=0;
+  if($("#foglio").classList.contains("giu"))$("#foglio").classList.remove("giu");
+}
+
+function apriImpianto(k){
+  selImp=k;vista="impianto";selEv=null;
+  const lista=filtra().filter(e=>e.imp===k);
+  if(lista.length===1){vista="scheda";selEv=lista[0]}
+  const im=dati.impianti[k];mappa.panTo([im.lat,im.lng]);
+  disegna();
+}
+
+function toast(t){const d=document.createElement("div");d.className="toast";d.textContent=t;document.body.append(d);setTimeout(()=>d.remove(),2600)}
+
+function impostaRif(lat,lng,nome,zoom){
+  rif={lat,lng,nome};
+  evs.forEach(e=>e.km=km(rif,e.im));
+  if(ioMk)ioMk.remove();
+  ioMk=L.marker([lat,lng],{icon:L.divIcon({className:"",html:'<div class="io"></div>',iconSize:[18,18],iconAnchor:[9,9]}),interactive:false}).addTo(mappa);
+  if(!st.dist){st.dist=50;salva("filtri",st)}
+  mappa.setView([lat,lng],zoom||9);
+  vista="elenco";selImp=null;chips();disegna();
+}
+
+function vicino(){
+  if(!navigator.geolocation)return toast("Il telefono non condivide la posizione: cerca una città.");
+  $("#vicino").classList.add("on");
+  navigator.geolocation.getCurrentPosition(p=>impostaRif(p.coords.latitude,p.coords.longitude,"te"),
+    ()=>{$("#vicino").classList.remove("on");toast("Posizione non disponibile: consenti la posizione a Chrome nelle impostazioni dell'iPhone, oppure cerca una città.")},
+    {enableHighAccuracy:false,timeout:10000,maximumAge:3e5});
+}
+
+async function cerca(q){
+  q=q.trim();if(!q)return;
+  const t=q.toLowerCase();
+  if(evs.some(e=>e.cerca.includes(t))){testo=t;$("#qx").hidden=false;vista="elenco";selImp=null;disegna();
+    const b=filtra().map(e=>[e.im.lat,e.im.lng]);if(b.length)mappa.fitBounds(b,{padding:[60,60],maxZoom:11});return}
+  try{
+    const r=await fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=it&accept-language=it&q="+encodeURIComponent(q));
+    const j=await r.json();
+    if(!j.length)return toast("Non trovo «"+q+"». Prova con il nome di una città.");
+    $("#vicino").classList.remove("on");$("#qx").hidden=false;testo="";
+    impostaRif(+j[0].lat,+j[0].lon,j[0].display_name.split(",")[0],10);
+  }catch(e){toast("Ricerca non disponibile senza connessione.")}
+}
+
+document.addEventListener("click",ev=>{
+  const c=ev.target.closest(".chip[data-s]");
+  if(c){const s=c.dataset.s;if(!s)st.sport=[];else st.sport=st.sport.includes(s)?st.sport.filter(x=>x!==s):[...st.sport,s];salva("filtri",st);vista="elenco";chips();disegna();return}
+  const r=ev.target.closest(".ev");
+  if(r){const e=evs.find(x=>x.id==r.dataset.id);selImp=e.imp;scheda(e);disegna();mappa.setView([e.im.lat,e.im.lng],Math.max(mappa.getZoom(),11));return}
+  if(ev.target.closest("#indietro")){vista=selImp&&filtra().filter(e=>e.imp===selImp).length>1?"impianto":"elenco";if(vista==="elenco")selImp=null;selEv=null;disegna();return}
+  if(ev.target.closest("#tutti")){vista="elenco";selImp=null;disegna();return}
+  if(ev.target.closest("#azzera")){st.sport=[];st.data="tutti";st.dist=0;testo="";$("#q").value="";$("#qx").hidden=true;salva("filtri",st);chips();disegna();return}
+  if(ev.target.closest("#condividi")){const e=selEv,txt=`${e.titolo} · ${giornoLungo(e.d)} ore ${ora(e.d)} · ${e.im.nome}, ${e.im.citta}`,url=location.href.split("#")[0];
+    if(navigator.share)navigator.share({title:"Sportaround",text:txt,url}).catch(()=>{});
+    else navigator.clipboard?.writeText(txt+" "+url).then(()=>toast("Copiato: incollalo dove vuoi")).catch(()=>toast(txt));return}
+});
+document.addEventListener("change",ev=>{
+  if(ev.target.id==="selData"){st.data=ev.target.value;salva("filtri",st);vista="elenco";disegna()}
+  if(ev.target.id==="selDist"){st.dist=+ev.target.value;salva("filtri",st);if(st.dist&&!rif)toast("Tocca il mirino in alto o cerca una città per usare la distanza.");vista="elenco";disegna()}
+});
+$("#fCerca").addEventListener("submit",ev=>{ev.preventDefault();$("#q").blur();cerca($("#q").value)});
+$("#qx").addEventListener("click",()=>{$("#q").value="";$("#qx").hidden=true;testo="";rif=null;evs.forEach(e=>e.km=null);if(ioMk)ioMk.remove();$("#vicino").classList.remove("on");vista="elenco";chips();disegna();mappa.setView([42.3,12.6],6)});
+$("#vicino").addEventListener("click",vicino);
+$("#maniglia").addEventListener("click",()=>{const f=$("#foglio");if(f.classList.contains("su")){f.classList.remove("su");f.classList.add("giu")}else if(f.classList.contains("giu"))f.classList.remove("giu");else f.classList.add("su")});
+mappa.on("click",()=>{$("#foglio").classList.remove("su")});
+
+// suggerimento per installare su iPhone (una sola volta)
+const ios=/iPhone|iPad|iPod/.test(navigator.userAgent),app=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+if(ios&&!app&&!leggi("inst")){const d=document.createElement("div");d.className="inst";
+  d.innerHTML=`Mettila sulla schermata Home: tocca <b>Condividi</b> (in Chrome è nella barra dell'indirizzo) e poi <b>Aggiungi alla schermata Home</b>.<button aria-label="Chiudi">×</button>`;
+  d.querySelector("button").onclick=()=>{d.remove();salva("inst",1)};document.body.append(d)}
+
+fetch("eventi.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{
+  dati=j;
+  evs=j.eventi.map((e,i)=>{const im=j.impianti[e.imp];return im&&{...e,id:i,im,d:quando(e.inizio),daConf:!!e.daConfermare,km:null,
+    cerca:[e.titolo,e.comp,im.nome,im.citta,nomeSport(e.sport)].join(" ").toLowerCase()}}).filter(Boolean);
+  chips();disegna();
+}).catch(()=>{$("#corpo").innerHTML='<div class="vuoto"><b>Non riesco a caricare gli eventi.</b>Controlla la connessione e riapri l\'app.</div>'});
+
+if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+}
+</script>
+</body>
+</html>

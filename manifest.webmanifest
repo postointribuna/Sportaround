@@ -1,0 +1,16 @@
+{
+  "name": "Sportaround",
+  "short_name": "Sportaround",
+  "description": "Gli eventi sportivi dal vivo vicino a te: cosa si gioca, dove e quando.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FF4B2B",
+  "icons": [
+    {"src": "icona-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icona-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icona-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
