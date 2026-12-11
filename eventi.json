@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-10",
- "nota": "Prima raccolta manuale. Orari italiani. Fonti: Lega Serie A (via TMW 06/12/2026), Serie B (TMW, Sport Flash), Lega Volley (Corriere dello Sport, Eurosport), FIS e uffici turistici di Val Gardena e Alta Badia, OA Sport. Aggiunti: LBA e A2 basket (LBA, LNP), A1 femminile basket (LBF), A1 volley femminile (LVF), Serie A Women (FIGC), Serie C (Lega Pro, Diretta, Antenna Sud), ICE Hockey League (HCB, HC Pustertal), URC e Serie A Elite (FIR), Serie A Gold pallamano (FIGH), pallanuoto A1 (FIN). Paesi confinanti: LFP (Ligue 1), Swiss Football League (via nau.ch), bundesliga.at, SIHF/SRF (hockey), FIS (sci alpino), LNR (Top 14).",
+ "nota": "Prima raccolta manuale. Orari italiani. Fonti: Lega Serie A (via TMW 06/12/2026), Serie B (TMW, Sport Flash), Lega Volley (Corriere dello Sport, Eurosport), FIS e uffici turistici di Val Gardena e Alta Badia, OA Sport. Aggiunti: LBA e A2 basket (LBA, LNP), A1 femminile basket (LBF), A1 volley femminile (LVF), Serie A Women (FIGC), Serie C (Lega Pro, Diretta, Antenna Sud), ICE Hockey League (HCB, HC Pustertal), URC e Serie A Elite (FIR), Serie A Gold pallamano (FIGH), pallanuoto A1 (FIN). Paesi confinanti: LFP (Ligue 1), Swiss Football League (via nau.ch), bundesliga.at, SIHF/SRF (hockey), FIS (sci alpino), LNR (Top 14). Altri sport: CHI Genève, FIJLKAM, FPI Liguria.",
  "impianti": {
   "friuli": {
    "nome": "Bluenergy Stadium",
@@ -967,6 +967,25 @@
    "lat": 47.0464,
    "lng": 15.4547,
    "paese": "AT"
+  },
+  "ch_palexpo": {
+   "nome": "Palexpo",
+   "citta": "Ginevra (Le Grand-Saconnex)",
+   "lat": 46.2346,
+   "lng": 6.1183,
+   "paese": "CH"
+  },
+  "lignano_efa": {
+   "nome": "Palazzetto Bella Italia Efa Village",
+   "citta": "Lignano Sabbiadoro",
+   "lat": 45.674,
+   "lng": 13.104
+  },
+  "albisola_besio": {
+   "nome": "PalaBesio",
+   "citta": "Albisola Superiore",
+   "lat": 44.337,
+   "lng": 8.51
   }
  },
  "eventi": [
@@ -2866,6 +2885,55 @@
    "inizio": "2026-12-19T14:30",
    "imp": "fr_gerland",
    "tv": []
+  },
+  {
+   "sport": "equitazione",
+   "comp": "CHI di Ginevra · salto ostacoli",
+   "titolo": "CHI di Ginevra, 100ª edizione",
+   "inizio": "2026-12-11T13:00",
+   "imp": "ch_palexpo",
+   "tv": [],
+   "daConfermare": true,
+   "biglietti": "https://www.chi-geneve.ch",
+   "dettaglio": "Concorso dal 9 al 13 dicembre: gare tutto il giorno, sessione serale"
+  },
+  {
+   "sport": "equitazione",
+   "comp": "CHI di Ginevra · salto ostacoli",
+   "titolo": "CHI di Ginevra · sessione serale del sabato",
+   "inizio": "2026-12-12T17:30",
+   "imp": "ch_palexpo",
+   "tv": [],
+   "biglietti": "https://www.chi-geneve.ch"
+  },
+  {
+   "sport": "equitazione",
+   "comp": "CHI di Ginevra · salto ostacoli",
+   "titolo": "CHI di Ginevra · Gran Premio della domenica",
+   "inizio": "2026-12-13T13:00",
+   "imp": "ch_palexpo",
+   "tv": [],
+   "daConfermare": true,
+   "biglietti": "https://www.chi-geneve.ch",
+   "dettaglio": "Tappa del Rolex Grand Slam of Show Jumping"
+  },
+  {
+   "sport": "combattimento",
+   "comp": "Judo · Campionato italiano assoluto A1",
+   "titolo": "Campionati italiani assoluti di judo",
+   "inizio": "2026-12-12T09:00",
+   "imp": "lignano_efa",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "combattimento",
+   "comp": "Pugilato · riunione internazionale",
+   "titolo": "Pugilato: Italia - Francia",
+   "inizio": "2026-12-13T18:00",
+   "imp": "albisola_besio",
+   "tv": [],
+   "dettaglio": "Circa 21 incontri, con la sfida a squadre Italia-Francia"
   }
  ]
 }
