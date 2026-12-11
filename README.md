@@ -30,7 +30,7 @@ In `eventi.json`, dentro `"eventi"`, una riga così:
 - `genere` (facoltativo): `"F"` per una gara femminile se non si capisce già da «femminile»/«Women» nel nome.
 - `"daConfermare": true` quando l'orario non è ufficiale: nell'app compare con «~» e un avviso.
 - Senza `biglietti` l'app mostra «Cerca i biglietti» (ricerca Google).
-- `sport` può essere: `calcio`, `pallavolo`, `basket`, `invernali`, `rugby`, `motori`, `altro`.
+- `sport` può essere: `calcio`, `pallavolo`, `basket`, `invernali`, `hockey`, `curling`, `rugby`, `pallamano`, `pallanuoto`, `padel`, `ciclismo`, `atletica`, `motori`, `altro`.
 - `dettaglio` (facoltativo): una riga in più, es. «2ª manche alle 13:30».
 
 ## Prossime versioni
