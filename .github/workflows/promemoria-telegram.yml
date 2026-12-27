@@ -1,0 +1,52 @@
+name: Promemoria Telegram (richieste da approvare)
+
+# Ogni giorno controlla se ci sono richieste di modifica (pull request) aperte
+# e, se ce ne sono, rimanda su Telegram i link per approvarle, finché non sono approvate.
+# Avviandolo a mano (Run workflow) manda sempre un messaggio, anche di sola prova.
+on:
+  schedule:
+    - cron: "15 8 * * *"   # 08:15 UTC = 09:15 in inverno, 10:15 con l'ora legale
+    - cron: "30 18 * * *"  # 18:30 UTC = 19:30 in inverno, 20:30 con l'ora legale
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  promemoria:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Cerca richieste aperte e avvisa
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          EVENTO: ${{ github.event_name }}
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ vars.TELEGRAM_CHAT_ID || secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -z "$TOKEN" ] || [ -z "$CHAT" ]; then
+            echo "Telegram non configurato: servono TELEGRAM_BOT_TOKEN (segreto) e TELEGRAM_CHAT_ID."
+            exit 1
+          fi
+          ELENCO=$(gh api "repos/$REPO/pulls?state=open&per_page=20" \
+            --jq '.[] | "• \(.title) (#\(.number)), aperta il \(.created_at[8:10])/\(.created_at[5:7])\n\(.html_url)"')
+          if [ -n "$ELENCO" ]; then
+            TESTO=$(printf '⏰ Sportaround: richieste ancora da approvare\n\n%s\n\nApri il link e tocca «Merge pull request», altrimenti l’app non si aggiorna.' "$ELENCO")
+          elif [ "$EVENTO" = "workflow_dispatch" ]; then
+            TESTO='✅ Sportaround: messaggio di prova. Le notifiche funzionano e non ci sono richieste da approvare.'
+          else
+            echo "Nessuna richiesta aperta."
+            exit 0
+          fi
+          RISPOSTA=$(curl -sS -X POST "https://api.telegram.org/bot${TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${CHAT}" \
+            --data-urlencode "text=${TESTO}" \
+            --data-urlencode "disable_web_page_preview=true")
+          if echo "$RISPOSTA" | grep -q '"ok":true'; then
+            echo "Promemoria inviato."
+          else
+            echo "Telegram ha rifiutato il messaggio: $(echo "$RISPOSTA" | sed 's/bot[0-9]*:[A-Za-z0-9_-]*/bot***/g')"
+            exit 1
+          fi
