@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "nota": "Aggiornamento del 21/12 (21/12-3/1). Orari italiani. Fonti: Lega Serie A, DAZN, calcioefinanza, TuttoMercatoWeb (calcio); legavolley.it, Tuttosport (pallavolo); Sky Sport, Eurolega (basket); FIS, Sky Sport, il Giorno (sci); tio.ch, SCL Tigers (hockey). Copertura incompleta: serie minori, rugby, hockey ICE/Alps, sport individuali e parte dell'estero non verificati.",
+ "aggiornato": "2026-12-28",
+ "nota": "Aggiornamento del 28/12 (28/12-10/1). Orari italiani. Fonti: TuttoMercatoWeb, Lega Serie A, Lega Serie B/C (calcio); legavolley.it, DAZN, Corriere dello Sport (pallavolo); Lega Basket, Eurolega, Sky Sport (basket); oasport, FIS, fassa.com, nume.ch (sci); betexplorer, SCL Tigers, nume.ch (hockey); Ligue 1, rugbypass (estero); marathons.com (atletica). Molti orari di pallavolo, hockey ed estero sono da confermare. Copertura incompleta: pallamano, pallanuoto, sport individuali minori e parte dell'estero non verificati.",
  "impianti": {
   "domus": {
    "nome": "Unipol Domus",
@@ -170,18 +170,6 @@
    "lat": 45.4975,
    "lng": 12.248
   },
-  "saslong": {
-   "nome": "Pista Saslong",
-   "citta": "Santa Cristina Val Gardena",
-   "lat": 46.56,
-   "lng": 11.721
-  },
-  "granrisa": {
-   "nome": "Pista Gran Risa",
-   "citta": "La Villa (Alta Badia)",
-   "lat": 46.588,
-   "lng": 11.897
-  },
   "roma_maxima": {
    "nome": "Impianto da confermare",
    "citta": "Roma",
@@ -224,12 +212,6 @@
    "lat": 45.634,
    "lng": 13.81
   },
-  "paladozza": {
-   "nome": "PalaDozza",
-   "citta": "Bologna",
-   "lat": 44.4925,
-   "lng": 11.3345
-  },
   "carnera": {
    "nome": "PalaCarnera",
    "citta": "Udine",
@@ -253,66 +235,6 @@
    "citta": "Reggio Emilia",
    "lat": 44.696,
    "lng": 10.63
-  },
-  "a2_caserta": {
-   "nome": "Impianto da confermare",
-   "citta": "Caserta",
-   "lat": 41.0726,
-   "lng": 14.3323
-  },
-  "a2_mestre": {
-   "nome": "Impianto da confermare",
-   "citta": "Venezia Mestre",
-   "lat": 45.4906,
-   "lng": 12.242
-  },
-  "a2_cividale": {
-   "nome": "Impianto da confermare",
-   "citta": "Cividale del Friuli",
-   "lat": 46.0939,
-   "lng": 13.432
-  },
-  "a2_avellino": {
-   "nome": "Impianto da confermare",
-   "citta": "Avellino",
-   "lat": 40.9146,
-   "lng": 14.7906
-  },
-  "a2_brindisi": {
-   "nome": "Impianto da confermare",
-   "citta": "Brindisi",
-   "lat": 40.6327,
-   "lng": 17.9418
-  },
-  "a2_forli": {
-   "nome": "Impianto da confermare",
-   "citta": "Forlì",
-   "lat": 44.2227,
-   "lng": 12.0407
-  },
-  "a2_rimini": {
-   "nome": "Impianto da confermare",
-   "citta": "Rimini",
-   "lat": 44.0678,
-   "lng": 12.5695
-  },
-  "a2_torino": {
-   "nome": "Impianto da confermare",
-   "citta": "Torino",
-   "lat": 45.0703,
-   "lng": 7.6869
-  },
-  "a2_ruvo": {
-   "nome": "Impianto da confermare",
-   "citta": "Ruvo di Puglia",
-   "lat": 41.115,
-   "lng": 16.487
-  },
-  "f_costa": {
-   "nome": "Impianto da confermare",
-   "citta": "Costa Masnaga",
-   "lat": 45.769,
-   "lng": 9.278
   },
   "v_chieri": {
    "nome": "PalaFenera",
@@ -338,72 +260,11 @@
    "lat": 44.393,
    "lng": 7.547
   },
-  "cf_sassuolo": {
-   "nome": "Impianto da confermare",
-   "citta": "Sassuolo",
-   "lat": 44.545,
-   "lng": 10.784
-  },
-  "cf_como": {
-   "nome": "Impianto da confermare",
-   "citta": "Como",
-   "lat": 45.8081,
-   "lng": 9.0852
-  },
   "lanfranchi": {
    "nome": "Stadio Sergio Lanfranchi",
    "citta": "Parma",
    "lat": 44.817,
    "lng": 10.305
-  },
-  "r_vicenza": {
-   "nome": "Impianto da confermare",
-   "citta": "Vicenza",
-   "lat": 45.53,
-   "lng": 11.56
-  },
-  "r_biella": {
-   "nome": "Cittadella del Rugby",
-   "citta": "Biella",
-   "lat": 45.553,
-   "lng": 8.042
-  },
-  "r_mogliano": {
-   "nome": "Impianto da confermare",
-   "citta": "Mogliano Veneto",
-   "lat": 45.561,
-   "lng": 12.237
-  },
-  "r_padova": {
-   "nome": "Centro Sportivo Memo Geremia",
-   "citta": "Padova",
-   "lat": 45.417,
-   "lng": 11.871
-  },
-  "r_viadana": {
-   "nome": "Impianto da confermare",
-   "citta": "Viadana",
-   "lat": 44.927,
-   "lng": 10.518
-  },
-  "h_conversano": {
-   "nome": "Pala San Giacomo",
-   "citta": "Conversano",
-   "lat": 40.968,
-   "lng": 17.114
-  },
-  "h_fasano": {
-   "nome": "Impianto da confermare",
-   "citta": "Fasano",
-   "lat": 40.835,
-   "lng": 17.36
-  },
-  "fr_groupama": {
-   "nome": "Groupama Stadium",
-   "citta": "Décines-Charpieu (Lione)",
-   "lat": 45.7653,
-   "lng": 4.9822,
-   "paese": "FR"
   },
   "fr_gerland": {
    "nome": "Matmut Stadium Gerland",
@@ -411,34 +272,6 @@
    "lat": 45.7238,
    "lng": 4.832,
    "paese": "FR"
-  },
-  "ch_letzigrund": {
-   "nome": "Stadion Letzigrund",
-   "citta": "Zurigo",
-   "lat": 47.3826,
-   "lng": 8.504,
-   "paese": "CH"
-  },
-  "ch_tuiliere": {
-   "nome": "Stade de la Tuilière",
-   "citta": "Losanna",
-   "lat": 46.5503,
-   "lng": 6.641,
-   "paese": "CH"
-  },
-  "ch_thun": {
-   "nome": "Stockhorn Arena",
-   "citta": "Thun",
-   "lat": 46.7417,
-   "lng": 7.634,
-   "paese": "CH"
-  },
-  "ch_geneve": {
-   "nome": "Stade de Genève",
-   "citta": "Ginevra",
-   "lat": 46.1772,
-   "lng": 6.1276,
-   "paese": "CH"
   },
   "ch_gottardo": {
    "nome": "Gottardo Arena",
@@ -482,20 +315,6 @@
    "lng": 8.515,
    "paese": "CH"
   },
-  "ch_stmoritz": {
-   "nome": "Pista Corviglia",
-   "citta": "St. Moritz",
-   "lat": 46.5,
-   "lng": 9.818,
-   "paese": "CH"
-  },
-  "li_rheinpark": {
-   "nome": "Rheinpark Stadion",
-   "citta": "Vaduz",
-   "lat": 47.14,
-   "lng": 9.511,
-   "paese": "LI"
-  },
   "bo_unipolhall": {
    "nome": "Unipol Hall (BolognaFiere)",
    "citta": "Bologna",
@@ -508,66 +327,6 @@
    "lat": 41.9292,
    "lng": 12.472
   },
-  "a2_cremona": {
-   "nome": "PalaRadi",
-   "citta": "Cremona",
-   "lat": 45.14,
-   "lng": 10.036
-  },
-  "a2_rieti": {
-   "nome": "PalaSojourner",
-   "citta": "Rieti",
-   "lat": 42.404,
-   "lng": 12.863
-  },
-  "a2_vigevano": {
-   "nome": "PalaElachem",
-   "citta": "Vigevano",
-   "lat": 45.315,
-   "lng": 8.857
-  },
-  "a2_pistoia": {
-   "nome": "PalaCarrara",
-   "citta": "Pistoia",
-   "lat": 43.9303,
-   "lng": 10.916
-  },
-  "a2_cento": {
-   "nome": "Impianto da confermare",
-   "citta": "Cento",
-   "lat": 44.727,
-   "lng": 11.289
-  },
-  "a2_montecatini": {
-   "nome": "Impianto da confermare",
-   "citta": "Montecatini Terme",
-   "lat": 43.883,
-   "lng": 10.771
-  },
-  "a2_livorno": {
-   "nome": "Impianto da confermare",
-   "citta": "Livorno",
-   "lat": 43.5485,
-   "lng": 10.3106
-  },
-  "a2_pesaro": {
-   "nome": "Impianto da confermare",
-   "citta": "Pesaro",
-   "lat": 43.9098,
-   "lng": 12.9131
-  },
-  "vigorito": {
-   "nome": "Stadio Ciro Vigorito",
-   "citta": "Benevento",
-   "lat": 41.1176,
-   "lng": 14.7816
-  },
-  "marmi": {
-   "nome": "Stadio dei Marmi",
-   "citta": "Carrara",
-   "lat": 44.0727,
-   "lng": 10.084
-  },
   "menti_vi": {
    "nome": "Stadio Romeo Menti",
    "citta": "Vicenza",
@@ -579,12 +338,6 @@
    "citta": "Padova",
    "lat": 45.4343,
    "lng": 11.8437
-  },
-  "castellani": {
-   "nome": "Stadio Carlo Castellani",
-   "citta": "Empoli",
-   "lat": 43.7265,
-   "lng": 10.955
   },
   "delduca": {
    "nome": "Stadio Cino e Lillo Del Duca",
@@ -616,12 +369,6 @@
    "lat": 45.5418,
    "lng": 9.24
   },
-  "c_trento": {
-   "nome": "Stadio Briamasco",
-   "citta": "Trento",
-   "lat": 46.0668,
-   "lng": 11.1131
-  },
   "c_desenzano": {
    "nome": "Stadio Tre Stelle",
    "citta": "Desenzano del Garda",
@@ -633,36 +380,6 @@
    "citta": "Feltre",
    "lat": 46.017,
    "lng": 11.901
-  },
-  "c_folgore": {
-   "nome": "Impianto da confermare",
-   "citta": "Carate Brianza",
-   "lat": 45.675,
-   "lng": 9.237
-  },
-  "c_giana": {
-   "nome": "Stadio Città di Gorgonzola",
-   "citta": "Gorgonzola",
-   "lat": 45.533,
-   "lng": 9.405
-  },
-  "c_vercelli": {
-   "nome": "Stadio Silvio Piola",
-   "citta": "Vercelli",
-   "lat": 45.322,
-   "lng": 8.419
-  },
-  "c_brescia": {
-   "nome": "Stadio Mario Rigamonti",
-   "citta": "Brescia",
-   "lat": 45.571,
-   "lng": 10.237
-  },
-  "c_lecco": {
-   "nome": "Stadio Rigamonti-Ceppi",
-   "citta": "Lecco",
-   "lat": 45.852,
-   "lng": 9.4
   },
   "c_treviso": {
    "nome": "Stadio Omobono Tenni",
@@ -682,42 +399,6 @@
    "lat": 40.73,
    "lng": 8.57
   },
-  "c_campobasso": {
-   "nome": "Stadio Antonio Molinari",
-   "citta": "Campobasso",
-   "lat": 41.572,
-   "lng": 14.648
-  },
-  "c_livorno": {
-   "nome": "Stadio Armando Picchi",
-   "citta": "Livorno",
-   "lat": 43.5258,
-   "lng": 10.315
-  },
-  "c_pescara": {
-   "nome": "Stadio Adriatico - Giovanni Cornacchia",
-   "citta": "Pescara",
-   "lat": 42.4545,
-   "lng": 14.225
-  },
-  "c_vado": {
-   "nome": "Stadio Giuseppe Sivori",
-   "citta": "Sestri Levante",
-   "lat": 44.272,
-   "lng": 9.4
-  },
-  "c_guidonia": {
-   "nome": "Stadio comunale",
-   "citta": "Guidonia Montecelio",
-   "lat": 41.994,
-   "lng": 12.723
-  },
-  "c_perugia": {
-   "nome": "Stadio Renato Curi",
-   "citta": "Perugia",
-   "lat": 43.106,
-   "lng": 12.357
-  },
   "c_cosenza": {
    "nome": "Impianto da confermare",
    "citta": "Cosenza",
@@ -730,30 +411,6 @@
    "lat": 40.6263,
    "lng": 14.3758
   },
-  "c_cerignola": {
-   "nome": "Stadio Domenico Monterisi",
-   "citta": "Cerignola",
-   "lat": 41.265,
-   "lng": 15.893
-  },
-  "c_caserta": {
-   "nome": "Stadio Alberto Pinto",
-   "citta": "Caserta",
-   "lat": 41.077,
-   "lng": 14.338
-  },
-  "c_catania": {
-   "nome": "Stadio Angelo Massimino",
-   "citta": "Catania",
-   "lat": 37.512,
-   "lng": 15.073
-  },
-  "c_giugliano": {
-   "nome": "Stadio Alberto De Cristofaro",
-   "citta": "Giugliano in Campania",
-   "lat": 40.93,
-   "lng": 14.195
-  },
   "dallara": {
    "nome": "Stadio Renato Dall'Ara",
    "citta": "Bologna",
@@ -765,30 +422,6 @@
    "citta": "Monza",
    "lat": 45.5828,
    "lng": 9.3083
-  },
-  "cf_terni": {
-   "nome": "Impianto da confermare",
-   "citta": "Terni",
-   "lat": 42.5636,
-   "lng": 12.6427
-  },
-  "cf_cesena": {
-   "nome": "Impianto da confermare",
-   "citta": "Cesena",
-   "lat": 44.1391,
-   "lng": 12.2431
-  },
-  "cf_genova": {
-   "nome": "Impianto da confermare",
-   "citta": "Genova",
-   "lat": 44.4056,
-   "lng": 8.9463
-  },
-  "cf_bologna": {
-   "nome": "Impianto da confermare",
-   "citta": "Bologna",
-   "lat": 44.4949,
-   "lng": 11.3426
   },
   "ch_corner": {
    "nome": "Cornèr Arena",
@@ -839,242 +472,11 @@
    "lng": 6.603,
    "paese": "CH"
   },
-  "fr_ehrmann": {
-   "nome": "Stade Charles-Ehrmann",
-   "citta": "Nizza",
-   "lat": 43.669,
-   "lng": 7.205,
-   "paese": "FR"
-  },
-  "fr_limonest": {
-   "nome": "Stade Courtois-Fillot",
-   "citta": "Limonest (Lione)",
-   "lat": 45.837,
-   "lng": 4.772,
-   "paese": "FR"
-  },
-  "fr_oltc": {
-   "nome": "Groupama OL Training Center",
-   "citta": "Meyzieu (Lione)",
-   "lat": 45.768,
-   "lng": 5.0,
-   "paese": "FR"
-  },
-  "fr_ldlc": {
-   "nome": "LDLC Arena",
-   "citta": "Décines-Charpieu (Lione)",
-   "lat": 45.764,
-   "lng": 4.987,
-   "paese": "FR"
-  },
-  "campiglio": {
-   "nome": "Canalone Miramonti",
-   "citta": "Madonna di Campiglio",
-   "lat": 46.229,
-   "lng": 10.826
-  },
-  "fr_courchevel": {
-   "nome": "Stade Émile-Allais",
-   "citta": "Courchevel",
-   "lat": 45.4154,
-   "lng": 6.6347,
-   "paese": "FR"
-  },
-  "cortina_sliding": {
-   "nome": "Cortina Sliding Centre Eugenio Monti",
-   "citta": "Cortina d'Ampezzo",
-   "lat": 46.544,
-   "lng": 12.128
-  },
-  "sancandido": {
-   "nome": "Pista di skicross 3 Cime",
-   "citta": "San Candido",
-   "lat": 46.725,
-   "lng": 12.285
-  },
-  "ch_davos_bolgen": {
-   "nome": "Bolgen Event Arena (Jakobshorn)",
-   "citta": "Davos",
-   "lat": 46.794,
-   "lng": 9.823,
-   "paese": "CH"
-  },
-  "ch_engelberg": {
-   "nome": "Gross-Titlis-Schanze",
-   "citta": "Engelberg",
-   "lat": 46.815,
-   "lng": 8.418,
-   "paese": "CH"
-  },
-  "at_ramsau": {
-   "nome": "WM-Stadion Ramsau am Dachstein",
-   "citta": "Ramsau am Dachstein",
-   "lat": 47.42,
-   "lng": 13.65,
-   "paese": "AT"
-  },
-  "at_winterleiten": {
-   "nome": "Rodelzentrum Winterleiten",
-   "citta": "Judenburg",
-   "lat": 47.09,
-   "lng": 14.57,
-   "paese": "AT"
-  },
   "rho_iceArena": {
    "nome": "Fiera Ice Arena (Fiera Milano Rho)",
    "citta": "Rho",
    "lat": 45.52,
    "lng": 9.08
-  },
-  "pisa_miracoli": {
-   "nome": "Piazza Manin - Piazza dei Miracoli",
-   "citta": "Pisa",
-   "lat": 43.7232,
-   "lng": 10.3936
-  },
-  "calvari": {
-   "nome": "Percorso di Calvari",
-   "citta": "San Colombano Certenoli",
-   "lat": 44.388,
-   "lng": 9.318
-  },
-  "taranto_mazzola": {
-   "nome": "PalaMazzola",
-   "citta": "Taranto",
-   "lat": 40.456,
-   "lng": 17.276
-  },
-  "amatrice": {
-   "nome": "Impianto da confermare",
-   "citta": "Amatrice",
-   "lat": 42.628,
-   "lng": 13.29
-  },
-  "h_cingoli": {
-   "nome": "PalaQuaresima",
-   "citta": "Cingoli",
-   "lat": 43.375,
-   "lng": 13.216
-  },
-  "h_siracusa": {
-   "nome": "Impianto da confermare",
-   "citta": "Siracusa",
-   "lat": 37.0755,
-   "lng": 15.2866
-  },
-  "h_cologne": {
-   "nome": "Impianto da confermare",
-   "citta": "Cologne",
-   "lat": 45.576,
-   "lng": 9.94
-  },
-  "h_bolzano": {
-   "nome": "PalaGasteiner",
-   "citta": "Bolzano",
-   "lat": 46.494,
-   "lng": 11.343
-  },
-  "h_cassano": {
-   "nome": "PalaTacca",
-   "citta": "Cassano Magnago",
-   "lat": 45.672,
-   "lng": 8.828
-  },
-  "h_merano": {
-   "nome": "Impianto da confermare",
-   "citta": "Merano",
-   "lat": 46.671,
-   "lng": 11.159
-  },
-  "h_erice": {
-   "nome": "PalaCardella",
-   "citta": "Erice",
-   "lat": 38.018,
-   "lng": 12.546
-  },
-  "h_salerno_palumbo": {
-   "nome": "Palestra Caporale Maggiore Palumbo",
-   "citta": "Salerno",
-   "lat": 40.678,
-   "lng": 14.776
-  },
-  "h_mezzocorona": {
-   "nome": "PalaFornai",
-   "citta": "Mezzocorona",
-   "lat": 46.214,
-   "lng": 11.12
-  },
-  "h_bressanone": {
-   "nome": "Palasport di Bressanone",
-   "citta": "Bressanone",
-   "lat": 46.716,
-   "lng": 11.657
-  },
-  "h_padova": {
-   "nome": "PalaFarfalle",
-   "citta": "Padova",
-   "lat": 45.406,
-   "lng": 11.877
-  },
-  "h_vigasio": {
-   "nome": "Impianto da confermare",
-   "citta": "Vigasio",
-   "lat": 45.316,
-   "lng": 10.933
-  },
-  "h_ferrara": {
-   "nome": "Impianto da confermare",
-   "citta": "Ferrara",
-   "lat": 44.838,
-   "lng": 11.62
-  },
-  "h_belluno": {
-   "nome": "Impianto da confermare",
-   "citta": "Belluno",
-   "lat": 46.138,
-   "lng": 12.217
-  },
-  "h_malo": {
-   "nome": "Impianto da confermare",
-   "citta": "Malo",
-   "lat": 45.659,
-   "lng": 11.405
-  },
-  "h_chieti": {
-   "nome": "Impianto da confermare",
-   "citta": "Chieti",
-   "lat": 42.351,
-   "lng": 14.168
-  },
-  "h_cerreto": {
-   "nome": "Impianto da confermare",
-   "citta": "Cerreto Sannita",
-   "lat": 41.284,
-   "lng": 14.56
-  },
-  "h_montepranduone": {
-   "nome": "Impianto da confermare",
-   "citta": "Montepranduone",
-   "lat": 42.917,
-   "lng": 13.834
-  },
-  "h_salerno": {
-   "nome": "Impianto da confermare",
-   "citta": "Salerno",
-   "lat": 40.6824,
-   "lng": 14.7681
-  },
-  "pn_bologna": {
-   "nome": "Impianto da confermare",
-   "citta": "Bologna",
-   "lat": 44.4949,
-   "lng": 11.3426
-  },
-  "h_cassano_ng": {
-   "nome": "Impianto da confermare",
-   "citta": "Cassano Magnago",
-   "lat": 45.672,
-   "lng": 8.828
   },
   "pm_piacenza": {
    "nome": "PalabancaSport",
@@ -1304,12 +706,6 @@
    "lat": 45.418,
    "lng": 10.392
   },
-  "pv_biella": {
-   "nome": "Biella Forum",
-   "citta": "Biella",
-   "lat": 45.551,
-   "lng": 8.073
-  },
   "pv_firenze": {
    "nome": "Pala BigMat (PalaWanny)",
    "citta": "Firenze",
@@ -1322,29 +718,11 @@
    "lat": 44.256,
    "lng": 12.35
   },
-  "pv_treviglio": {
-   "nome": "PalaFacchetti",
-   "citta": "Treviglio",
-   "lat": 45.515,
-   "lng": 9.59
-  },
   "pv_megabox": {
    "nome": "PalaMegabox",
    "citta": "Pesaro",
    "lat": 43.892,
    "lng": 12.885
-  },
-  "a2v_messina": {
-   "nome": "PalaRescifina",
-   "citta": "Messina",
-   "lat": 38.165,
-   "lng": 15.527
-  },
-  "a2v_lecce": {
-   "nome": "Palestra San Giuseppe da Copertino",
-   "citta": "Lecce",
-   "lat": 40.356,
-   "lng": 18.165
   },
   "a2v_marsala": {
    "nome": "Palazzetto dello sport San Carlo",
@@ -1352,23 +730,11 @@
    "lat": 37.8,
    "lng": 12.438
   },
-  "a2v_fasano": {
-   "nome": "Palasport Vigna Marina",
-   "citta": "Fasano",
-   "lat": 40.835,
-   "lng": 17.36
-  },
   "a2v_vasto": {
    "nome": "Palazzetto dello sport di Vasto",
    "citta": "Vasto",
    "lat": 42.111,
    "lng": 14.708
-  },
-  "a2v_villafranca": {
-   "nome": "Pala Bus Company",
-   "citta": "Villafranca Piemonte",
-   "lat": 44.781,
-   "lng": 7.503
   },
   "a2v_costavolpino": {
    "nome": "Pala CBL",
@@ -1425,2152 +791,318 @@
    "lat": 46.489,
    "lng": 6.064,
    "paese": "FR"
+  },
+  "maradona": {
+   "nome": "Stadio Diego Armando Maradona",
+   "citta": "Napoli",
+   "lat": 40.828,
+   "lng": 14.1931
+  },
+  "allianzstadium": {
+   "nome": "Allianz Stadium",
+   "citta": "Torino",
+   "lat": 45.1096,
+   "lng": 7.6412
+  },
+  "viadelmare": {
+   "nome": "Stadio Via del Mare",
+   "citta": "Lecce",
+   "lat": 40.3654,
+   "lng": 18.1997
+  },
+  "pisa_arena": {
+   "nome": "Arena Garibaldi - Stadio Romeo Anconetani",
+   "citta": "Pisa",
+   "lat": 43.7083,
+   "lng": 10.4136
+  },
+  "c_novara": {
+   "nome": "Stadio Silvio Piola",
+   "citta": "Novara",
+   "lat": 45.4441,
+   "lng": 8.6159
+  },
+  "c_lumezzane": {
+   "nome": "Stadio Tullio Saleri",
+   "citta": "Lumezzane",
+   "lat": 45.6486,
+   "lng": 10.2631
+  },
+  "c_arzignano": {
+   "nome": "Stadio Tommaso Dal Molin",
+   "citta": "Arzignano",
+   "lat": 45.5217,
+   "lng": 11.3363
+  },
+  "c_carpi": {
+   "nome": "Stadio Sandro Cabassi",
+   "citta": "Carpi",
+   "lat": 44.7806,
+   "lng": 10.8787
+  },
+  "c_pergolettese": {
+   "nome": "Stadio Giuseppe Voltini",
+   "citta": "Crema",
+   "lat": 45.3606,
+   "lng": 9.6892
+  },
+  "c_renate": {
+   "nome": "Stadio Città di Meda",
+   "citta": "Meda",
+   "lat": 45.659,
+   "lng": 9.15
+  },
+  "c_forli": {
+   "nome": "Stadio Tullo Morgagni",
+   "citta": "Forlì",
+   "lat": 44.2181,
+   "lng": 12.0537
+  },
+  "c_spezia": {
+   "nome": "Stadio Alberto Picco",
+   "citta": "La Spezia",
+   "lat": 44.1053,
+   "lng": 9.8139
+  },
+  "c_pineto": {
+   "nome": "Stadio Pietro Mariani",
+   "citta": "Pineto",
+   "lat": 42.6206,
+   "lng": 14.07
+  },
+  "c_gubbio": {
+   "nome": "Stadio Pietro Barbetti",
+   "citta": "Gubbio",
+   "lat": 43.3489,
+   "lng": 12.5758
+  },
+  "c_ravenna": {
+   "nome": "Stadio Bruno Benelli",
+   "citta": "Ravenna",
+   "lat": 44.4136,
+   "lng": 12.22
+  },
+  "c_ostiamare": {
+   "nome": "Stadio Anco Marzio",
+   "citta": "Roma (Ostia)",
+   "lat": 41.7339,
+   "lng": 12.2858
+  },
+  "c_vispesaro": {
+   "nome": "Stadio Tonino Benelli",
+   "citta": "Pesaro",
+   "lat": 43.9122,
+   "lng": 12.9071
+  },
+  "c_monopoli": {
+   "nome": "Stadio Vito Simone Veneziani",
+   "citta": "Monopoli",
+   "lat": 40.9528,
+   "lng": 17.2987
+  },
+  "c_savoia": {
+   "nome": "Stadio Alfredo Giraud",
+   "citta": "Torre Annunziata",
+   "lat": 40.7529,
+   "lng": 14.4551
+  },
+  "c_cavese": {
+   "nome": "Stadio Simonetta Lamberti",
+   "citta": "Cava de' Tirreni",
+   "lat": 40.7019,
+   "lng": 14.7036
+  },
+  "c_foggia": {
+   "nome": "Stadio Pino Zaccheria",
+   "citta": "Foggia",
+   "lat": 41.4628,
+   "lng": 15.5547
+  },
+  "c_barletta": {
+   "nome": "Stadio Cosimo Puttilli",
+   "citta": "Barletta",
+   "lat": 41.3177,
+   "lng": 16.28
+  },
+  "c_casarano": {
+   "nome": "Stadio Giuseppe Capozza",
+   "citta": "Casarano",
+   "lat": 40.0067,
+   "lng": 18.1744
+  },
+  "c_scafatese": {
+   "nome": "Stadio Felice Squitieri",
+   "citta": "Scafati",
+   "lat": 40.7543,
+   "lng": 14.5334
+  },
+  "pm_padova": {
+   "nome": "Impianto da confermare (Pallavolo Padova)",
+   "citta": "Padova",
+   "lat": 45.41,
+   "lng": 11.95
+  },
+  "pm_portoviro": {
+   "nome": "Impianto da confermare",
+   "citta": "Porto Viro",
+   "lat": 45.0,
+   "lng": 12.2
+  },
+  "pv_talmassons": {
+   "nome": "Impianto da confermare",
+   "citta": "Talmassons",
+   "lat": 45.9,
+   "lng": 13.04
+  },
+  "a3_terni": {
+   "nome": "Impianto da confermare",
+   "citta": "Terni",
+   "lat": 42.5636,
+   "lng": 12.6427
+  },
+  "h_ice_bolzano": {
+   "nome": "Sparkasse Arena (Palaonda)",
+   "citta": "Bolzano",
+   "lat": 46.49,
+   "lng": 11.33
+  },
+  "h_ice_brunico": {
+   "nome": "Intercable Arena",
+   "citta": "Brunico",
+   "lat": 46.797,
+   "lng": 11.936
+  },
+  "si_kranjskagora": {
+   "nome": "Pista Podkoren",
+   "citta": "Kranjska Gora",
+   "lat": 46.4856,
+   "lng": 13.7706,
+   "paese": "SI"
+  },
+  "at_flachau": {
+   "nome": "Pista Griessenkareck (Flachau)",
+   "citta": "Flachau",
+   "lat": 47.35,
+   "lng": 13.3833,
+   "paese": "AT"
+  },
+  "fassa_volata": {
+   "nome": "Pista La Volata, Passo San Pellegrino",
+   "citta": "Moena",
+   "lat": 46.3797,
+   "lng": 11.7936
+  },
+  "ch_adelboden": {
+   "nome": "Pista Chuenisbärgli",
+   "citta": "Adelboden",
+   "lat": 46.495,
+   "lng": 7.56,
+   "paese": "CH"
+  },
+  "it_fiemme_tesero": {
+   "nome": "Stadio del fondo di Lago di Tesero",
+   "citta": "Tesero",
+   "lat": 46.2917,
+   "lng": 11.5167
+  },
+  "it_fiemme_cermis": {
+   "nome": "Alpe Cermis",
+   "citta": "Cavalese",
+   "lat": 46.22,
+   "lng": 11.48
+  },
+  "at_bergisel": {
+   "nome": "Bergiselschanze",
+   "citta": "Innsbruck",
+   "lat": 47.248,
+   "lng": 11.4,
+   "paese": "AT"
+  },
+  "at_bischofshofen": {
+   "nome": "Paul-Außerleitner-Schanze",
+   "citta": "Bischofshofen",
+   "lat": 47.418,
+   "lng": 13.223,
+   "paese": "AT"
+  },
+  "si_pokljuka": {
+   "nome": "Biathlon Center Pokljuka (Rudno polje)",
+   "citta": "Pokljuka",
+   "lat": 46.3511,
+   "lng": 13.9344,
+   "paese": "SI"
+  },
+  "ch_porrentruy": {
+   "nome": "Raiffeisen Arena",
+   "citta": "Porrentruy",
+   "lat": 47.4147,
+   "lng": 7.0757,
+   "paese": "CH"
+  },
+  "at_graz": {
+   "nome": "Merkur Eisstadion",
+   "citta": "Graz",
+   "lat": 47.0398,
+   "lng": 15.4608,
+   "paese": "AT"
+  },
+  "at_salzburg": {
+   "nome": "Eisarena Salzburg",
+   "citta": "Salisburgo",
+   "lat": 47.8283,
+   "lng": 13.03,
+   "paese": "AT"
+  },
+  "at_innsbruck": {
+   "nome": "Tiroler Wasserkraft Arena",
+   "citta": "Innsbruck",
+   "lat": 47.2603,
+   "lng": 11.4226,
+   "paese": "AT"
+  },
+  "at_villach": {
+   "nome": "Stadthalle Villach",
+   "citta": "Villach",
+   "lat": 46.6112,
+   "lng": 13.8595,
+   "paese": "AT"
+  },
+  "at_klagenfurt": {
+   "nome": "Stadthalle Klagenfurt",
+   "citta": "Klagenfurt",
+   "lat": 46.6202,
+   "lng": 14.2862,
+   "paese": "AT"
+  },
+  "si_tivoli": {
+   "nome": "Dvorana Tivoli",
+   "citta": "Lubiana",
+   "lat": 46.0584,
+   "lng": 14.4972,
+   "paese": "SI"
+  },
+  "mc_louis2": {
+   "nome": "Stade Louis-II",
+   "citta": "Monaco",
+   "lat": 43.7277,
+   "lng": 7.4156,
+   "paese": "MC"
+  },
+  "fr_chamonix_hockey": {
+   "nome": "Patinoire Richard Bozon",
+   "citta": "Chamonix",
+   "lat": 45.9235,
+   "lng": 6.87,
+   "paese": "FR"
+  },
+  "bo_piazzawalther": {
+   "nome": "Piazza Walther (centro storico)",
+   "citta": "Bolzano",
+   "lat": 46.4983,
+   "lng": 11.3548
   }
  },
  "eventi": [
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo slittino su pista naturale · Winterleiten",
-   "titolo": "Slittino su pista naturale: prima giornata di gare",
-   "inizio": "2026-12-19T09:00",
-   "imp": "at_winterleiten",
-   "tv": [],
-   "daConfermare": true,
-   "dettaglio": "Singolo e doppio; programma orario non pubblicato nelle fonti consultate (09:00 indicativo)"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo combinata nordica · Ramsau",
-   "titolo": "Gundersen maschile e femminile",
-   "inizio": "2026-12-19T09:10",
-   "imp": "at_ramsau",
-   "tv": [],
-   "dettaglio": "Salto dalle 09:10; fondo uomini 14:45, donne 15:30. Ingresso libero"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo bob e skeleton · Cortina",
-   "titolo": "Skeleton maschile, bob a due maschile e skeleton a squadre",
-   "inizio": "2026-12-19T10:00",
-   "imp": "cortina_sliding",
-   "tv": [],
-   "dettaglio": "Skeleton uomini 10:00, bob a due uomini 13:30, skeleton a squadre miste 17:00"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo skicross · San Candido",
-   "titolo": "Skicross: finali maschili e femminili (gara 1)",
-   "inizio": "2026-12-19T10:15",
-   "imp": "sancandido",
-   "tv": [],
-   "dettaglio": "Finali 10:15-11:45"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo sci alpino",
-   "titolo": "Super-G femminile",
-   "inizio": "2026-12-19T10:30",
-   "imp": "ch_stmoritz",
-   "tv": [
-    "Rai Sport",
-    "discovery+"
-   ]
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo sci alpino",
-   "titolo": "Discesa libera maschile",
-   "inizio": "2026-12-19T12:00",
-   "imp": "saslong",
-   "tv": [
-    "Rai 2",
-    "discovery+"
-   ],
-   "biglietti": "https://www.saslong.org"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo salto con gli sci · Engelberg, gara 1",
-   "titolo": "Salto: gare femminile e maschile",
-   "inizio": "2026-12-19T13:15",
-   "imp": "ch_engelberg",
-   "tv": [],
-   "dettaglio": "Donne 13:15, uomini 16:00"
-  },
-  {
-   "sport": "rugby",
-   "comp": "United Rugby Championship",
-   "titolo": "Zebre Parma - Benetton Treviso",
-   "inizio": "2026-12-19T14:30",
-   "imp": "lanfranchi",
-   "tv": [
-    "Sky Sport"
-   ],
-   "biglietti": "https://www.zebreparma.it",
-   "dettaglio": "Derby d'Italia"
-  },
-  {
-   "sport": "rugby",
-   "comp": "Serie A Elite rugby · 7ª giornata",
-   "titolo": "Biella Rugby - Rugby Rovigo",
-   "inizio": "2026-12-19T14:30",
-   "imp": "r_biella",
-   "tv": [],
-   "daConfermare": true
-  },
-  {
-   "sport": "rugby",
-   "comp": "Serie A Elite rugby · 7ª giornata",
-   "titolo": "Mogliano Veneto - Sitav Rugby Lyons",
-   "inizio": "2026-12-19T14:30",
-   "imp": "r_mogliano",
-   "tv": [],
-   "daConfermare": true
-  },
-  {
-   "sport": "rugby",
-   "comp": "Serie A Elite rugby · 7ª giornata",
-   "titolo": "Petrarca Rugby - Fiamme Oro",
-   "inizio": "2026-12-19T14:30",
-   "imp": "r_padova",
-   "tv": [],
-   "daConfermare": true
-  },
-  {
-   "sport": "rugby",
-   "comp": "Serie A Elite rugby · 7ª giornata",
-   "titolo": "Rugby Viadana - Rugby Parabiago",
-   "inizio": "2026-12-19T14:30",
-   "imp": "r_viadana",
-   "tv": [],
-   "daConfermare": true
-  },
-  {
-   "sport": "rugby",
-   "comp": "Serie A Elite rugby · 7ª giornata",
-   "titolo": "Rangers Rugby Vicenza - Valorugby Emilia",
-   "inizio": "2026-12-19T14:30",
-   "imp": "r_vicenza",
-   "tv": [],
-   "daConfermare": true
-  },
-  {
-   "sport": "rugby",
-   "comp": "Top 14 · 12ª giornata",
-   "titolo": "LOU Rugby - RC Toulon",
-   "inizio": "2026-12-19T14:30",
-   "imp": "fr_gerland",
-   "tv": []
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone A · 19ª giornata",
-   "titolo": "Alcione Milano - Juventus U23",
-   "inizio": "2026-12-19T14:30",
-   "imp": "c_alcione",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone A · 19ª giornata",
-   "titolo": "Trento - Novara",
-   "inizio": "2026-12-19T14:30",
-   "imp": "c_trento",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone B · 19ª giornata",
-   "titolo": "Pianese - Spezia",
-   "inizio": "2026-12-19T14:30",
-   "imp": "c_pianese",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone B · 19ª giornata",
-   "titolo": "Torres - Vis Pesaro",
-   "inizio": "2026-12-19T14:30",
-   "imp": "c_torres",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone C · 19ª giornata",
-   "titolo": "Cosenza - Barletta",
-   "inizio": "2026-12-19T14:30",
-   "imp": "c_cosenza",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone C. Campo da verificare (San Vito-Marulla o Scida di Crotone)"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone C · 19ª giornata",
-   "titolo": "Sorrento - Potenza",
-   "inizio": "2026-12-19T14:30",
-   "imp": "c_sorrento",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone C. Campo da verificare"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie A · 16ª giornata",
-   "titolo": "Sassuolo - Parma",
-   "inizio": "2026-12-19T15:00",
-   "imp": "mapei",
-   "tv": [
-    "DAZN"
-   ],
-   "biglietti": "https://www.sassuolocalcio.it"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie B · 18ª giornata",
-   "titolo": "Benevento - Pisa",
-   "inizio": "2026-12-19T15:00",
-   "imp": "vigorito",
-   "tv": [
-    "DAZN",
-    "LaB Channel"
-   ]
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie B · 18ª giornata",
-   "titolo": "Carrarese - Avellino",
-   "inizio": "2026-12-19T15:00",
-   "imp": "marmi",
-   "tv": [
-    "DAZN",
-    "LaB Channel"
-   ]
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie B · 18ª giornata",
-   "titolo": "Juve Stabia - Mantova",
-   "inizio": "2026-12-19T15:00",
-   "imp": "menti",
-   "tv": [
-    "DAZN",
-    "LaB Channel"
-   ]
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie B · 18ª giornata",
-   "titolo": "Vicenza - Südtirol",
-   "inizio": "2026-12-19T15:00",
-   "imp": "menti_vi",
-   "tv": [
-    "DAZN",
-    "LaB Channel"
-   ]
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie B · 18ª giornata",
-   "titolo": "Padova - Cesena",
-   "inizio": "2026-12-19T15:00",
-   "imp": "euganeo",
-   "tv": [
-    "DAZN",
-    "LaB Channel"
-   ]
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A Gold pallamano · 15ª giornata",
-   "titolo": "Macagi Cingoli - Raimond Sassari",
-   "inizio": "2026-12-19T15:00",
-   "imp": "h_cingoli",
-   "tv": [
-    "Pallamano TV"
-   ]
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A1 pallamano femminile · 12ª giornata",
-   "titolo": "Handball Trapani - HAC Nuoro",
-   "inizio": "2026-12-19T15:00",
-   "imp": "h_erice",
-   "tv": []
-  },
-  {
-   "sport": "pallanuoto",
-   "comp": "Serie A1 pallanuoto · 13ª giornata",
-   "titolo": "De Akker Bologna - Chiavari Nuoto",
-   "inizio": "2026-12-19T15:00",
-   "imp": "pn_bologna",
-   "tv": []
-  },
-  {
-   "sport": "calcio",
-   "comp": "Coupe de France · 32esimi",
-   "titolo": "FC Limonest Dardilly Saint-Didier - FC Annecy",
-   "inizio": "2026-12-19T15:30",
-   "imp": "fr_limonest",
-   "tv": [],
-   "dettaglio": "Impianto indicato come probabile (stadio di Limonest)"
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A Gold pallamano · 15ª giornata",
-   "titolo": "Albatro Siracusa - Publiesse Chiaravalle",
-   "inizio": "2026-12-19T15:30",
-   "imp": "h_siracusa",
-   "tv": [
-    "Pallamano TV"
-   ]
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A2 Silver pallamano · 13ª giornata",
-   "titolo": "Vigasio - Ardea Verdeazzurro",
-   "inizio": "2026-12-19T16:00",
-   "imp": "h_vigasio",
-   "tv": [],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "ginnastica",
-   "comp": "Ginnastica · Freddy Grand Prix",
-   "titolo": "Freddy Grand Prix di ginnastica",
-   "inizio": "2026-12-19T16:30",
-   "imp": "paladozza",
-   "tv": []
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A1 pallamano femminile · 12ª giornata",
-   "titolo": "Jomi Salerno - Mestrino",
-   "inizio": "2026-12-19T17:00",
-   "imp": "h_salerno_palumbo",
-   "tv": []
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A1 pallamano femminile · 12ª giornata",
-   "titolo": "Conversano - Ariosto Ferrara",
-   "inizio": "2026-12-19T17:00",
-   "imp": "h_conversano",
-   "tv": []
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A2 Silver pallamano · 13ª giornata",
-   "titolo": "Brixen - Paese",
-   "inizio": "2026-12-19T17:00",
-   "imp": "h_bressanone",
-   "tv": [],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie B · 18ª giornata",
-   "titolo": "Empoli - Sampdoria",
-   "inizio": "2026-12-19T17:15",
-   "imp": "castellani",
-   "tv": [
-    "DAZN",
-    "LaB Channel"
-   ]
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone B · 19ª giornata",
-   "titolo": "Campobasso - Reggiana",
-   "inizio": "2026-12-19T17:30",
-   "imp": "c_campobasso",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone B · 19ª giornata",
-   "titolo": "Livorno - Gubbio",
-   "inizio": "2026-12-19T17:30",
-   "imp": "c_livorno",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone B · 19ª giornata",
-   "titolo": "Pescara - Latina",
-   "inizio": "2026-12-19T17:30",
-   "imp": "c_pescara",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone B · 19ª giornata",
-   "titolo": "Vado - Pineto",
-   "inizio": "2026-12-19T17:30",
-   "imp": "c_vado",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone C · 19ª giornata",
-   "titolo": "Audace Cerignola - Bari",
-   "inizio": "2026-12-19T17:30",
-   "imp": "c_cerignola",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone C"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone C · 19ª giornata",
-   "titolo": "Casertana - Crotone",
-   "inizio": "2026-12-19T17:30",
-   "imp": "c_caserta",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone C"
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A Gold pallamano · 15ª giornata",
-   "titolo": "Metelli Cologne - Orlando Haenna",
-   "inizio": "2026-12-19T17:30",
-   "imp": "h_cologne",
-   "tv": [
-    "Pallamano TV"
-   ]
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A2 Silver pallamano · 13ª giornata",
-   "titolo": "Ferrara - Secchia Rubiera",
-   "inizio": "2026-12-19T17:30",
-   "imp": "h_ferrara",
-   "tv": [],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A2 Silver pallamano · 13ª giornata",
-   "titolo": "Proger Chieti - Lions Teramo",
-   "inizio": "2026-12-19T17:30",
-   "imp": "h_chieti",
-   "tv": [],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo snowboard · Davos",
-   "titolo": "Slalom parallelo in notturna",
-   "inizio": "2026-12-19T17:45",
-   "imp": "ch_davos_bolgen",
-   "tv": [],
-   "dettaglio": "Qualifiche 13:00, finali 17:45. Ingresso gratuito"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie A · 16ª giornata",
-   "titolo": "Milan - Como",
-   "inizio": "2026-12-19T18:00",
-   "imp": "sansiro",
-   "tv": [
-    "DAZN"
-   ],
-   "biglietti": "https://www.acmilan.com"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Super League svizzera · 18ª giornata",
-   "titolo": "Grasshopper Club Zürich - FC Luzern",
-   "inizio": "2026-12-19T18:00",
-   "imp": "ch_letzigrund",
-   "tv": []
-  },
-  {
-   "sport": "calcio",
-   "comp": "Super League svizzera · 18ª giornata",
-   "titolo": "Lausanne-Sport - FC St. Gallen",
-   "inizio": "2026-12-19T18:00",
-   "imp": "ch_tuiliere",
-   "tv": []
-  },
-  {
-   "sport": "combattimento",
-   "comp": "Pugilato · titolo italiano",
-   "titolo": "Rossetti - Brusa (titolo italiano)",
-   "inizio": "2026-12-19T18:00",
-   "imp": "taranto_mazzola",
-   "tv": [
-    "Studio 100 TV"
-   ],
-   "dettaglio": "XXV Trofeo Città di Taranto, con sfida Italia-Serbia nel sottoclou. Ingresso libero"
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A Gold pallamano · 15ª giornata",
-   "titolo": "SSV Bozen - HC Molteno",
-   "inizio": "2026-12-19T18:00",
-   "imp": "h_bolzano",
-   "tv": [
-    "Pallamano TV"
-   ]
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A2 Silver pallamano · 13ª giornata",
-   "titolo": "Prime Service Sannio - Camerano",
-   "inizio": "2026-12-19T18:00",
-   "imp": "h_cerreto",
-   "tv": [],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A2 Silver pallamano · 13ª giornata",
-   "titolo": "Montepranduone - CUS Palermo",
-   "inizio": "2026-12-19T18:00",
-   "imp": "h_montepranduone",
-   "tv": [],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley maschile · 10ª giornata",
-   "titolo": "Palmi - Gioia del Colle",
-   "inizio": "2026-12-19T18:00",
-   "imp": "pm_palmi",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A3 volley maschile · 10ª giornata",
-   "titolo": "EnergyTime Campobasso - Castellana Grotte",
-   "inizio": "2026-12-19T18:00",
-   "imp": "a3_campobasso",
-   "tv": [],
-   "dettaglio": "Girone Blu"
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A2 Silver pallamano · 13ª giornata",
-   "titolo": "Albatro Nexgen - Romagna",
-   "inizio": "2026-12-19T18:15",
-   "imp": "h_siracusa",
-   "tv": [],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A Gold pallamano · 15ª giornata",
-   "titolo": "Proger Cassano Magnago - Pallamano Conversano",
-   "inizio": "2026-12-19T18:30",
-   "imp": "h_cassano",
-   "tv": [
-    "Pallamano TV"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley maschile · 10ª giornata",
-   "titolo": "Napoli - Fano",
-   "inizio": "2026-12-19T18:30",
-   "imp": "pm_napoli",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A Gold pallamano · 15ª giornata",
-   "titolo": "Black Devils Merano - Pallamano Trieste",
-   "inizio": "2026-12-19T19:00",
-   "imp": "h_merano",
-   "tv": [
-    "Pallamano TV"
-   ]
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A Gold pallamano · 15ª giornata",
-   "titolo": "Junior Fasano - Pressano",
-   "inizio": "2026-12-19T19:00",
-   "imp": "h_fasano",
-   "tv": [
-    "Pallamano TV"
-   ]
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A1 pallamano femminile · 12ª giornata",
-   "titolo": "AC Life Style Erice - Sirio Toyota Teramo",
-   "inizio": "2026-12-19T19:00",
-   "imp": "h_erice",
-   "tv": []
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A1 pallamano femminile · 12ª giornata",
-   "titolo": "Mezzocorona - Leno",
-   "inizio": "2026-12-19T19:00",
-   "imp": "h_mezzocorona",
-   "tv": []
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A2 Silver pallamano · 13ª giornata",
-   "titolo": "RDO Belluno - Sparer Eppan",
-   "inizio": "2026-12-19T19:00",
-   "imp": "h_belluno",
-   "tv": [],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A3 volley maschile · 10ª giornata",
-   "titolo": "CUS Cagliari - Acqui Terme",
-   "inizio": "2026-12-19T19:00",
-   "imp": "a3_cagliari",
-   "tv": [],
-   "dettaglio": "Girone Bianco"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie B · 18ª giornata",
-   "titolo": "Ascoli - Modena",
-   "inizio": "2026-12-19T19:30",
-   "imp": "delduca",
-   "tv": [
-    "DAZN",
-    "LaB Channel"
-   ]
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A1 pallamano femminile · 12ª giornata",
-   "titolo": "Brixen Südtirol - Cassano Magnago",
-   "inizio": "2026-12-19T19:30",
-   "imp": "h_bressanone",
-   "tv": []
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A2 Silver pallamano · 13ª giornata",
-   "titolo": "Malo - Vicentina",
-   "inizio": "2026-12-19T19:30",
-   "imp": "h_malo",
-   "tv": [],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A2 Silver pallamano · 13ª giornata",
-   "titolo": "Genea Lanzara - Puntoshop24 Putignano",
-   "inizio": "2026-12-19T19:30",
-   "imp": "h_salerno",
-   "tv": [],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "EV Zug - SCL Tigers",
-   "inizio": "2026-12-19T19:45",
-   "imp": "ch_zug",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "HC Davos - SC Rapperswil-Jona Lakers",
-   "inizio": "2026-12-19T19:45",
-   "imp": "ch_davos",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "Genève-Servette HC - HC Fribourg-Gottéron",
-   "inizio": "2026-12-19T19:45",
-   "imp": "ch_vernets",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "SC Bern - HC Ajoie",
-   "inizio": "2026-12-19T19:45",
-   "imp": "ch_postfinance",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "HC Ambrì-Piotta - ZSC Lions",
-   "inizio": "2026-12-19T19:45",
-   "imp": "ch_gottardo",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "Lausanne HC - HC Lugano",
-   "inizio": "2026-12-19T19:45",
-   "imp": "ch_vaudoise",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "EHC Kloten - EHC Biel-Bienne",
-   "inizio": "2026-12-19T19:45",
-   "imp": "ch_kloten",
-   "tv": []
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A basket · 12ª giornata",
-   "titolo": "Bertram Derthona Tortona - Longobardi Scafati",
-   "inizio": "2026-12-19T20:00",
-   "imp": "tortona",
-   "tv": [
-    "LBA TV"
-   ]
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A basket · 12ª giornata",
-   "titolo": "APU Udine - BC Roma",
-   "inizio": "2026-12-19T20:00",
-   "imp": "carnera",
-   "tv": [
-    "LBA TV"
-   ]
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A1 basket femminile · 12ª giornata",
-   "titolo": "Costa Masnaga - Famila Schio",
-   "inizio": "2026-12-19T20:00",
-   "imp": "f_costa",
-   "tv": []
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 16ª giornata",
-   "titolo": "UEB Cividale - Montecatini",
-   "inizio": "2026-12-19T20:00",
-   "imp": "a2_cividale",
-   "tv": []
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A1 pallamano femminile · 12ª giornata",
-   "titolo": "Cellini Padova - Casalgrande Padana",
-   "inizio": "2026-12-19T20:00",
-   "imp": "h_padova",
-   "tv": []
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A3 volley maschile · 10ª giornata",
-   "titolo": "Sassuolo - Sarroch",
-   "inizio": "2026-12-19T20:00",
-   "imp": "a3_sassuolo",
-   "tv": [],
-   "dettaglio": "Girone Bianco"
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A basket · 12ª giornata",
-   "titolo": "Napoli Basketball - Openjobmetis Varese",
-   "inizio": "2026-12-19T20:30",
-   "imp": "barbuto",
-   "tv": [
-    "LBA TV"
-   ]
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A basket · 12ª giornata",
-   "titolo": "Acqua S. Bernardo Cantù - Dolomiti Energia Trentino",
-   "inizio": "2026-12-19T20:30",
-   "imp": "cantu",
-   "tv": [
-    "LBA TV"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A1 volley femminile · 2ª di ritorno",
-   "titolo": "Brescia - Chieri",
-   "inizio": "2026-12-19T20:30",
-   "imp": "pv_montichiari",
-   "tv": [
-    "Rai Sport",
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 16ª giornata",
-   "titolo": "Urania Milano - Elachem Vigevano",
-   "inizio": "2026-12-19T20:30",
-   "imp": "allianzcloud",
-   "tv": []
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 16ª giornata",
-   "titolo": "Gemini Mestre - Pistoia",
-   "inizio": "2026-12-19T20:30",
-   "imp": "a2_mestre",
-   "tv": [],
-   "daConfermare": true,
-   "dettaglio": "Data e orario da confermare (Diretta: 19/12; Sportal: 20/12)"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley maschile · 10ª giornata",
-   "titolo": "Conad Reggio Emilia - Abba Pineto",
-   "inizio": "2026-12-19T20:30",
-   "imp": "bigi",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie A · 16ª giornata",
-   "titolo": "Roma - Juventus",
-   "inizio": "2026-12-19T20:45",
-   "imp": "olimpico",
-   "tv": [
-    "DAZN",
-    "Sky Sport"
-   ],
-   "biglietti": "https://www.asroma.com"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Première Ligue femminile (Francia)",
-   "titolo": "OL Lyonnes - FC Fleury 91",
-   "inizio": "2026-12-19T21:00",
-   "imp": "fr_oltc",
-   "tv": [],
-   "genere": "F"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo slittino su pista naturale · Winterleiten",
-   "titolo": "Slittino su pista naturale: seconda giornata di gare",
-   "inizio": "2026-12-20T09:00",
-   "imp": "at_winterleiten",
-   "tv": [],
-   "daConfermare": true,
-   "dettaglio": "Singolo e doppio; programma orario non pubblicato nelle fonti consultate (09:00 indicativo)"
-  },
-  {
-   "sport": "atletica",
-   "comp": "Maratona di Pisa · 27ª edizione",
-   "titolo": "Maratona di Pisa e mezza La Pisanina",
-   "inizio": "2026-12-20T09:00",
-   "imp": "pisa_miracoli",
-   "tv": [],
-   "dettaglio": "Partenza 09:00 da Piazza Manin, arrivo in Piazza dei Miracoli"
-  },
-  {
-   "sport": "ciclismo",
-   "comp": "Ciclocross internazionale · Giro delle Regioni",
-   "titolo": "6° Gran Premio Fontanabuona (UCI C2)",
-   "inizio": "2026-12-20T09:00",
-   "imp": "calvari",
-   "tv": [],
-   "daConfermare": true,
-   "dettaglio": "Gare dalle 09:00 alle 14:50; ordine finale: donne élite poi uomini élite (orari élite non pubblicati)"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo sci alpino",
-   "titolo": "Slalom gigante femminile",
-   "inizio": "2026-12-20T09:30",
-   "imp": "ch_stmoritz",
-   "tv": [
-    "Rai Sport",
-    "discovery+"
-   ],
-   "dettaglio": "2ª manche alle 12:30"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo bob e skeleton · Cortina",
-   "titolo": "Bob a due femminile e bob a quattro maschile",
-   "inizio": "2026-12-20T09:45",
-   "imp": "cortina_sliding",
-   "tv": [],
-   "dettaglio": "Bob a due donne 09:45, bob a quattro 13:30"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo sci alpino",
-   "titolo": "Slalom gigante maschile",
-   "dettaglio": "2ª manche alle 13:30",
-   "inizio": "2026-12-20T10:30",
-   "imp": "granrisa",
-   "tv": [
-    "Rai 2",
-    "discovery+"
-   ],
-   "biglietti": "https://www.altabadia.org/it/eventi-alta-badia/dettaglio/event/audi-fis-ski-world-cup-alta-badia"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo skicross · San Candido",
-   "titolo": "Skicross: finali maschili e femminili (gara 2)",
-   "inizio": "2026-12-20T11:00",
-   "imp": "sancandido",
-   "tv": [],
-   "dettaglio": "Finali 11:00-12:30"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie A · 16ª giornata",
-   "titolo": "Fiorentina - Bologna",
-   "inizio": "2026-12-20T12:30",
-   "imp": "franchi",
-   "tv": [
-    "DAZN"
-   ],
-   "biglietti": "https://www.acffiorentina.com"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone A · 19ª giornata",
-   "titolo": "Desenzano - Cittadella",
-   "inizio": "2026-12-20T12:30",
-   "imp": "c_desenzano",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone A · 19ª giornata",
-   "titolo": "Dolomiti Bellunesi - Pergolettese",
-   "inizio": "2026-12-20T12:30",
-   "imp": "c_dolomiti",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone C · 19ª giornata",
-   "titolo": "Inter U23 - Casarano",
-   "inizio": "2026-12-20T12:30",
-   "imp": "c_alcione",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone C"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Coppa Italia Women · ottavi di finale",
-   "titolo": "Frosinone - Juventus",
-   "inizio": "2026-12-20T12:30",
-   "imp": "stirpe",
-   "tv": [],
-   "dettaglio": "Calcio femminile, gara secca"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Coppa Italia Women · ottavi di finale",
-   "titolo": "Ternana Women - Napoli Women",
-   "inizio": "2026-12-20T12:30",
-   "imp": "cf_terni",
-   "tv": [],
-   "dettaglio": "Calcio femminile, gara secca"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo salto con gli sci · Engelberg, gara 2",
-   "titolo": "Salto: gare femminile e maschile",
-   "inizio": "2026-12-20T13:30",
-   "imp": "ch_engelberg",
-   "tv": [],
-   "dettaglio": "Qualifica donne 12:00, gara donne 13:30, uomini 16:00"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Super League svizzera · 18ª giornata",
-   "titolo": "FC Thun - FC Sion",
-   "inizio": "2026-12-20T14:00",
-   "imp": "ch_thun",
-   "tv": []
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone A · 19ª giornata",
-   "titolo": "Folgore Caratese - Ospitaletto",
-   "inizio": "2026-12-20T14:30",
-   "imp": "c_folgore",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone A. Campo da verificare"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone A · 19ª giornata",
-   "titolo": "Giana Erminio - Arzignano",
-   "inizio": "2026-12-20T14:30",
-   "imp": "c_giana",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone A · 19ª giornata",
-   "titolo": "Pro Vercelli - AlbinoLeffe",
-   "inizio": "2026-12-20T14:30",
-   "imp": "c_vercelli",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone A · 19ª giornata",
-   "titolo": "Brescia - Lumezzane",
-   "inizio": "2026-12-20T14:30",
-   "imp": "c_brescia",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone B · 19ª giornata",
-   "titolo": "Perugia - Atalanta U23",
-   "inizio": "2026-12-20T14:30",
-   "imp": "c_perugia",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone C · 19ª giornata",
-   "titolo": "Catania - Foggia",
-   "inizio": "2026-12-20T14:30",
-   "imp": "c_catania",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone C"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Coppa Italia Women · ottavi di finale",
-   "titolo": "Cesena - Inter",
-   "inizio": "2026-12-20T14:30",
-   "imp": "cf_cesena",
-   "tv": [],
-   "dettaglio": "Calcio femminile, gara secca"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Coppa Italia Women · ottavi di finale",
-   "titolo": "Como 1907 - Lazio",
-   "inizio": "2026-12-20T14:30",
-   "imp": "cf_como",
-   "tv": [],
-   "dettaglio": "Calcio femminile, gara secca"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Coppa Italia Women · ottavi di finale",
-   "titolo": "Genoa - Fiorentina",
-   "inizio": "2026-12-20T14:30",
-   "imp": "cf_genova",
-   "tv": [],
-   "dettaglio": "Calcio femminile, gara secca"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Coppa Italia Women · ottavi di finale",
-   "titolo": "Parma - Milan",
-   "inizio": "2026-12-20T14:30",
-   "imp": "tardini",
-   "tv": [],
-   "dettaglio": "Calcio femminile, gara secca"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Coppa Italia Women · ottavi di finale",
-   "titolo": "Sassuolo - Como Women",
-   "inizio": "2026-12-20T14:30",
-   "imp": "cf_sassuolo",
-   "tv": [],
-   "dettaglio": "Calcio femminile, gara secca"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Coupe de France · 32esimi",
-   "titolo": "Olympique Lyonnais - AS Nancy Lorraine",
-   "inizio": "2026-12-20T14:45",
-   "imp": "fr_groupama",
-   "tv": [],
-   "biglietti": "https://www.ol.fr"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie A · 16ª giornata",
-   "titolo": "Torino - Cagliari",
-   "inizio": "2026-12-20T15:00",
-   "imp": "grandetorino",
-   "tv": [
-    "DAZN"
-   ],
-   "biglietti": "https://www.torinofc.it"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie A · 16ª giornata",
-   "titolo": "Venezia - Monza",
-   "inizio": "2026-12-20T15:00",
-   "imp": "penzo",
-   "tv": [
-    "DAZN"
-   ],
-   "biglietti": "https://www.veneziafc.it"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A1 volley femminile · 2ª di ritorno",
-   "titolo": "Uyba Busto Arsizio - Conegliano",
-   "inizio": "2026-12-20T15:00",
-   "imp": "pv_biella",
-   "tv": [
-    "DAZN",
-    "YouTube"
-   ]
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie B · 18ª giornata",
-   "titolo": "Catanzaro - Arezzo",
-   "inizio": "2026-12-20T15:00",
-   "imp": "ceravolo",
-   "tv": [
-    "DAZN",
-    "LaB Channel"
-   ]
-  },
-  {
-   "sport": "calcio",
-   "comp": "Coppa Italia Women · ottavi di finale",
-   "titolo": "Bologna - Roma",
-   "inizio": "2026-12-20T15:00",
-   "imp": "cf_bologna",
-   "tv": [],
-   "dettaglio": "Calcio femminile, gara secca"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley femminile · 15ª giornata",
-   "titolo": "Akademia Messina - Offanengo",
-   "inizio": "2026-12-20T15:00",
-   "imp": "a2v_messina",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley femminile · 15ª giornata",
-   "titolo": "Altafratte Padova - Club Italia",
-   "inizio": "2026-12-20T15:00",
-   "imp": "a3_trebaseleghe",
-   "tv": [
-    "DAZN",
-    "YouTube"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "SuperLega · 11ª giornata",
-   "titolo": "Itas Trentino - Cuneo",
-   "inizio": "2026-12-20T16:00",
-   "imp": "trentoarena",
-   "tv": [
-    "DAZN",
-    "VBTV"
-   ]
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A basket · 12ª giornata",
-   "titolo": "Umana Reyer Venezia - Armani Olimpia Milano",
-   "inizio": "2026-12-20T16:00",
-   "imp": "taliercio",
-   "tv": [
-    "LBA TV",
-    "Sky Sport Basket",
-    "Cielo"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A1 volley femminile · 2ª di ritorno",
-   "titolo": "Vero Volley Milano - Macerata",
-   "inizio": "2026-12-20T16:00",
-   "imp": "allianzcloud",
-   "tv": [
-    "DAZN",
-    "YouTube"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A1 volley femminile · 2ª di ritorno",
-   "titolo": "Scandicci - Vallefoglia",
-   "inizio": "2026-12-20T16:00",
-   "imp": "pv_firenze",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A3 volley maschile · 10ª giornata",
-   "titolo": "Avimec Modica - Sorrento",
-   "inizio": "2026-12-20T16:00",
-   "imp": "a3_modica",
-   "tv": [],
-   "dettaglio": "Girone Blu"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley femminile · 15ª giornata",
-   "titolo": "Melendugno - Busto Arsizio",
-   "inizio": "2026-12-20T16:00",
-   "imp": "a2v_lecce",
-   "tv": [
-    "DAZN",
-    "YouTube"
-   ]
-  },
-  {
-   "sport": "calcio",
-   "comp": "Super League svizzera · 18ª giornata",
-   "titolo": "FC Vaduz - FC Lugano",
-   "inizio": "2026-12-20T16:30",
-   "imp": "li_rheinpark",
-   "tv": []
-  },
-  {
-   "sport": "calcio",
-   "comp": "Super League svizzera · 18ª giornata",
-   "titolo": "Servette FC - BSC Young Boys",
-   "inizio": "2026-12-20T16:30",
-   "imp": "ch_geneve",
-   "tv": []
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A2 Silver pallamano · 13ª giornata",
-   "titolo": "Innotech Serra Fasano - Aretusa",
-   "inizio": "2026-12-20T16:30",
-   "imp": "h_fasano",
-   "tv": [],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A basket · 12ª giornata",
-   "titolo": "Maxima Roma - Pallacanestro Trieste",
-   "inizio": "2026-12-20T17:00",
-   "imp": "roma_maxima",
-   "tv": [
-    "LBA TV"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A1 volley femminile · 2ª di ritorno",
-   "titolo": "Cuneo - Talmassons",
-   "inizio": "2026-12-20T17:00",
-   "imp": "v_cuneo",
-   "tv": [
-    "DAZN",
-    "YouTube"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A1 volley femminile · 2ª di ritorno",
-   "titolo": "San Giovanni in Marignano - Il Bisonte Firenze",
-   "inizio": "2026-12-20T17:00",
-   "imp": "pv_cervia",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Serie A2 Silver pallamano · 13ª giornata",
-   "titolo": "Proger Cassano Next Generation - Pantarei Modena",
-   "inizio": "2026-12-20T17:00",
-   "imp": "h_cassano_ng",
-   "tv": [],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A3 volley maschile · 10ª giornata",
-   "titolo": "Gabbiano Mantova - Savigliano",
-   "inizio": "2026-12-20T17:00",
-   "imp": "a3_mantova",
-   "tv": [],
-   "dettaglio": "Girone Bianco"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A3 volley maschile · 10ª giornata",
-   "titolo": "Brugherio - Trebaseleghe",
-   "inizio": "2026-12-20T17:00",
-   "imp": "a3_brugherio",
-   "tv": [],
-   "dettaglio": "Girone Bianco"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley femminile · 15ª giornata",
-   "titolo": "Marsala - Bartoccini Perugia",
-   "inizio": "2026-12-20T17:00",
-   "imp": "a2v_marsala",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley femminile · 15ª giornata",
-   "titolo": "Roma Volley - VBC Cremonese",
-   "inizio": "2026-12-20T17:00",
-   "imp": "roma_palatiziano",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley femminile · 15ª giornata",
-   "titolo": "Altino - Itas Trentino",
-   "inizio": "2026-12-20T17:00",
-   "imp": "a2v_vasto",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley femminile · 15ª giornata",
-   "titolo": "Fasano - Altamura",
-   "inizio": "2026-12-20T17:00",
-   "imp": "a2v_fasano",
-   "tv": [
-    "DAZN",
-    "YouTube"
-   ]
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie B · 18ª giornata",
-   "titolo": "Palermo - Virtus Entella",
-   "inizio": "2026-12-20T17:15",
-   "imp": "barbera",
-   "tv": [
-    "DAZN",
-    "LaB Channel"
-   ]
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone A · 19ª giornata",
-   "titolo": "Lecco - Renate",
-   "inizio": "2026-12-20T17:30",
-   "imp": "c_lecco",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone A · 19ª giornata",
-   "titolo": "Treviso - Carpi",
-   "inizio": "2026-12-20T17:30",
-   "imp": "c_treviso",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone A"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone B · 19ª giornata",
-   "titolo": "Guidonia Montecelio - Ravenna",
-   "inizio": "2026-12-20T17:30",
-   "imp": "c_guidonia",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone B"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie C girone C · 19ª giornata",
-   "titolo": "Giugliano - Cavese",
-   "inizio": "2026-12-20T17:30",
-   "imp": "c_giugliano",
-   "tv": [
-    "Sky Sport",
-    "NOW"
-   ],
-   "dettaglio": "Girone C"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Coupe de France · 32esimi",
-   "titolo": "Riviera FC - AS Monaco",
-   "inizio": "2026-12-20T17:30",
-   "imp": "fr_ehrmann",
-   "tv": []
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley maschile · 10ª giornata",
-   "titolo": "Consoli Brescia - Porto Viro",
-   "inizio": "2026-12-20T17:30",
-   "imp": "pm_brescia",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie A · 16ª giornata",
-   "titolo": "Genoa - Udinese",
-   "inizio": "2026-12-20T18:00",
-   "imp": "ferraris",
-   "tv": [
-    "DAZN",
-    "Sky Sport"
-   ],
-   "biglietti": "https://www.genoacfc.it"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "SuperLega · 11ª giornata",
-   "titolo": "Rana Verona - Cisterna Volley",
-   "inizio": "2026-12-20T18:00",
-   "imp": "agsm",
-   "tv": [
-    "VBTV"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "SuperLega · 11ª giornata",
-   "titolo": "Valsa Group Modena - Allianz Milano",
-   "inizio": "2026-12-20T18:00",
-   "imp": "panini",
-   "tv": [
-    "Rai Sport",
-    "VBTV"
-   ]
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A basket · 12ª giornata",
-   "titolo": "Nutribullet Treviso - Tezenis Verona",
-   "inizio": "2026-12-20T18:00",
-   "imp": "palaverde",
-   "tv": [
-    "LBA TV"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A1 volley femminile · 2ª di ritorno",
-   "titolo": "Bergamo - Igor Novara",
-   "inizio": "2026-12-20T18:00",
-   "imp": "pv_treviglio",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 16ª giornata",
-   "titolo": "Reale Mutua Torino - Banco di Sardegna Sassari",
-   "inizio": "2026-12-20T18:00",
-   "imp": "a2_torino",
-   "tv": [],
-   "dettaglio": "Pala Gianni Asti"
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 16ª giornata",
-   "titolo": "Unieuro Forlì - Fortitudo Bologna",
-   "inizio": "2026-12-20T18:00",
-   "imp": "a2_forli",
-   "tv": []
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 16ª giornata",
-   "titolo": "RivieraBanca Rimini - Sella Cento",
-   "inizio": "2026-12-20T18:00",
-   "imp": "a2_rimini",
-   "tv": [],
-   "dettaglio": "Palasport Flaminio"
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 16ª giornata",
-   "titolo": "Pesaro - Sebastiani Rieti",
-   "inizio": "2026-12-20T18:00",
-   "imp": "a2_pesaro",
-   "tv": [],
-   "daConfermare": true,
-   "dettaglio": "Orario indicativo, non ancora verificato"
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 16ª giornata",
-   "titolo": "Ruvo di Puglia - JuVi Cremona",
-   "inizio": "2026-12-20T18:00",
-   "imp": "a2_ruvo",
-   "tv": [],
-   "daConfermare": true,
-   "dettaglio": "Orario indicativo, non ancora verificato"
-  },
-  {
-   "sport": "combattimento",
-   "comp": "Pugilato · titolo italiano",
-   "titolo": "Acatullo - Loli (titolo italiano pesi leggeri)",
-   "inizio": "2026-12-20T18:00",
-   "imp": "amatrice",
-   "tv": [],
-   "daConfermare": true,
-   "dettaglio": "Orario e impianto non ancora noti (18:00 indicativo)"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "SuperLega · 11ª giornata",
-   "titolo": "Gas Sales Piacenza - Tinet Prata di Pordenone",
-   "inizio": "2026-12-20T18:00",
-   "imp": "pm_piacenza",
-   "tv": [
-    "VBTV"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley maschile · 10ª giornata",
-   "titolo": "Consar Ravenna - Belluno",
-   "inizio": "2026-12-20T18:00",
-   "imp": "pm_ravenna",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley maschile · 10ª giornata",
-   "titolo": "Rinascita Lagonegro - Grottazzolina",
-   "inizio": "2026-12-20T18:00",
-   "imp": "pm_lagonegro",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley maschile · 10ª giornata",
-   "titolo": "Macerata - Domotek Reggio Calabria",
-   "inizio": "2026-12-20T18:00",
-   "imp": "pm_macerata",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A3 volley maschile · 10ª giornata",
-   "titolo": "San Donà di Piave - Cantù",
-   "inizio": "2026-12-20T18:00",
-   "imp": "a3_sandona",
-   "tv": [],
-   "dettaglio": "Girone Bianco"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A3 volley maschile · 10ª giornata",
-   "titolo": "Ciriè - ErmGroup Altotevere",
-   "inizio": "2026-12-20T18:00",
-   "imp": "a3_cirie",
-   "tv": [],
-   "dettaglio": "Girone Bianco"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A3 volley maschile · 10ª giornata",
-   "titolo": "Taviano - Vibo Valentia",
-   "inizio": "2026-12-20T18:00",
-   "imp": "a3_taviano",
-   "tv": [],
-   "dettaglio": "Girone Blu"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A3 volley maschile · 10ª giornata",
-   "titolo": "Corigliano - Sabaudia",
-   "inizio": "2026-12-20T18:00",
-   "imp": "a3_corigliano",
-   "tv": [],
-   "dettaglio": "Girone Blu"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A2 volley femminile · 15ª giornata",
-   "titolo": "Monviso Volley - Costa Volpino",
-   "inizio": "2026-12-20T18:00",
-   "imp": "a2v_villafranca",
-   "tv": [
-    "DAZN",
-    "YouTube"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "SuperLega · 11ª giornata",
-   "titolo": "Vero Volley Monza - Cucine Lube Civitanova",
-   "inizio": "2026-12-20T19:00",
-   "imp": "opiquad",
-   "tv": [
-    "DAZN",
-    "VBTV"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Serie A3 volley maschile · 10ª giornata",
-   "titolo": "Galatone - Capo di Leuca",
-   "inizio": "2026-12-20T19:00",
-   "imp": "a3_galatone",
-   "tv": [],
-   "dettaglio": "Girone Blu"
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A basket · 12ª giornata",
-   "titolo": "UNA Hotels Reggio Emilia - Virtus Bologna",
-   "inizio": "2026-12-20T19:30",
-   "imp": "bigi",
-   "tv": [
-    "LBA TV",
-    "Sky Sport Basket"
-   ]
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 16ª giornata",
-   "titolo": "New Basket Brindisi - Juvecaserta",
-   "inizio": "2026-12-20T20:00",
-   "imp": "a2_brindisi",
-   "tv": [],
-   "daConfermare": true,
-   "dettaglio": "Orario da fonte estera (RealGM), da confermare"
-  },
-  {
-   "sport": "calcio",
-   "comp": "Serie A · 16ª giornata",
-   "titolo": "Atalanta - Napoli",
-   "inizio": "2026-12-20T20:45",
-   "imp": "gewiss",
-   "tv": [
-    "DAZN"
-   ],
-   "biglietti": "https://www.atalanta.it"
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 16ª giornata",
-   "titolo": "Avellino - Libertas Livorno",
-   "inizio": "2026-12-20T20:45",
-   "imp": "a2_avellino",
-   "tv": [
-    "Rai Sport"
-   ],
-   "dettaglio": "PalaDelMauro"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Campionati italiani di pattinaggio di figura · 1ª giornata",
-   "titolo": "Assoluti di pattinaggio di figura: programmi corti",
-   "inizio": "2026-12-21T15:10",
-   "imp": "rho_iceArena",
-   "tv": [
-    "Sportface TV"
-   ],
-   "daConfermare": true,
-   "dettaglio": "Dalle 15:10: danza, sincronizzato, coppie; individuale femminile 18:40. Biglietti su Ticketmaster"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo sci alpino",
-   "titolo": "Slalom maschile in notturna",
-   "dettaglio": "2ª manche alle 21:00",
-   "inizio": "2026-12-21T17:45",
-   "imp": "granrisa",
-   "tv": [
-    "Rai 2",
-    "discovery+"
-   ],
-   "biglietti": "https://www.altabadia.org/it/eventi-alta-badia/dettaglio/event/audi-fis-ski-world-cup-alta-badia"
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "HC Fribourg-Gottéron - SCL Tigers",
-   "inizio": "2026-12-21T19:45",
-   "imp": "ch_fribourg",
-   "tv": []
-  },
-  {
-   "sport": "invernali",
-   "comp": "Campionati italiani di pattinaggio di figura · 2ª giornata",
-   "titolo": "Assoluti di pattinaggio di figura: liberi e corto maschile",
-   "inizio": "2026-12-22T15:50",
-   "imp": "rho_iceArena",
-   "tv": [
-    "Sportface TV"
-   ],
-   "daConfermare": true,
-   "dettaglio": "Dalle 15:50: danza libera, sincronizzato, coppie; corto maschile 19:50"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo sci alpino · Courchevel",
-   "titolo": "Slalom femminile in notturna",
-   "inizio": "2026-12-22T17:45",
-   "imp": "fr_courchevel",
-   "tv": [
-    "discovery+"
-   ],
-   "dettaglio": "1ª manche 17:45, 2ª manche 20:45"
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Supercoppa pallamano · finale femminile",
-   "titolo": "AC Life Style Erice - Jomi Salerno",
-   "inizio": "2026-12-22T18:30",
-   "imp": "h_cassano",
-   "tv": [],
-   "dettaglio": "Supercoppa Italiana femminile, gara unica"
-  },
-  {
-   "sport": "basket",
-   "comp": "EuroCup · 11ª giornata",
-   "titolo": "Dolomiti Energia Trentino - JL Bourg",
-   "inizio": "2026-12-22T19:00",
-   "imp": "trentoarena",
-   "tv": [
-    "Sky Sport"
-   ]
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "HC Davos - EHC Biel-Bienne",
-   "inizio": "2026-12-22T19:45",
-   "imp": "ch_davos",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "EV Zug - SC Bern",
-   "inizio": "2026-12-22T19:45",
-   "imp": "ch_zug",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "HC Lugano - HC Ambrì-Piotta",
-   "inizio": "2026-12-22T19:45",
-   "imp": "ch_corner",
-   "tv": [],
-   "dettaglio": "Derby ticinese"
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "EHC Kloten - ZSC Lions",
-   "inizio": "2026-12-22T19:45",
-   "imp": "ch_kloten",
-   "tv": []
-  },
-  {
-   "sport": "basket",
-   "comp": "Eurolega",
-   "titolo": "LDLC ASVEL - FC Barcelona",
-   "inizio": "2026-12-22T20:00",
-   "imp": "fr_ldlc",
-   "tv": []
-  },
-  {
-   "sport": "basket",
-   "comp": "Eurolega · Regular season",
-   "titolo": "Virtus Bologna - Real Madrid",
-   "inizio": "2026-12-22T20:30",
-   "imp": "bo_unipolhall",
-   "tv": [
-    "Sky Sport"
-   ],
-   "dettaglio": "Impianto: Unipol Hall, sede delle gare di Eurolega Virtus da dicembre"
-  },
-  {
-   "sport": "pallamano",
-   "comp": "Supercoppa pallamano · finale maschile",
-   "titolo": "Proger Cassano Magnago - Albatro Siracusa",
-   "inizio": "2026-12-22T20:30",
-   "imp": "h_cassano",
-   "tv": [],
-   "dettaglio": "Supercoppa Italiana maschile, gara unica"
-  },
-  {
-   "sport": "basket",
-   "comp": "EuroCup · 11ª giornata",
-   "titolo": "BC Roma - Manresa",
-   "inizio": "2026-12-22T21:00",
-   "imp": "roma_palatiziano",
-   "tv": [
-    "Sky Sport"
-   ]
-  },
-  {
-   "sport": "calcio",
-   "comp": "Supercoppa italiana · finale",
-   "titolo": "Inter - Lazio",
-   "inizio": "2026-12-22T21:00",
-   "imp": "sansiro",
-   "tv": [
-    "Canale 5"
-   ],
-   "dettaglio": "Finale in gara unica"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Campionati italiani di pattinaggio di figura · 3ª giornata",
-   "titolo": "Assoluti di pattinaggio di figura: liberi individuali",
-   "inizio": "2026-12-23T12:00",
-   "imp": "rho_iceArena",
-   "tv": [
-    "Sportface TV"
-   ],
-   "daConfermare": true,
-   "dettaglio": "Synchro9 12:00, libero maschile 12:45, femminile 13:55, premiazioni 17:30"
-  },
-  {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo sci alpino · Madonna di Campiglio",
-   "titolo": "Slalom maschile in notturna · 3Tre",
-   "inizio": "2026-12-23T17:45",
-   "imp": "campiglio",
-   "tv": [
-    "discovery+"
-   ],
-   "dettaglio": "1ª manche 17:45, 2ª manche 20:45",
-   "biglietti": "https://www.3trecampiglio.it"
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "HC Ambrì-Piotta - HC Davos",
-   "inizio": "2026-12-23T19:45",
-   "imp": "ch_gottardo",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "Lausanne HC - HC Ajoie",
-   "inizio": "2026-12-23T19:45",
-   "imp": "ch_vaudoise",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "Genève-Servette HC - EHC Kloten",
-   "inizio": "2026-12-23T19:45",
-   "imp": "ch_vernets",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "ZSC Lions - EHC Biel-Bienne",
-   "inizio": "2026-12-23T19:45",
-   "imp": "ch_swisslife",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "SC Bern - HC Fribourg-Gottéron",
-   "inizio": "2026-12-23T19:45",
-   "imp": "ch_postfinance",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "SCL Tigers - HC Lugano",
-   "inizio": "2026-12-23T19:45",
-   "imp": "ch_langnau",
-   "tv": []
-  },
-  {
-   "sport": "hockey",
-   "comp": "National League hockey (Svizzera)",
-   "titolo": "SC Rapperswil-Jona Lakers - EV Zug",
-   "inizio": "2026-12-23T19:45",
-   "imp": "ch_rapperswil",
-   "tv": []
-  },
-  {
-   "sport": "basket",
-   "comp": "EuroCup · 11ª giornata",
-   "titolo": "Umana Reyer Venezia - Maxima Roma",
-   "inizio": "2026-12-23T20:00",
-   "imp": "taliercio",
-   "tv": [
-    "Sky Sport"
-   ]
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Coppa Italia A1 volley femminile · Quarti di finale",
-   "titolo": "Vero Volley Milano - Bergamo",
-   "inizio": "2026-12-23T20:00",
-   "imp": "allianzcloud",
-   "tv": [
-    "DAZN"
-   ],
-   "dettaglio": "Gara secca"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Coppa Italia A1 volley femminile · Quarti di finale",
-   "titolo": "Chieri - Igor Novara",
-   "inizio": "2026-12-23T20:00",
-   "imp": "v_chieri",
-   "tv": [
-    "DAZN"
-   ],
-   "dettaglio": "Gara secca"
-  },
-  {
-   "sport": "basket",
-   "comp": "Eurolega · Regular season",
-   "titolo": "Armani Olimpia Milano - Paris Basketball",
-   "inizio": "2026-12-23T20:30",
-   "imp": "forum",
-   "tv": [
-    "Sky Sport"
-   ]
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 17ª giornata",
-   "titolo": "Fortitudo Bologna - UEB Cividale",
-   "inizio": "2026-12-23T20:30",
-   "imp": "paladozza",
-   "tv": []
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 17ª giornata",
-   "titolo": "Montecatini - Urania Milano",
-   "inizio": "2026-12-23T20:30",
-   "imp": "a2_montecatini",
-   "tv": []
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 17ª giornata",
-   "titolo": "Pistoia - Banco di Sardegna Sassari",
-   "inizio": "2026-12-23T20:30",
-   "imp": "a2_pistoia",
-   "tv": []
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 17ª giornata",
-   "titolo": "Juvecaserta - RivieraBanca Rimini",
-   "inizio": "2026-12-23T20:30",
-   "imp": "a2_caserta",
-   "tv": [],
-   "dettaglio": "PalaPiccolo"
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 17ª giornata",
-   "titolo": "Sella Cento - Reale Mutua Torino",
-   "inizio": "2026-12-23T20:30",
-   "imp": "a2_cento",
-   "tv": [],
-   "daConfermare": true,
-   "dettaglio": "Orario indicativo, non ancora verificato"
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 17ª giornata",
-   "titolo": "JuVi Cremona - Unieuro Forlì",
-   "inizio": "2026-12-23T20:30",
-   "imp": "a2_cremona",
-   "tv": [],
-   "daConfermare": true,
-   "dettaglio": "Orario indicativo, non ancora verificato"
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 17ª giornata",
-   "titolo": "New Basket Brindisi - Ruvo di Puglia",
-   "inizio": "2026-12-23T20:30",
-   "imp": "a2_brindisi",
-   "tv": [],
-   "daConfermare": true,
-   "dettaglio": "Orario indicativo, non ancora verificato"
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 17ª giornata",
-   "titolo": "Libertas Livorno - Pesaro",
-   "inizio": "2026-12-23T20:30",
-   "imp": "a2_livorno",
-   "tv": [],
-   "daConfermare": true,
-   "dettaglio": "Orario indicativo, non ancora verificato"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Coppa Italia A1 volley femminile · Quarti di finale",
-   "titolo": "Conegliano - San Giovanni in Marignano",
-   "inizio": "2026-12-23T20:30",
-   "imp": "palaverde",
-   "tv": [
-    "DAZN"
-   ],
-   "dettaglio": "Gara secca"
-  },
-  {
-   "sport": "pallavolo",
-   "comp": "Coppa Italia A1 volley femminile · Quarti di finale",
-   "titolo": "Vallefoglia - Scandicci",
-   "inizio": "2026-12-23T20:30",
-   "imp": "pv_megabox",
-   "tv": [
-    "DAZN"
-   ],
-   "dettaglio": "Gara secca"
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 17ª giornata",
-   "titolo": "Elachem Vigevano - Gemini Mestre",
-   "inizio": "2026-12-23T21:00",
-   "imp": "a2_vigevano",
-   "tv": []
-  },
-  {
-   "sport": "basket",
-   "comp": "Serie A2 basket · 17ª giornata",
-   "titolo": "Sebastiani Rieti - Avellino",
-   "inizio": "2026-12-23T21:00",
-   "imp": "a2_rieti",
-   "tv": [],
-   "daConfermare": true,
-   "dettaglio": "Orario da calendario di luglio, soggetto a variazioni"
-  },
   {
    "sport": "hockey",
    "comp": "Spengler Cup · fase a gironi",
@@ -4152,8 +1684,7 @@
    "tv": [
     "DAZN",
     "YouTube"
-   ],
-   "daConfermare": true
+   ]
   },
   {
    "sport": "basket",
@@ -4211,7 +1742,6 @@
    "titolo": "Slalom gigante femminile",
    "inizio": "2026-12-28T10:00",
    "imp": "at_gosau",
-   "daConfermare": true,
    "genere": "F",
    "dettaglio": "2ª manche nel primo pomeriggio; orari da confermare",
    "tv": []
@@ -4222,8 +1752,43 @@
    "titolo": "Discesa libera maschile",
    "inizio": "2026-12-28T11:30",
    "imp": "bormio_stelvio",
-   "daConfermare": true,
    "dettaglio": "Date 28-29/12 da calendario ufficiale; orario indicativo da confermare",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "Spengler Cup · fase a gironi",
+   "titolo": "Vincente di SCL Tigers/Adler Mannheim - Ilves Tampere",
+   "inizio": "2026-12-28T15:10",
+   "imp": "ch_davos",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League",
+   "titolo": "Bolzano - Salisburgo",
+   "inizio": "2026-12-28T19:45",
+   "imp": "h_ice_bolzano",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale (betexplorer)"
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League",
+   "titolo": "Milano - Val Pusteria",
+   "inizio": "2026-12-28T19:45",
+   "imp": "rho_iceArena",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale (betexplorer)"
+  },
+  {
+   "sport": "hockey",
+   "comp": "Spengler Cup · fase a gironi",
+   "titolo": "Vincente di Frölunda/U.S. Collegiate Selects - HC Davos",
+   "inizio": "2026-12-28T20:15",
+   "imp": "ch_davos",
    "tv": []
   },
   {
@@ -4232,7 +1797,6 @@
    "titolo": "Slalom femminile",
    "inizio": "2026-12-29T10:00",
    "imp": "at_gosau",
-   "daConfermare": true,
    "genere": "F",
    "dettaglio": "2ª manche nel primo pomeriggio; orari da confermare",
    "tv": []
@@ -4243,9 +1807,80 @@
    "titolo": "Super G maschile",
    "inizio": "2026-12-29T11:30",
    "imp": "bormio_stelvio",
-   "daConfermare": true,
    "dettaglio": "Orario indicativo da confermare",
    "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "Spengler Cup · quarti di finale",
+   "titolo": "2º Torriani - 3º Cattini",
+   "inizio": "2026-12-29T15:10",
+   "imp": "ch_davos",
+   "tv": []
+  },
+  {
+   "sport": "basket",
+   "comp": "EuroCup · 12ª giornata",
+   "titolo": "Umana Reyer Venezia - Tenerife",
+   "inizio": "2026-12-29T20:00",
+   "imp": "taliercio",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale"
+  },
+  {
+   "sport": "hockey",
+   "comp": "Spengler Cup · quarti di finale",
+   "titolo": "2º Cattini - 3º Torriani",
+   "inizio": "2026-12-29T20:15",
+   "imp": "ch_davos",
+   "tv": []
+  },
+  {
+   "sport": "basket",
+   "comp": "EuroCup · 12ª giornata",
+   "titolo": "Maxima Roma - Siauliai",
+   "inizio": "2026-12-29T20:30",
+   "imp": "roma_palatiziano",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "Spengler Cup · semifinali",
+   "titolo": "Semifinale della Spengler Cup (1ª)",
+   "inizio": "2026-12-30T15:10",
+   "imp": "ch_davos",
+   "tv": [],
+   "dettaglio": "Accoppiamenti definiti dopo i quarti"
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League",
+   "titolo": "Milano - Bolzano",
+   "inizio": "2026-12-30T19:45",
+   "imp": "rho_iceArena",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale (betexplorer)"
+  },
+  {
+   "sport": "basket",
+   "comp": "EuroCup · 12ª giornata",
+   "titolo": "Napoli Basketball - Neptunas Klaipeda",
+   "inizio": "2026-12-30T20:00",
+   "imp": "barbuto",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale"
+  },
+  {
+   "sport": "hockey",
+   "comp": "Spengler Cup · semifinali",
+   "titolo": "Semifinale della Spengler Cup (2ª)",
+   "inizio": "2026-12-30T20:15",
+   "imp": "ch_davos",
+   "tv": [],
+   "dettaglio": "Accoppiamenti definiti dopo i quarti"
   },
   {
    "sport": "basket",
@@ -4269,24 +1904,84 @@
    "tv": []
   },
   {
+   "sport": "atletica",
+   "comp": "Corsa su strada · 52ª BOclassic Alto Adige",
+   "titolo": "BOclassic Bolzano: 10 km maschile",
+   "inizio": "2026-12-31T12:50",
+   "imp": "bo_piazzawalther",
+   "tv": [
+    "Rai Sport"
+   ],
+   "dettaglio": "Gara élite 10 km (8 giri da 1,25 km); 13:30 élite femminile 5 km, con Battocletti (a caccia del quarto successo di fila) e Crippa. Prima, gare giovanili e amatori. Diretta anche su RaiPlay e Rai Südtirol."
+  },
+  {
    "sport": "invernali",
    "comp": "Coppa del Mondo sci di fondo · Tour de Ski Les Rousses",
-   "titolo": "Tour de Ski: 1ª tappa",
-   "inizio": "2027-01-01T12:00",
+   "titolo": "Tour de Ski: sprint 1,3 km tc",
+   "inizio": "2027-01-01T11:45",
    "imp": "fr_lesrousses",
+   "dettaglio": "Tre tappe d'apertura a Les Rousses dal 1/1; formato e orario da confermare",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League (Austria)",
+   "titolo": "Graz99ers - EC Red Bull Salzburg",
+   "inizio": "2027-01-01T17:30",
+   "imp": "at_graz",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League",
+   "titolo": "Val Pusteria - Bolzano",
+   "inizio": "2027-01-01T18:00",
+   "imp": "h_ice_brunico",
+   "tv": [],
    "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale (betexplorer)"
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League (Austria)",
+   "titolo": "EC KAC Klagenfurt - HK Olimpija Ljubljana",
+   "inizio": "2027-01-01T19:15",
+   "imp": "at_klagenfurt",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci alpino · Kranjska Gora",
+   "titolo": "Slalom gigante maschile",
+   "inizio": "2027-01-02T10:00",
+   "imp": "si_kranjskagora",
+   "tv": [
+    "Eurosport"
+   ],
+   "daConfermare": true,
+   "dettaglio": "2ª manche alle 13:00; data e orari da fonte secondaria"
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci di fondo · Tour de Ski Les Rousses",
+   "titolo": "Tour de Ski: 20 km tc a partenza in linea",
+   "inizio": "2027-01-02T10:25",
+   "imp": "fr_lesrousses",
    "dettaglio": "Tre tappe d'apertura a Les Rousses dal 1/1; formato e orario da confermare",
    "tv": []
   },
   {
    "sport": "invernali",
-   "comp": "Coppa del Mondo sci di fondo · Tour de Ski Les Rousses",
-   "titolo": "Tour de Ski: 2ª tappa",
-   "inizio": "2027-01-02T12:00",
-   "imp": "fr_lesrousses",
-   "daConfermare": true,
-   "dettaglio": "Tre tappe d'apertura a Les Rousses dal 1/1; formato e orario da confermare",
-   "tv": []
+   "comp": "Coppa del Mondo biathlon · Pokljuka",
+   "titolo": "Sprint 10 km maschile",
+   "inizio": "2027-01-02T11:25",
+   "imp": "si_pokljuka",
+   "tv": [
+    "Eurosport"
+   ],
+   "daConfermare": true
   },
   {
    "sport": "calcio",
@@ -4296,6 +1991,92 @@
    "imp": "domus",
    "tv": [
     "DAZN"
+   ]
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "Genève-Servette HC - SC Bern",
+   "inizio": "2027-01-02T14:00",
+   "imp": "ch_vernets",
+   "tv": []
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo biathlon · Pokljuka",
+   "titolo": "Sprint 7,5 km femminile",
+   "inizio": "2027-01-02T14:10",
+   "imp": "si_pokljuka",
+   "tv": [
+    "Eurosport"
+   ],
+   "daConfermare": true,
+   "genere": "F"
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone A · 20ª giornata",
+   "titolo": "Novara - Juventus Next Gen",
+   "inizio": "2027-01-02T14:30",
+   "imp": "c_novara",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone B · 20ª giornata",
+   "titolo": "Forlì - Sambenedettese",
+   "inizio": "2027-01-02T14:30",
+   "imp": "c_forli",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone B · 20ª giornata",
+   "titolo": "Pianese - Campobasso",
+   "inizio": "2027-01-02T14:30",
+   "imp": "c_pianese",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone B · 20ª giornata",
+   "titolo": "Spezia - Grosseto",
+   "inizio": "2027-01-02T14:30",
+   "imp": "c_spezia",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone B · 20ª giornata",
+   "titolo": "Torres - Livorno",
+   "inizio": "2027-01-02T14:30",
+   "imp": "c_torres",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone C · 20ª giornata",
+   "titolo": "Sorrento - Salernitana",
+   "inizio": "2027-01-02T14:30",
+   "imp": "c_sorrento",
+   "tv": [
+    "Sky Sport",
+    "NOW"
    ]
   },
   {
@@ -4320,6 +2101,103 @@
    ]
   },
   {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo salto con gli sci · Torneo dei 4 Trampolini Innsbruck",
+   "titolo": "Gara femminile dal trampolino grande",
+   "inizio": "2027-01-02T15:30",
+   "imp": "at_bergisel",
+   "tv": [
+    "Rai Sport",
+    "Eurosport"
+   ],
+   "genere": "F",
+   "dettaglio": "Qualificazioni donne 13:30; qualificazioni uomini 17:45"
+  },
+  {
+   "sport": "rugby",
+   "comp": "United Rugby Championship",
+   "titolo": "Zebre Parma - Glasgow Warriors",
+   "inizio": "2027-01-02T16:00",
+   "imp": "lanfranchi",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Sky Sports UK indica le 15:00 (ora UK, 16:00 italiane); orario e TV da verificare"
+  },
+  {
+   "sport": "rugby",
+   "comp": "Top 14 · 14ª giornata",
+   "titolo": "LOU Rugby - Racing 92",
+   "inizio": "2027-01-02T16:35",
+   "imp": "fr_gerland",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario non ufficiale (da rugbypass, fuso da verificare)"
+  },
+  {
+   "sport": "basket",
+   "comp": "Serie A basket · 14ª giornata",
+   "titolo": "Armani Olimpia Milano - Openjobmetis Varese",
+   "inizio": "2027-01-02T17:00",
+   "imp": "forum",
+   "tv": [
+    "LBA TV"
+   ]
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League",
+   "titolo": "Milano - Vorarlberg",
+   "inizio": "2027-01-02T17:00",
+   "imp": "rho_iceArena",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale (betexplorer)"
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone B · 20ª giornata",
+   "titolo": "Pineto - Latina",
+   "inizio": "2027-01-02T17:30",
+   "imp": "c_pineto",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone C · 20ª giornata",
+   "titolo": "Cosenza - Audace Cerignola",
+   "inizio": "2027-01-02T17:30",
+   "imp": "c_cosenza",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone C · 20ª giornata",
+   "titolo": "Monopoli - Altamura",
+   "inizio": "2027-01-02T17:30",
+   "imp": "c_monopoli",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone C · 20ª giornata",
+   "titolo": "Savoia - Picerno",
+   "inizio": "2027-01-02T17:30",
+   "imp": "c_savoia",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
    "sport": "calcio",
    "comp": "Serie A · 17ª giornata",
    "titolo": "Roma - Frosinone",
@@ -4338,6 +2216,81 @@
    "tv": []
   },
   {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "HC Ajoie - HC Davos",
+   "inizio": "2027-01-02T19:45",
+   "imp": "ch_porrentruy",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "SC Rapperswil-Jona Lakers - HC Lugano",
+   "inizio": "2027-01-02T19:45",
+   "imp": "ch_rapperswil",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "HC Ambrì-Piotta - Lausanne HC",
+   "inizio": "2027-01-02T19:45",
+   "imp": "ch_gottardo",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "EHC Kloten - HC Fribourg-Gottéron",
+   "inizio": "2027-01-02T19:45",
+   "imp": "ch_kloten",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "ZSC Lions - EV Zug",
+   "inizio": "2027-01-02T19:45",
+   "imp": "ch_swisslife",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "basket",
+   "comp": "Serie A basket · 14ª giornata",
+   "titolo": "Dolomiti Energia Trentino - Tezenis Verona",
+   "inizio": "2027-01-02T20:00",
+   "imp": "trentoarena",
+   "tv": [
+    "LBA TV"
+   ]
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "SuperLega · 13ª giornata",
+   "titolo": "Sir Susa Scai Perugia - Allianz Milano",
+   "inizio": "2027-01-02T20:30",
+   "imp": "palabarton",
+   "tv": [
+    "DAZN"
+   ],
+   "daConfermare": true,
+   "dettaglio": "Data/ora da verificare: DAZN la elenca il 2/1 alle 20:30, calendario Lega 3/1"
+  },
+  {
+   "sport": "basket",
+   "comp": "Serie A basket · 14ª giornata",
+   "titolo": "Maxima Roma - Longobardi Scafati",
+   "inizio": "2027-01-02T20:30",
+   "imp": "roma_maxima",
+   "tv": [
+    "LBA TV"
+   ]
+  },
+  {
    "sport": "calcio",
    "comp": "Serie A · 17ª giornata",
    "titolo": "Monza - Milan",
@@ -4349,14 +2302,47 @@
    ]
   },
   {
-   "sport": "invernali",
-   "comp": "Coppa del Mondo sci di fondo · Tour de Ski Les Rousses",
-   "titolo": "Tour de Ski: 3ª tappa",
-   "inizio": "2027-01-03T12:00",
-   "imp": "fr_lesrousses",
-   "daConfermare": true,
-   "dettaglio": "Tre tappe d'apertura a Les Rousses dal 1/1; formato e orario da confermare",
+   "sport": "calcio",
+   "comp": "Ligue 1 · 15ª giornata",
+   "titolo": "AS Monaco - OGC Nice",
+   "inizio": "2027-01-02T21:00",
+   "imp": "mc_louis2",
    "tv": []
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci alpino · Kranjska Gora",
+   "titolo": "Slalom maschile",
+   "inizio": "2027-01-03T10:00",
+   "imp": "si_kranjskagora",
+   "tv": [
+    "Eurosport"
+   ],
+   "daConfermare": true,
+   "dettaglio": "2ª manche alle 13:00; data e orari da fonte secondaria"
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo biathlon · Pokljuka",
+   "titolo": "Staffetta 4x7,5 km maschile",
+   "inizio": "2027-01-03T11:35",
+   "imp": "si_pokljuka",
+   "tv": [
+    "Eurosport"
+   ],
+   "daConfermare": true
+  },
+  {
+   "sport": "basket",
+   "comp": "Serie A basket · 14ª giornata",
+   "titolo": "Napoli Basketball - Virtus Bologna",
+   "inizio": "2027-01-03T12:00",
+   "imp": "barbuto",
+   "tv": [
+    "LBA TV",
+    "Sky Sport Basket",
+    "Cielo"
+   ]
   },
   {
    "sport": "calcio",
@@ -4366,6 +2352,104 @@
    "imp": "sansiro",
    "tv": [
     "DAZN"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone A · 20ª giornata",
+   "titolo": "Lumezzane - Ospitaletto",
+   "inizio": "2027-01-03T12:30",
+   "imp": "c_lumezzane",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone C · 20ª giornata",
+   "titolo": "Cavese - Bari",
+   "inizio": "2027-01-03T12:30",
+   "imp": "c_cavese",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone C · 20ª giornata",
+   "titolo": "Foggia - Crotone",
+   "inizio": "2027-01-03T12:30",
+   "imp": "c_foggia",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci di fondo · Tour de Ski Les Rousses",
+   "titolo": "Tour de Ski: 15 km inseguimento tl",
+   "inizio": "2027-01-03T13:20",
+   "imp": "fr_lesrousses",
+   "dettaglio": "Tre tappe d'apertura a Les Rousses dal 1/1; formato e orario da confermare",
+   "tv": []
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo biathlon · Pokljuka",
+   "titolo": "Staffetta 4x6 km femminile",
+   "inizio": "2027-01-03T14:15",
+   "imp": "si_pokljuka",
+   "tv": [
+    "Eurosport"
+   ],
+   "daConfermare": true,
+   "genere": "F"
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone A · 20ª giornata",
+   "titolo": "Arzignano - Lecco",
+   "inizio": "2027-01-03T14:30",
+   "imp": "c_arzignano",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone A · 20ª giornata",
+   "titolo": "Dolomiti Bellunesi - Folgore Caratese",
+   "inizio": "2027-01-03T14:30",
+   "imp": "c_dolomiti",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone B · 20ª giornata",
+   "titolo": "Gubbio - Guidonia Montecelio",
+   "inizio": "2027-01-03T14:30",
+   "imp": "c_gubbio",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone C · 20ª giornata",
+   "titolo": "Inter U23 - Catania",
+   "inizio": "2027-01-03T14:30",
+   "imp": "c_alcione",
+   "tv": [
+    "Sky Sport",
+    "NOW"
    ]
   },
   {
@@ -4390,11 +2474,180 @@
   },
   {
    "sport": "hockey",
+   "comp": "ICE Hockey League (Austria)",
+   "titolo": "HK Olimpija Ljubljana - EC VSV Villach",
+   "inizio": "2027-01-03T15:00",
+   "imp": "si_tivoli",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
    "comp": "National League hockey (Svizzera)",
    "titolo": "SCL Tigers - HC Ambrì-Piotta",
    "inizio": "2027-01-03T15:45",
    "imp": "ch_langnau",
    "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "SC Bern - EHC Kloten",
+   "inizio": "2027-01-03T15:45",
+   "imp": "ch_postfinance",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "HC Davos - EHC Biel-Bienne",
+   "inizio": "2027-01-03T15:45",
+   "imp": "ch_davos",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "HC Fribourg-Gottéron - SC Rapperswil-Jona Lakers",
+   "inizio": "2027-01-03T15:45",
+   "imp": "ch_fribourg",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "HC Lugano - HC Ajoie",
+   "inizio": "2027-01-03T15:45",
+   "imp": "ch_corner",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "EV Zug - Genève-Servette HC",
+   "inizio": "2027-01-03T15:45",
+   "imp": "ch_zug",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League",
+   "titolo": "Bolzano - Vorarlberg",
+   "inizio": "2027-01-03T16:00",
+   "imp": "h_ice_bolzano",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale (betexplorer)"
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo salto con gli sci · Torneo dei 4 Trampolini Innsbruck",
+   "titolo": "Gara maschile dal trampolino grande",
+   "inizio": "2027-01-03T16:30",
+   "imp": "at_bergisel",
+   "tv": [
+    "Rai Sport",
+    "Eurosport"
+   ]
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "SuperLega · 13ª giornata",
+   "titolo": "Pallavolo Padova - Cisterna Volley",
+   "inizio": "2027-01-03T17:00",
+   "imp": "pm_padova",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "basket",
+   "comp": "Serie A basket · 14ª giornata",
+   "titolo": "Bertram Derthona Tortona - Pallacanestro Trieste",
+   "inizio": "2027-01-03T17:00",
+   "imp": "tortona",
+   "tv": [
+    "LBA TV"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone A · 20ª giornata",
+   "titolo": "Carpi - Brescia",
+   "inizio": "2027-01-03T17:30",
+   "imp": "c_carpi",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone A · 20ª giornata",
+   "titolo": "Desenzano - Pro Vercelli",
+   "inizio": "2027-01-03T17:30",
+   "imp": "c_desenzano",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone A · 20ª giornata",
+   "titolo": "Pergolettese - Cittadella",
+   "inizio": "2027-01-03T17:30",
+   "imp": "c_pergolettese",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone A · 20ª giornata",
+   "titolo": "Renate - Alcione Milano",
+   "inizio": "2027-01-03T17:30",
+   "imp": "c_renate",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone A · 20ª giornata",
+   "titolo": "Treviso - Trento",
+   "inizio": "2027-01-03T17:30",
+   "imp": "c_treviso",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone B · 20ª giornata",
+   "titolo": "Ravenna - Reggiana",
+   "inizio": "2027-01-03T17:30",
+   "imp": "c_ravenna",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "basket",
+   "comp": "Serie A basket · 14ª giornata",
+   "titolo": "Acqua S. Bernardo Cantù - Nutribullet Treviso",
+   "inizio": "2027-01-03T17:30",
+   "imp": "cantu",
+   "tv": [
+    "LBA TV"
+   ]
   },
   {
    "sport": "calcio",
@@ -4419,11 +2672,1420 @@
    "dettaglio": "2ª di ritorno"
   },
   {
+   "sport": "pallavolo",
+   "comp": "SuperLega · 13ª giornata",
+   "titolo": "Itas Trentino - Rana Verona",
+   "inizio": "2027-01-03T18:00",
+   "imp": "trentoarena",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "SuperLega · 13ª giornata",
+   "titolo": "Vero Volley Monza - Tinet Prata di Pordenone",
+   "inizio": "2027-01-03T18:00",
+   "imp": "opiquad",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 12ª giornata",
+   "titolo": "Napoli - Consar Ravenna",
+   "inizio": "2027-01-03T18:00",
+   "imp": "pm_napoli",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 12ª giornata",
+   "titolo": "Macerata - Consoli Brescia",
+   "inizio": "2027-01-03T18:00",
+   "imp": "pm_macerata",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 12ª giornata",
+   "titolo": "Porto Viro - Abba Pineto",
+   "inizio": "2027-01-03T18:00",
+   "imp": "pm_portoviro",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 12ª giornata",
+   "titolo": "Fano - Conad Reggio Emilia",
+   "inizio": "2027-01-03T18:00",
+   "imp": "pm_fano",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 12ª giornata",
+   "titolo": "Belluno - Domotek Reggio Calabria",
+   "inizio": "2027-01-03T18:00",
+   "imp": "pm_belluno",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 12ª giornata",
+   "titolo": "Gioia del Colle - Grottazzolina",
+   "inizio": "2027-01-03T18:00",
+   "imp": "pm_gioia",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 12ª giornata",
+   "titolo": "Palmi - Rinascita Lagonegro",
+   "inizio": "2027-01-03T18:00",
+   "imp": "pm_palmi",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 12ª giornata",
+   "titolo": "Acqui Terme - ErmGroup Altotevere",
+   "inizio": "2027-01-03T18:00",
+   "imp": "a3_acqui",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Bianco · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 12ª giornata",
+   "titolo": "Ciriè - Sarroch",
+   "inizio": "2027-01-03T18:00",
+   "imp": "a3_cirie",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Bianco · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 12ª giornata",
+   "titolo": "Cantù - Gabbiano Mantova",
+   "inizio": "2027-01-03T18:00",
+   "imp": "cantu",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Bianco · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 12ª giornata",
+   "titolo": "Trebaseleghe - Savigliano",
+   "inizio": "2027-01-03T18:00",
+   "imp": "a3_trebaseleghe",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Bianco · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 12ª giornata",
+   "titolo": "CUS Cagliari - Sassuolo",
+   "inizio": "2027-01-03T18:00",
+   "imp": "a3_cagliari",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Bianco · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 12ª giornata",
+   "titolo": "San Donà di Piave - Brugherio",
+   "inizio": "2027-01-03T18:00",
+   "imp": "a3_sandona",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Bianco · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 12ª giornata",
+   "titolo": "Avimec Modica - Castellana Grotte",
+   "inizio": "2027-01-03T18:00",
+   "imp": "a3_modica",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Blu · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata (riposa Capo di Leuca)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 12ª giornata",
+   "titolo": "Vibo Valentia - Sabaudia",
+   "inizio": "2027-01-03T18:00",
+   "imp": "a3_vibo",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Blu · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata (riposa Capo di Leuca)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 12ª giornata",
+   "titolo": "Taviano - EnergyTime Campobasso",
+   "inizio": "2027-01-03T18:00",
+   "imp": "a3_taviano",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Blu · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata (riposa Capo di Leuca)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 12ª giornata",
+   "titolo": "Corigliano - Galatone",
+   "inizio": "2027-01-03T18:00",
+   "imp": "a3_corigliano",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Blu · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata (riposa Capo di Leuca)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 12ª giornata",
+   "titolo": "Terni - Sorrento",
+   "inizio": "2027-01-03T18:00",
+   "imp": "a3_terni",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Blu · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata (riposa Capo di Leuca)"
+  },
+  {
+   "sport": "basket",
+   "comp": "Serie A basket · 14ª giornata",
+   "titolo": "Umana Reyer Venezia - APU Udine",
+   "inizio": "2027-01-03T18:00",
+   "imp": "taliercio",
+   "tv": [
+    "LBA TV"
+   ]
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League",
+   "titolo": "Val Pusteria - Milano",
+   "inizio": "2027-01-03T18:00",
+   "imp": "h_ice_brunico",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale (betexplorer)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "SuperLega · 13ª giornata",
+   "titolo": "Valsa Group Modena - Gas Sales Piacenza",
+   "inizio": "2027-01-03T19:00",
+   "imp": "panini",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "basket",
+   "comp": "Serie A basket · 14ª giornata",
+   "titolo": "UNA Hotels Reggio Emilia - BC Roma",
+   "inizio": "2027-01-03T19:30",
+   "imp": "bigi",
+   "tv": [
+    "LBA TV",
+    "Sky Sport Basket"
+   ]
+  },
+  {
    "sport": "calcio",
    "comp": "Serie A · 17ª giornata",
    "titolo": "Bologna - Juventus",
    "inizio": "2027-01-03T20:45",
    "imp": "dallara",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci alpino · Flachau",
+   "titolo": "Slalom gigante femminile",
+   "inizio": "2027-01-04T17:45",
+   "imp": "at_flachau",
+   "tv": [
+    "Eurosport"
+   ],
+   "genere": "F",
+   "dettaglio": "Serale; 2ª manche alle 20:45"
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "Lausanne HC - ZSC Lions",
+   "inizio": "2027-01-04T19:45",
+   "imp": "ch_vaudoise",
+   "tv": []
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone B · 20ª giornata",
+   "titolo": "Ostiamare - Perugia",
+   "inizio": "2027-01-04T20:30",
+   "imp": "c_ostiamare",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone B · 20ª giornata",
+   "titolo": "Vis Pesaro - Pescara",
+   "inizio": "2027-01-04T20:30",
+   "imp": "c_vispesaro",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone C · 20ª giornata",
+   "titolo": "Barletta - Casertana",
+   "inizio": "2027-01-04T20:30",
+   "imp": "c_barletta",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone C · 20ª giornata",
+   "titolo": "Casarano - Potenza",
+   "inizio": "2027-01-04T20:30",
+   "imp": "c_casarano",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie C girone C · 20ª giornata",
+   "titolo": "Scafatese - Giugliano",
+   "inizio": "2027-01-04T20:30",
+   "imp": "c_scafatese",
+   "tv": [
+    "Sky Sport",
+    "NOW"
+   ]
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo salto con gli sci · Torneo dei 4 Trampolini Bischofshofen",
+   "titolo": "Gara femminile dal trampolino grande",
+   "inizio": "2027-01-05T14:15",
+   "imp": "at_bischofshofen",
+   "tv": [
+    "Rai Sport",
+    "Eurosport"
+   ],
+   "genere": "F",
+   "dettaglio": "Qualificazioni donne 12:15; qualificazioni uomini 16:40"
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci alpino · Flachau",
+   "titolo": "Slalom femminile",
+   "inizio": "2027-01-05T18:00",
+   "imp": "at_flachau",
+   "tv": [
+    "Eurosport"
+   ],
+   "genere": "F",
+   "dettaglio": "Serale; 2ª manche alle 21:00"
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 18ª giornata",
+   "titolo": "Genoa - Monza",
+   "inizio": "2027-01-05T18:30",
+   "imp": "ferraris",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 18ª giornata",
+   "titolo": "Venezia - Roma",
+   "inizio": "2027-01-05T18:30",
+   "imp": "penzo",
+   "tv": [
+    "DAZN",
+    "Sky Sport"
+   ]
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "EHC Biel-Bienne - Genève-Servette HC",
+   "inizio": "2027-01-05T19:45",
+   "imp": "ch_biel",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "HC Davos - HC Lugano",
+   "inizio": "2027-01-05T19:45",
+   "imp": "ch_davos",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "EV Zug - HC Fribourg-Gottéron",
+   "inizio": "2027-01-05T19:45",
+   "imp": "ch_zug",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "basket",
+   "comp": "EuroCup · 13ª giornata",
+   "titolo": "Dolomiti Energia Trentino - Napoli Basketball",
+   "inizio": "2027-01-05T20:00",
+   "imp": "trentoarena",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Derby italiano; orario da calendario non ufficiale"
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 18ª giornata",
+   "titolo": "Milan - Fiorentina",
+   "inizio": "2027-01-05T20:45",
+   "imp": "sansiro",
+   "tv": [
+    "DAZN",
+    "Sky Sport"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 18ª giornata",
+   "titolo": "Juventus - Torino",
+   "inizio": "2027-01-06T12:30",
+   "imp": "allianzstadium",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 18ª giornata",
+   "titolo": "Frosinone - Bologna",
+   "inizio": "2027-01-06T15:00",
+   "imp": "stirpe",
+   "tv": [
+    "DAZN",
+    "Sky Sport"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 18ª giornata",
+   "titolo": "Lecce - Parma",
+   "inizio": "2027-01-06T15:00",
+   "imp": "viadelmare",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League (Austria)",
+   "titolo": "EC VSV Villach - Black Wings Linz",
+   "inizio": "2027-01-06T15:00",
+   "imp": "at_villach",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo salto con gli sci · Torneo dei 4 Trampolini Bischofshofen",
+   "titolo": "Gara maschile dal trampolino grande",
+   "inizio": "2027-01-06T16:30",
+   "imp": "at_bischofshofen",
+   "tv": [
+    "Rai Sport",
+    "Eurosport"
+   ],
+   "dettaglio": "Finale del Torneo dei 4 Trampolini"
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League (Austria)",
+   "titolo": "EC Red Bull Salzburg - Pioneers Vorarlberg",
+   "inizio": "2027-01-06T16:30",
+   "imp": "at_salzburg",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League (Austria)",
+   "titolo": "EC KAC Klagenfurt - Graz99ers",
+   "inizio": "2027-01-06T17:30",
+   "imp": "at_klagenfurt",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 18ª giornata",
+   "titolo": "Atalanta - Como",
+   "inizio": "2027-01-06T18:00",
+   "imp": "gewiss",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 13ª giornata",
+   "titolo": "Grottazzolina - Napoli",
+   "inizio": "2027-01-06T18:00",
+   "imp": "pm_grotta",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo) (infrasettimanale Epifania)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 13ª giornata",
+   "titolo": "Abba Pineto - Belluno",
+   "inizio": "2027-01-06T18:00",
+   "imp": "pm_pineto",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo) (infrasettimanale Epifania)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 13ª giornata",
+   "titolo": "Consoli Brescia - Gioia del Colle",
+   "inizio": "2027-01-06T18:00",
+   "imp": "pm_brescia",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo) (infrasettimanale Epifania)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 13ª giornata",
+   "titolo": "Consar Ravenna - Palmi",
+   "inizio": "2027-01-06T18:00",
+   "imp": "pm_ravenna",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo) (infrasettimanale Epifania)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 13ª giornata",
+   "titolo": "Rinascita Lagonegro - Fano",
+   "inizio": "2027-01-06T18:00",
+   "imp": "pm_lagonegro",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo) (infrasettimanale Epifania)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 13ª giornata",
+   "titolo": "Conad Reggio Emilia - Macerata",
+   "inizio": "2027-01-06T18:00",
+   "imp": "bigi",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo) (infrasettimanale Epifania)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 13ª giornata",
+   "titolo": "Domotek Reggio Calabria - Porto Viro",
+   "inizio": "2027-01-06T18:00",
+   "imp": "pm_reggiocal",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo) (infrasettimanale Epifania)"
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League",
+   "titolo": "Val Pusteria - Innsbruck",
+   "inizio": "2027-01-06T18:00",
+   "imp": "h_ice_brunico",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale (betexplorer)"
+  },
+  {
+   "sport": "basket",
+   "comp": "EuroCup · 13ª giornata",
+   "titolo": "Bertram Derthona Tortona - Olimpia Lubiana",
+   "inizio": "2027-01-06T19:30",
+   "imp": "tortona",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale"
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League",
+   "titolo": "Bolzano - Milano",
+   "inizio": "2027-01-06T19:45",
+   "imp": "h_ice_bolzano",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale (betexplorer)"
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "Lausanne HC - EHC Kloten",
+   "inizio": "2027-01-06T19:45",
+   "imp": "ch_vaudoise",
+   "tv": []
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A1 volley femminile · 4ª di ritorno",
+   "titolo": "Scandicci - Macerata",
+   "inizio": "2027-01-06T20:30",
+   "imp": "pv_firenze",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario non ufficiale (indicativo); gara dal calendario LVF (ritorno del 6/1)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A1 volley femminile · 4ª di ritorno",
+   "titolo": "Conegliano - Chieri",
+   "inizio": "2027-01-06T20:30",
+   "imp": "palaverde",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario non ufficiale (indicativo); gara dal calendario LVF (ritorno del 6/1)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A1 volley femminile · 4ª di ritorno",
+   "titolo": "Talmassons - Uyba Busto Arsizio",
+   "inizio": "2027-01-06T20:30",
+   "imp": "pv_talmassons",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario non ufficiale (indicativo); gara dal calendario LVF (ritorno del 6/1)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A1 volley femminile · 4ª di ritorno",
+   "titolo": "Vero Volley Milano - Bergamo",
+   "inizio": "2027-01-06T20:30",
+   "imp": "allianzcloud",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario non ufficiale (indicativo); gara dal calendario LVF (ritorno del 6/1)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A1 volley femminile · 4ª di ritorno",
+   "titolo": "Cuneo - Vallefoglia",
+   "inizio": "2027-01-06T20:30",
+   "imp": "v_cuneo",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario non ufficiale (indicativo); gara dal calendario LVF (ritorno del 6/1)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A1 volley femminile · 4ª di ritorno",
+   "titolo": "Brescia - Il Bisonte Firenze",
+   "inizio": "2027-01-06T20:30",
+   "imp": "pv_montichiari",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario non ufficiale (indicativo); gara dal calendario LVF (ritorno del 6/1)"
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 18ª giornata",
+   "titolo": "Lazio - Inter",
+   "inizio": "2027-01-06T20:45",
+   "imp": "olimpico",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 18ª giornata",
+   "titolo": "Sassuolo - Udinese",
+   "inizio": "2027-01-07T18:30",
+   "imp": "mapei",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "Genève-Servette HC - Lausanne HC",
+   "inizio": "2027-01-07T20:00",
+   "imp": "ch_vernets",
+   "tv": []
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A1 volley femminile · 4ª di ritorno",
+   "titolo": "San Giovanni in Marignano - Igor Novara",
+   "inizio": "2027-01-07T20:30",
+   "imp": "pv_cervia",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario non ufficiale; il calendario LVF indica il ritorno di Omag al 7/1 (invece del 6/1)"
+  },
+  {
+   "sport": "basket",
+   "comp": "Eurolega · Regular season",
+   "titolo": "Armani Olimpia Milano - Hapoel Tel Aviv",
+   "inizio": "2027-01-07T20:30",
+   "imp": "forum",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Data da calendario Eurolega; orario non reperito (20:30 indicativo)"
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 18ª giornata",
+   "titolo": "Napoli - Cagliari",
+   "inizio": "2027-01-07T20:45",
+   "imp": "maradona",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci di fondo · Tour de Ski Val di Fiemme",
+   "titolo": "Tour de Ski: skiathlon 15 km",
+   "inizio": "2027-01-08T13:00",
+   "imp": "it_fiemme_tesero",
+   "tv": [
+    "Rai Sport",
+    "Eurosport"
+   ],
+   "dettaglio": "Donne 13:00, uomini 15:30"
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League",
+   "titolo": "Bolzano - Olimpija Lubiana",
+   "inizio": "2027-01-08T19:45",
+   "imp": "h_ice_bolzano",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale (betexplorer)"
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League",
+   "titolo": "Milano - Salisburgo",
+   "inizio": "2027-01-08T19:45",
+   "imp": "rho_iceArena",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Orario da calendario non ufficiale (betexplorer)"
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "HC Ajoie - HC Fribourg-Gottéron",
+   "inizio": "2027-01-08T19:45",
+   "imp": "ch_porrentruy",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "HC Ambrì-Piotta - EV Zug",
+   "inizio": "2027-01-08T19:45",
+   "imp": "ch_gottardo",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "EHC Biel-Bienne - SC Bern",
+   "inizio": "2027-01-08T19:45",
+   "imp": "ch_biel",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "SC Rapperswil-Jona Lakers - SCL Tigers",
+   "inizio": "2027-01-08T19:45",
+   "imp": "ch_rapperswil",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "ZSC Lions - HC Lugano",
+   "inizio": "2027-01-08T19:45",
+   "imp": "ch_swisslife",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci alpino · Adelboden",
+   "titolo": "Slalom gigante maschile",
+   "inizio": "2027-01-09T10:30",
+   "imp": "ch_adelboden",
+   "tv": [
+    "Eurosport"
+   ],
+   "dettaglio": "2ª manche alle 13:30"
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci alpino · Val di Fassa",
+   "titolo": "Discesa libera femminile",
+   "inizio": "2027-01-09T11:30",
+   "imp": "fassa_volata",
+   "tv": [
+    "Eurosport"
+   ],
+   "genere": "F",
+   "dettaglio": "Pista La Volata, Passo San Pellegrino; prove 7-8/1 alle 11:30"
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci di fondo · Tour de Ski Val di Fiemme",
+   "titolo": "Tour de Ski: sprint 1,5 km tl",
+   "inizio": "2027-01-09T12:30",
+   "imp": "it_fiemme_tesero",
+   "tv": [
+    "Rai Sport",
+    "Eurosport"
+   ],
+   "dettaglio": "Qualificazioni 12:30, finali 15:00 (uomini e donne)"
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 19ª giornata",
+   "titolo": "Monza - Frosinone",
+   "inizio": "2027-01-09T15:00",
+   "imp": "brianteo",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie B · 20ª giornata",
+   "titolo": "Cesena - Modena",
+   "inizio": "2027-01-09T15:00",
+   "imp": "manuzzi",
+   "tv": [
+    "DAZN",
+    "LaB Channel"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie B · 20ª giornata",
+   "titolo": "Juve Stabia - Sampdoria",
+   "inizio": "2027-01-09T15:00",
+   "imp": "menti",
+   "tv": [
+    "DAZN",
+    "LaB Channel"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie B · 20ª giornata",
+   "titolo": "Vicenza - Virtus Entella",
+   "inizio": "2027-01-09T15:00",
+   "imp": "menti_vi",
+   "tv": [
+    "DAZN",
+    "LaB Channel"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie B · 20ª giornata",
+   "titolo": "Mantova - Carrarese",
+   "inizio": "2027-01-09T15:00",
+   "imp": "martelli",
+   "tv": [
+    "DAZN",
+    "LaB Channel"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie B · 20ª giornata",
+   "titolo": "Padova - Cremonese",
+   "inizio": "2027-01-09T15:00",
+   "imp": "euganeo",
+   "tv": [
+    "DAZN",
+    "LaB Channel"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie B · 20ª giornata",
+   "titolo": "Südtirol - Benevento",
+   "inizio": "2027-01-09T15:00",
+   "imp": "druso",
+   "tv": [
+    "DAZN",
+    "LaB Channel"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie B · 20ª giornata",
+   "titolo": "Palermo - Empoli",
+   "inizio": "2027-01-09T17:15",
+   "imp": "barbera",
+   "tv": [
+    "DAZN",
+    "LaB Channel"
+   ]
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League (Austria)",
+   "titolo": "HC TIWAG Innsbruck - Fehérvár AV19",
+   "inizio": "2027-01-09T17:30",
+   "imp": "at_innsbruck",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 19ª giornata",
+   "titolo": "Roma - Milan",
+   "inizio": "2027-01-09T18:00",
+   "imp": "olimpico",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie B · 20ª giornata",
+   "titolo": "Arezzo - Hellas Verona",
+   "inizio": "2027-01-09T19:30",
+   "imp": "arezzo_st",
+   "tv": [
+    "DAZN",
+    "LaB Channel"
+   ]
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "SC Bern - HC Ambrì-Piotta",
+   "inizio": "2027-01-09T19:45",
+   "imp": "ch_postfinance",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "HC Davos - Genève-Servette HC",
+   "inizio": "2027-01-09T19:45",
+   "imp": "ch_davos",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "HC Fribourg-Gottéron - ZSC Lions",
+   "inizio": "2027-01-09T19:45",
+   "imp": "ch_fribourg",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "SCL Tigers - HC Ajoie",
+   "inizio": "2027-01-09T19:45",
+   "imp": "ch_langnau",
+   "tv": []
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "HC Lugano - EHC Biel-Bienne",
+   "inizio": "2027-01-09T19:45",
+   "imp": "ch_corner",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "EV Zug - EHC Kloten",
+   "inizio": "2027-01-09T19:45",
+   "imp": "ch_zug",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 19ª giornata",
+   "titolo": "Bologna - Genoa",
+   "inizio": "2027-01-09T20:45",
+   "imp": "dallara",
+   "tv": [
+    "DAZN",
+    "Sky Sport"
+   ]
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci alpino · Adelboden",
+   "titolo": "Slalom maschile",
+   "inizio": "2027-01-10T10:30",
+   "imp": "ch_adelboden",
+   "tv": [
+    "Eurosport"
+   ],
+   "dettaglio": "2ª manche alle 13:30"
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci alpino · Val di Fassa",
+   "titolo": "Super G femminile",
+   "inizio": "2027-01-10T11:30",
+   "imp": "fassa_volata",
+   "tv": [
+    "Eurosport"
+   ],
+   "genere": "F",
+   "dettaglio": "Pista La Volata, Passo San Pellegrino"
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 19ª giornata",
+   "titolo": "Como - Lazio",
+   "inizio": "2027-01-10T12:30",
+   "imp": "sinigaglia",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "invernali",
+   "comp": "Coppa del Mondo sci di fondo · Tour de Ski Val di Fiemme",
+   "titolo": "Tour de Ski: Final Climb 10 km sul Cermis",
+   "inizio": "2027-01-10T12:35",
+   "imp": "it_fiemme_cermis",
+   "tv": [
+    "Rai Sport",
+    "Eurosport"
+   ],
+   "dettaglio": "Uomini 12:35, donne 15:40; partenza in linea, arrivo sul Cermis (tl)"
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "Lausanne HC - SC Rapperswil-Jona Lakers",
+   "inizio": "2027-01-10T14:00",
+   "imp": "ch_vaudoise",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 19ª giornata",
+   "titolo": "Fiorentina - Lecce",
+   "inizio": "2027-01-10T15:00",
+   "imp": "franchi",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 19ª giornata",
+   "titolo": "Parma - Venezia",
+   "inizio": "2027-01-10T15:00",
+   "imp": "tardini",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie B · 20ª giornata",
+   "titolo": "Ascoli - Catanzaro",
+   "inizio": "2027-01-10T15:00",
+   "imp": "delduca",
+   "tv": [
+    "DAZN",
+    "LaB Channel"
+   ]
+  },
+  {
+   "sport": "hockey",
+   "comp": "National League hockey (Svizzera)",
+   "titolo": "EHC Kloten - HC Davos",
+   "inizio": "2027-01-10T15:45",
+   "imp": "ch_kloten",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "SuperLega · 14ª giornata",
+   "titolo": "Gas Sales Piacenza - Cucine Lube Civitanova",
+   "inizio": "2027-01-10T16:00",
+   "imp": "pm_piacenza",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League (Austria)",
+   "titolo": "HK Olimpija Ljubljana - Black Wings Linz",
+   "inizio": "2027-01-10T16:00",
+   "imp": "si_tivoli",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League (Austria)",
+   "titolo": "EC Red Bull Salzburg - Ferencvárosi TC",
+   "inizio": "2027-01-10T16:30",
+   "imp": "at_salzburg",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie B · 20ª giornata",
+   "titolo": "Pisa - Avellino",
+   "inizio": "2027-01-10T17:15",
+   "imp": "pisa_arena",
+   "tv": [
+    "DAZN",
+    "LaB Channel"
+   ]
+  },
+  {
+   "sport": "hockey",
+   "comp": "ICE Hockey League (Austria)",
+   "titolo": "Graz99ers - HCB Südtirol Alperia",
+   "inizio": "2027-01-10T17:30",
+   "imp": "at_graz",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 19ª giornata",
+   "titolo": "Torino - Atalanta",
+   "inizio": "2027-01-10T18:00",
+   "imp": "grandetorino",
+   "tv": [
+    "DAZN",
+    "Sky Sport"
+   ]
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "SuperLega · 14ª giornata",
+   "titolo": "Rana Verona - Valsa Group Modena",
+   "inizio": "2027-01-10T18:00",
+   "imp": "agsm",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "SuperLega · 14ª giornata",
+   "titolo": "Pallavolo Padova - Itas Trentino",
+   "inizio": "2027-01-10T18:00",
+   "imp": "pm_padova",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "SuperLega · 14ª giornata",
+   "titolo": "Cuneo - Allianz Milano",
+   "inizio": "2027-01-10T18:00",
+   "imp": "pm_cuneo",
+   "tv": [
+    "VBTV"
+   ]
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "SuperLega · 14ª giornata",
+   "titolo": "Tinet Prata di Pordenone - Sir Susa Scai Perugia",
+   "inizio": "2027-01-10T18:00",
+   "imp": "pm_prata",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 14ª giornata",
+   "titolo": "Domotek Reggio Calabria - Abba Pineto",
+   "inizio": "2027-01-10T18:00",
+   "imp": "pm_reggiocal",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio del calendario (andata 1ª giornata)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 14ª giornata",
+   "titolo": "Rinascita Lagonegro - Consoli Brescia",
+   "inizio": "2027-01-10T18:00",
+   "imp": "pm_lagonegro",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio del calendario (andata 1ª giornata)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 14ª giornata",
+   "titolo": "Grottazzolina - Consar Ravenna",
+   "inizio": "2027-01-10T18:00",
+   "imp": "pm_grotta",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio del calendario (andata 1ª giornata)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 14ª giornata",
+   "titolo": "Macerata - Napoli",
+   "inizio": "2027-01-10T18:00",
+   "imp": "pm_macerata",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio del calendario (andata 1ª giornata)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 14ª giornata",
+   "titolo": "Gioia del Colle - Fano",
+   "inizio": "2027-01-10T18:00",
+   "imp": "pm_gioia",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio del calendario (andata 1ª giornata)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 14ª giornata",
+   "titolo": "Belluno - Conad Reggio Emilia",
+   "inizio": "2027-01-10T18:00",
+   "imp": "pm_belluno",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio del calendario (andata 1ª giornata)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A2 volley maschile · 14ª giornata",
+   "titolo": "Porto Viro - Palmi",
+   "inizio": "2027-01-10T18:00",
+   "imp": "pm_portoviro",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio del calendario (andata 1ª giornata)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 13ª giornata",
+   "titolo": "ErmGroup Altotevere - Cantù",
+   "inizio": "2027-01-10T18:00",
+   "imp": "a3_sangiustino",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Bianco · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 13ª giornata",
+   "titolo": "Savigliano - Acqui Terme",
+   "inizio": "2027-01-10T18:00",
+   "imp": "a3_savigliano",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Bianco · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 13ª giornata",
+   "titolo": "Gabbiano Mantova - CUS Cagliari",
+   "inizio": "2027-01-10T18:00",
+   "imp": "a3_mantova",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Bianco · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 13ª giornata",
+   "titolo": "Sassuolo - San Donà di Piave",
+   "inizio": "2027-01-10T18:00",
+   "imp": "a3_sassuolo",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Bianco · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 13ª giornata",
+   "titolo": "Sarroch - Trebaseleghe",
+   "inizio": "2027-01-10T18:00",
+   "imp": "a3_sarroch",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Bianco · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 13ª giornata",
+   "titolo": "Brugherio - Ciriè",
+   "inizio": "2027-01-10T18:00",
+   "imp": "a3_brugherio",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Bianco · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 13ª giornata",
+   "titolo": "Galatone - Avimec Modica",
+   "inizio": "2027-01-10T18:00",
+   "imp": "a3_galatone",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Blu · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata (riposa Corigliano)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 13ª giornata",
+   "titolo": "Sabaudia - Capo di Leuca",
+   "inizio": "2027-01-10T18:00",
+   "imp": "a3_sabaudia",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Blu · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata (riposa Corigliano)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 13ª giornata",
+   "titolo": "Sorrento - Vibo Valentia",
+   "inizio": "2027-01-10T18:00",
+   "imp": "a3_sorrento",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Blu · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata (riposa Corigliano)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 13ª giornata",
+   "titolo": "Castellana Grotte - Taviano",
+   "inizio": "2027-01-10T18:00",
+   "imp": "a3_castellana",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Blu · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata (riposa Corigliano)"
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "Serie A3 volley maschile · 13ª giornata",
+   "titolo": "EnergyTime Campobasso - Terni",
+   "inizio": "2027-01-10T18:00",
+   "imp": "a3_campobasso",
+   "tv": [],
+   "daConfermare": true,
+   "dettaglio": "Girone Blu · orario non ufficiale (indicativo); casa/trasferta dedotta dallo specchio dell'andata (riposa Corigliano)"
+  },
+  {
+   "sport": "hockey",
+   "comp": "Ligue Magnus",
+   "titolo": "Pionniers de Chamonix - Rapaces de Gap",
+   "inizio": "2027-01-10T18:30",
+   "imp": "fr_chamonix_hockey",
+   "tv": [],
+   "daConfermare": true
+  },
+  {
+   "sport": "pallavolo",
+   "comp": "SuperLega · 14ª giornata",
+   "titolo": "Cisterna Volley - Vero Volley Monza",
+   "inizio": "2027-01-10T19:00",
+   "imp": "cisterna",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "sport": "calcio",
+   "comp": "Serie A · 19ª giornata",
+   "titolo": "Inter - Juventus",
+   "inizio": "2027-01-10T20:45",
+   "imp": "sansiro",
    "tv": [
     "DAZN"
    ]
